@@ -150,6 +150,11 @@ def build():
     for f in os.listdir(root):
         if f.startswith("google") and f.endswith(".html"):
             shutil.copy(os.path.join(root, f), os.path.join(OUT, f))
+    here = os.path.dirname(os.path.abspath(__file__))
+    for f in os.listdir(here):
+        if f.endswith(".xlsx"):  # free direct downloads -> /files/
+            os.makedirs(os.path.join(OUT, "files"), exist_ok=True)
+            shutil.copy(os.path.join(here, f), os.path.join(OUT, "files", f))
     urls = []
 
     # ---------- home ----------

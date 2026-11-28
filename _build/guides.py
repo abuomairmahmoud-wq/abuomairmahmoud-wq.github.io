@@ -154,4 +154,53 @@ G = [
 <h2>Step 5: Review every month</h2>
 <p>Compare actual spending with the plan and adjust. A yearly budget is a plan, not a promise; small corrections each month keep it realistic.</p>
 <p>Start with the free Simple Monthly Budget for your monthly costs, or use the 2027 Annual Budget & Sinking Funds Planner to plan the whole year in one file.</p>"""),
+("new-year-budget-2027",
+ "New Year Budget 2027: A 7-Step Plan (Free Budget Template)",
+ "Start 2027 with a budget you can keep: a simple 7-step new year budget plan with sinking funds, 3-paycheck months, the 50/30/20 split and a free Excel template.",
+ "free-simple-monthly-budget", "2027-budget-planner-spreadsheet",
+ """<p>January is the most popular month to start a budget, and also the month most budgets are abandoned. The difference is usually not willpower but a plan that is too complicated. This 7-step new year budget takes about an hour and gives you one simple sheet to check once a week.</p>
+<h2>1. Look back at the last 3 months</h2>
+<p>Before you plan 2027, download your last three bank and card statements. Add up what you really spent on groceries, eating out, transport and shopping. December is usually expensive, so use the average of the three months, not just the last one.</p>
+<h2>2. Write down your monthly take-home pay</h2>
+<p>Use the money that lands in your account after tax. If you are paid every two weeks, your monthly income is <strong>paycheck x 26 / 12</strong>, not paycheck x 2. Some months of 2027 will have three paydays; check yours with the free <a href="../../tools/three-paycheck-months-calculator/">3 paycheck months 2027 calculator</a> and plan those extra checks for savings or debt.</p>
+<h2>3. List fixed bills first</h2>
+<p>Rent or mortgage, utilities, insurance, phone, internet, subscriptions and minimum debt payments. Cancel or downgrade any subscription you did not use in December.</p>
+<h2>4. Split the rest with a simple rule</h2>
+<p>The 50/30/20 rule is a good starting point: about 50% for needs, 30% for wants and 20% for savings and extra debt payments. If your rent is high, 60/20/20 is fine. Try your numbers in the free <a href="../../tools/budget-calculator-50-30-20/">50/30/20 budget calculator</a>.</p>
+<h2>5. Add sinking funds for the yearly costs</h2>
+<p>Car repairs, birthdays, holidays, school costs, annual insurance and next Christmas are not surprises - they just don't happen every month. Divide each yearly cost by 12 and save that amount monthly. Our guide <a href="../how-to-make-a-yearly-budget-sinking-funds/">How to Make a Yearly Budget for 2027 with Sinking Funds</a> shows the full method.</p>
+<h2>6. Pick one money goal for the year</h2>
+<p>One clear goal beats five vague ones: a $1,000 emergency fund, paying off one credit card, or saving $1,378 with the <a href="../52-week-savings-challenge/">52-week savings challenge</a>. If you have several debts, compare the <a href="../debt-snowball-vs-avalanche/">snowball and avalanche methods</a> first.</p>
+<h2>7. Track weekly, adjust monthly</h2>
+<p>Put a 10-minute check in your calendar every Sunday: type what you spent and see what is left in each category. At the end of January, move money between categories based on what really happened. A budget gets more accurate every month you use it.</p>
+<h2>New year budget FAQ</h2>
+<h3>When should I start my 2027 budget?</h3><p>Any time before your first January paycheck. Many people start between December 26 and January 5, but starting mid-month works too - just budget the money you have left until the next payday.</p>
+<h3>Do I need an app?</h3><p>No. A simple spreadsheet in Excel or Google Sheets works and keeps your data private. Start with the free template below.</p>"""),
+("no-spend-challenge",
+ "No Spend Challenge: Rules, Ideas and a Free Tracker",
+ "How a no spend challenge works: simple rules, what counts as essential, ideas for a no spend weekend, week or month (great for January), and a free tracker spreadsheet.",
+ "free-habit-tracker", "2027-budget-planner-spreadsheet",
+ """<p>A no spend challenge is a set period - a weekend, a week or a whole month - where you buy only the essentials you agreed on in advance. It is popular in January after holiday spending, and it works because it turns "spend less" into a clear yes/no rule for each day.</p>
+<h2>Step 1: Choose the length</h2>
+<ul><li><strong>No spend weekend:</strong> a good first try.</li>
+<li><strong>No spend week:</strong> enough to notice your spending habits.</li>
+<li><strong>No spend month</strong> (often January or February): the biggest saving, but plan it well.</li></ul>
+<h2>Step 2: Write your rules before you start</h2>
+<p>Decide what is <strong>allowed</strong>: rent, bills, debt payments, groceries from a list, fuel or transport to work, medicine. Decide what is <strong>not allowed</strong>: takeaway and eating out, coffee to go, clothes, online shopping, new subscriptions, impulse buys. Write the list down and keep it on your phone.</p>
+<h2>Step 3: Prepare</h2>
+<ul><li>Plan meals for the first week and shop once.</li>
+<li>Unsubscribe from shop emails and remove saved cards from shopping apps.</li>
+<li>Tell your family or partner, so plans can be free ones.</li></ul>
+<h2>Step 4: Track every no spend day</h2>
+<p>Mark each day you kept your rules. Seeing a streak grow is what keeps most people going. A habit tracker works perfectly: make "No spend day" one of your habits and type an x on each successful day. The free Habit Tracker below shows your completion rate automatically.</p>
+<h2>Free and cheap ideas for a no spend month</h2>
+<ul><li>Cook from what is already in the freezer and pantry ("pantry challenge").</li>
+<li>Library books, films and free museum days.</li>
+<li>Walks, home workouts, board-game nights.</li>
+<li>Swap, sell or donate things you no longer use.</li></ul>
+<h2>Step 5: Move the money you saved</h2>
+<p>At the end, compare what you spent with a normal month and move the difference straight to savings or a debt payment - otherwise it tends to disappear. Then use what you learned to set realistic categories in your <a href="../new-year-budget-2027/">2027 budget</a>.</p>
+<h2>No spend challenge FAQ</h2>
+<h3>What counts as essential?</h3><p>Whatever you agree before you start: usually housing, bills, debt payments, planned groceries, transport to work and health costs.</p>
+<h3>What if I break the rules?</h3><p>Note it, don't quit. A month with 25 no spend days still saves a lot more than a normal month.</p>"""),
 ]
