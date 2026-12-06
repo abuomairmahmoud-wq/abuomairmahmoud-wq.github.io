@@ -214,7 +214,7 @@ def build():
            "sameAs": ["https://mahmoudian113.gumroad.com", "https://payhip.com/BestLaunchKitLabs", "https://contra.com/mahmoud_abuomair_7sxshnhl"]}
     site = {"@context": "https://schema.org", "@type": "WebSite", "name": "LaunchKit Labs", "url": BASE + "/"}
     page("index.html", "Excel Templates: Budget, Deal Tracker & Small Business Spreadsheets | LaunchKit Labs",
-         "Practical Excel templates: free budget spreadsheet, Black Friday deal planner, grocery unit price calculator, car deal analyzer, invoice trackers and more. Instant download.",
+         "Excel templates, printables and planners for 2027: free budget template, small business dashboards, invoices, meal planners and English & Arabic kids books. Instant download, 30-day money-back guarantee.",
          body, jsonld=[org, site])
     urls.append(BASE + "/")
 
