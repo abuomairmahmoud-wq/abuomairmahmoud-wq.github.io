@@ -164,7 +164,8 @@ def build():
         if not items:
             continue
         anchor = ' id="all"' if cid == "deals" else ""
-        secs += f'<section{anchor}><h2 id="{cid}">{E(cname)}</h2><p class="sub">{E(cdesc)}</p><div class="grid">{"".join(card(p, "") for p in items)}</div></section>'
+        more = f'<p style="margin:14px 0 0"><a href="c/{cid}/" style="font-weight:700">See all {len(items)} in {E(cname)} &rarr;</a></p>' if len(items) > 8 else ""
+        secs += f'<section{anchor}><h2 id="{cid}">{E(cname)}</h2><p class="sub">{E(cdesc)}</p><div class="grid">{"".join(card(p, "") for p in items[:8])}</div>{more}</section>'
     guides = "".join(f'<li><a href="guides/{g[0]}/">{E(g[1])}</a></li>' for g in G)
     dl = "".join(f'<li><a href="deals/{d[0]}/">{E(d[1])}</a></li>' for d in D)
     tl = "".join(f'<li><a href="tools/{t[0]}/">{E(t[1])}</a></li>' for t in T)
@@ -175,7 +176,7 @@ def build():
         ("vffeef", "Christmas Printables Bundle - 5 packs, 85 pages (save 35%)", 799, "r2g6i725uso6r9zzuf91ijiwm8zp", "EARLYXMAS"),
         ("ldqvfj", "Christmas Coloring & Activity Pack for Kids", 249, "90muqz3xzi5wvrii0qlsh9p38sj5", "EARLYKIDS"),
         ("gozukj", "Letter from Santa Kit - printable + editable", 399, "6np6w8krwg0i3p9wgk2wlxfqpm2u", "EARLYSANTA"),
-        ("jbbzu", "Black Friday & Boxing Day Deal Planner 2026", 399, "f9usjsoxttwv71hqv0elvtfeqnbo", ""),
+        ("free-simple-monthly-budget", "FREE: Budget Template 2027 - simple monthly budget spreadsheet", 0, "wdnhb6spej9yka7r7huk1fp0smqn", ""),
         ("jiets", "2027 Personal Finance System - 9 Excel tools + course", 1900, "hazhlkbxdrj18m3fav3kef8k8sfk", "EARLYMONEY"),
         ("cjdze", "12 AI Skills for Small Business (Claude)", 499, "8lkrl5c55mvwd5mkx4s5yghfqlq1", "EARLYSKILLS"),
     ]
@@ -203,8 +204,8 @@ def build():
         f'<div class="big" style="font-size:18px;margin:6px 0"><s style="color:#94a3b8;font-size:14px;font-weight:400">{w}</s> {p}</div><a class="btn" style="padding:8px 16px;font-size:14px" href="{u}" rel="noopener">Get the bundle</a></div></div>'
         for u, t, p, w, im in BUNDLES) + '</div></section>'
     picks_html = f'<section id="picks"><h2>Holiday &amp; New Year picks</h2><p class="sub">Printables, planners and AI packs for Christmas and a fresh start in 2027. Instant download.</p><div class="grid">{"".join(pick_card(k) for k in PICKS)}</div></section>'
-    body = f"""<section class="hero"><div class="w"><h1>Excel Templates for Budgets, Deals, Small Business &amp; Life Planning</h1>
-<p>Ready-to-use spreadsheets that do the math for you: budget planners, Black Friday deal trackers, grocery price books, car loan calculators, invoice trackers and more. Built for the USA, UK and Canada.</p>
+    body = f"""<section class="hero"><div class="w"><h1>Excel Templates, Printables &amp; Planners for 2027</h1>
+<p>Budget spreadsheets, small business dashboards, kids printables and English &amp; Arabic books that do the work for you. Instant download, no subscription and a 30-day money-back guarantee on every paid product.</p>
 <a class="btn" href="#picks">Holiday picks</a><a class="btn ghost" href="free/">Free templates</a>
 <div style="margin-top:18px;max-width:560px"><input id="lksearch" type="search" placeholder="Search templates, ebooks and bundles (e.g. budget, kids, arabic, invoice)" aria-label="Search products" style="width:100%;padding:12px 14px;border-radius:10px;border:0;font-size:16px"></div>
 <div class="trust"><span>✓ Instant download</span><span>✓ No subscription</span><span>✓ Works in Excel &amp; Google Sheets</span><span>✓ Sample data included</span></div></div></section>
@@ -216,6 +217,18 @@ def build():
          "Practical Excel templates: free budget spreadsheet, Black Friday deal planner, grocery unit price calculator, car deal analyzer, invoice trackers and more. Instant download.",
          body, jsonld=[org, site])
     urls.append(BASE + "/")
+
+    # ---------- category pages (full list per category) ----------
+    for cid, cname, cdesc in CATS:
+        items = [p for p in P if p[2] == cid]
+        if len(items) <= 8:
+            continue
+        cpath = f"c/{cid}/index.html"
+        cbody = (f'<main class="w"><p class="crumb"><a href="../../">Home</a> &rsaquo; {E(cname)}</p><h1>{E(cname)}</h1>'
+                 f'<p class="sub">{E(cdesc)} {len(items)} templates. Instant download, works in Excel and Google Sheets, 30-day money-back guarantee on paid products.</p>'
+                 f'<div class="grid">{"".join(card(p, "../../") for p in items)}</div></main>')
+        page(cpath, f"{cname}: {len(items)} Templates | LaunchKit Labs", f"{cdesc} Browse {len(items)} ready-to-use templates with instant download.", cbody)
+        urls.append(BASE + f"/c/{cid}/")
 
     # ---------- services page (custom work on Contra) ----------
     SVC = [
