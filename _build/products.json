@@ -49,6 +49,66 @@
  ],
  "products": [
   {
+   "slug": "qiuws",
+   "title": "Smartphone & Scam Safety for Seniors",
+   "cat": "home",
+   "price_cents": 699,
+   "cover": "ykqv4c2av0qeepfsrj84w48qhrv6",
+   "h1": "Smartphone and Scam Safety Made Easy: Large-Print Guide for Seniors (PDF)",
+   "desc": "A plain-English, large-print guide for seniors and the people who help them: the phone basics that matter and the 12 scams that target older adults most, with simple rules that stop them.",
+   "bullets": [
+    "Phone basics and settings for bigger text, louder calls and read-aloud",
+    "Calls, texts, video calls and photos with family",
+    "The 12 most common scams and the 12 Golden Rules of staying safe",
+    "Fill-in Safety Kit, 31-page large-print PDF"
+   ]
+  },
+  {
+   "slug": "vihaee",
+   "title": "Money Made Simple After 50",
+   "cat": "money",
+   "price_cents": 699,
+   "cover": "7v5fl0odgkhw5m9edjt5gdo212ph",
+   "h1": "Money Made Simple After 50: Budget Guide and Workbook for Women (PDF)",
+   "desc": "A friendly, plain-English budget guide and fill-in workbook for women 50+ who want to take charge of their finances, whether after a divorce, a loss, a career change or simply because it is time.",
+   "bullets": [
+    "Money snapshot: what you own, what you owe and your net worth",
+    "Simple monthly budget, bills calendar and irregular expenses",
+    "Emergency fund and debt payoff (snowball vs avalanche) explained",
+    "23-page PDF with a 12-week money reset"
+   ]
+  },
+  {
+   "slug": "zqkrl",
+   "title": "Christmas Color by Number for Adults",
+   "cat": "home",
+   "price_cents": 399,
+   "cover": "juuxa7ktfljcuqwemwfqyefbhxid",
+   "h1": "Christmas and New Year Color by Number for Adults: 20 Mystery Mosaics (Printable PDF)",
+   "desc": "A relaxing holiday coloring book where every page hides a festive mystery picture. Large, easy-to-read numbered squares make it calm and enjoyable for adults and seniors.",
+   "bullets": [
+    "20 original Christmas and New Year mystery mosaic pictures",
+    "Color key on every page (12 everyday colors)",
+    "How-to-play page and printing tips",
+    "Full-color answer key at the back"
+   ]
+  },
+  {
+   "slug": "mdmrt",
+   "title": "Draw Winter Step by Step",
+   "cat": "home",
+   "price_cents": 399,
+   "cover": "4m9ms5n7cj025c0n8ry2wj757jek",
+   "h1": "Draw Winter Step by Step: Easy Drawing Practice Workbook for Beginners (Printable PDF)",
+   "desc": "Learn to draw 16 cozy winter things in 4 easy steps each, even if you \"can't draw\". Every drawing shows the new lines in red, followed by a big practice space with a light trace-over guide.",
+   "bullets": [
+    "16 step-by-step winter drawings (snowman, cocoa mug, penguin, snowy house and more)",
+    "Large practice area with faint grid and trace-over copy on every page",
+    "Relaxed drawing tips for beginners",
+    "21-page printable PDF, instant download"
+   ]
+  },
+  {
    "slug": "qbgmon",
    "title": "FREE Christmas Activities for Kids Printable Sampler",
    "cat": "free",
@@ -401,11 +461,11 @@
   },
   {
    "slug": "small-business-bookkeeping-tax-organizer-2026",
-   "title": "Small Business Bookkeeping & Tax Organizer 2026",
+   "title": "Tax Deduction Tracker & Bookkeeping Organizer 2026",
    "cat": "business",
    "price_cents": 399,
    "cover": "6l1psrolel7pr2h07q21z10u7n4w",
-   "h1": "Small Business Bookkeeping Spreadsheet & Tax Organizer 2026",
+   "h1": "Tax Deduction Tracker Spreadsheet 2026: Small Business Bookkeeping and Tax Organizer (Excel)",
    "desc": "Keep your 2026 business finances organized without complicated accounting software.",
    "bullets": [
     "Income and expense log",
@@ -596,11 +656,11 @@
   },
   {
    "slug": "freelancer-income-tax-planner",
-   "title": "Freelancer Income & Tax Planner",
+   "title": "Self-Employed Tax Planner",
    "cat": "creators",
    "price_cents": 799,
    "cover": "pv13dsuef70mnj4513tq3gad7h48",
-   "h1": "Freelancer Income & Quarterly Tax Planner Spreadsheet",
+   "h1": "Self-Employed Tax Planner: Freelancer Income, Write-Off and Quarterly Tax Tracker (Excel)",
    "desc": "Know what you earned, what you can deduct and how much to reserve for taxes.",
    "bullets": [
     "Income and expense log",
@@ -980,11 +1040,11 @@
   },
   {
    "slug": "medical-expense-hsa-fsa-tracker",
-   "title": "Medical Expense & HSA/FSA Tracker",
+   "title": "Medical Expense Tracker for Taxes (HSA/FSA)",
    "cat": "health",
    "price_cents": 499,
    "cover": "hmwbcon8560whuw08n4efyw0lqne",
-   "h1": "Medical Expense Tracker Spreadsheet with HSA & FSA Log",
+   "h1": "Medical Expense Tracker for Taxes: HSA/FSA Excel Tracker for Bills, Receipts and Mileage",
    "desc": "Log every doctor, dentist, pharmacy and vision bill for your household in one Excel file. See what insurance paid and what you paid out of pocket, track HSA and FSA spending, count missing receipts and log medical mileage on one dashboard.",
    "bullets": [
     "Expenses log with automatic out-of-pocket cost per bill",
@@ -1087,11 +1147,11 @@
   },
   {
    "slug": "small-business-income-expense-tracker",
-   "title": "Small Business Income & Expense Tracker",
+   "title": "Business Expense Tracker for Taxes",
    "cat": "business",
    "price_cents": 499,
    "cover": "51j43s653bq8ohqmdaehkpztrpwh",
-   "h1": "Small Business Income and Expense Tracker (Excel Spreadsheet Template)",
+   "h1": "Business Expense Tracker for Taxes: Small Business Income and Expense Spreadsheet (Excel)",
    "desc": "A simple Excel income and expense tracker for small businesses: log every sale and cost in one list and see monthly profit, profit margin, a running bank balance and totals by category on an automatic dashboard.",
    "bullets": [
     "Income and expense log with 500 rows and drop-down categories",
