@@ -42,7 +42,7 @@ D = [
 ("energy-saving-gadgets",
  "Cheap Energy-Saving Gadgets That Lower Your Bills",
  "Low-cost gadgets that help reduce electricity and heating bills at home: LED bulbs, smart plugs, draught stoppers and more.",
- """<p>Small changes at home add up on every bill. These low-cost items are some of the easiest ways to use less electricity and heat. Add the savings to your budget with our free <a href="../../tools/budget-calculator-50-30-20/">50/30/20 budget calculator</a>.</p>""",
+ """<p>Small changes at home add up on every bill. These low-cost items are some of the easiest ways to use less electricity and heat. Add the savings to your budget with our free <a href="../../tools/budget-calculator-50-30-20/">50/30/20 calculator</a>, and check that your bills really fall with a <a href="../../utility-bill-energy-usage-tracker/">utility bill analysis spreadsheet</a>.</p>""",
  [("Electricity",
    "Cut the power you use without changing much else.",
    [("LED light bulbs", "Use far less power than old incandescent bulbs.", "led light bulbs"),
