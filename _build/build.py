@@ -3,6 +3,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import json as _j
 _D=_j.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'products.json'),encoding='utf-8'))
 P=[(p['slug'],p['title'],p['cat'],p['price_cents'],p['cover'],p['h1'],p['desc'],p['bullets']) for p in _D['products']]
+PX={p['slug']:p for p in _D['products']}
 CATS=[(c['id'],c['name'],c['desc']) for c in _D['categories']]
 from guides import G
 from tools import T, TOOL_CSS
@@ -282,6 +283,7 @@ def build():
         if cents:
             faqs.append(("What if it is not right for me?", "Every paid LaunchKit Labs template comes with a 30-day money-back guarantee. Just reply to your Gumroad receipt email."))
             faqs.append(("Is there a free version?", "Yes. Try one of our free Excel templates first: a simple monthly budget, a grocery unit price calculator and a Black Friday wishlist. Links are on the home page under Free templates."))
+        faqs += [tuple(x) for x in PX[slug].get('faq', [])]
         tl_rel = [t for t in T if slug in (t[6], t[7])]
         toolbox = "".join(f'<div class="cta" style="margin-bottom:24px"><h3>Free calculator: {E(t[2])}</h3><p>{E(short(t[3], 170))}</p><a class="btn" href="../tools/{t[0]}/">Open the free calculator</a></div>' for t in tl_rel)
         faqhtml = "".join(f"<h3>{E(q)}</h3><p>{E(a)}</p>" for q, a in faqs)
@@ -301,7 +303,7 @@ def build():
 <div class="prod" style="padding-top:0"><div class="box"><h2 style="margin-top:0">What's included</h2><ul class="ck">{"".join(f"<li>{E(b)}</li>" for b in bullets)}</ul></div>
 <div class="box faq"><h2 style="margin-top:0">Questions</h2>{faqhtml}</div></div>
 {('<div class="box" style="margin-bottom:24px"><h2 style="margin-top:0">How it works</h2><ol style="margin:0;padding-left:20px"><li>' + ('Get it free on Gumroad' if cents == 0 else 'Buy securely on Gumroad') + ' and download the file instantly.</li><li>Open it in Microsoft Excel or upload it to Google Sheets, then look through the sample data to see how it works.</li><li>Replace the sample rows with your own numbers in the input cells. The formulas do the math for you.</li></ol></div>') if is_excel(p) else ''}
-{toolbox}<h2>You may also like</h2><div class="grid">{"".join(card(q, "../") for q in rel_items)}</div></main>"""
+{PX[slug].get('example', '')}{toolbox}<h2>You may also like</h2><div class="grid">{"".join(card(q, "../") for q in rel_items)}</div></main>"""
         prod = {"@context": "https://schema.org", "@type": "Product", "name": name, "description": desc, "image": IMG + img,
                 "brand": {"@type": "Brand", "name": "LaunchKit Labs"}, "url": BASE + f"/{slug}/",
                 "offers": {"@type": "Offer", "price": "0.00" if pw else f"{cents/100:.2f}", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": link}}
@@ -310,7 +312,7 @@ def build():
             {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
             {"@type": "ListItem", "position": 2, "name": name, "item": BASE + f"/{slug}/"}]}
         t = seo_title(kw)
-        md = (desc[:150].rsplit(" ", 1)[0] + "...") if len(desc) > 155 else desc
+        md = PX[slug].get('meta') or ((desc[:150].rsplit(" ", 1)[0] + "...") if len(desc) > 155 else desc)
         page(path, t, md, body, img=IMG + img, jsonld=[prod, faq, crumbs], typ="product")
         urls.append(BASE + f"/{slug}/")
 
