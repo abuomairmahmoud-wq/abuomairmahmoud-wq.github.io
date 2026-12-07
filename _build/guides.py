@@ -42,7 +42,7 @@ G = [
 <h2>Step 1: Start with take-home pay</h2>
 <p>Use the money that actually lands in your account after tax and deductions, not your salary before tax.</p>
 <h2>Step 2: List your fixed bills first</h2>
-<p>Rent or mortgage, utilities, insurance, phone and internet, debt payments. These are the same (or almost the same) every month.</p>
+<p>Rent or mortgage, utilities, insurance, phone and internet, debt payments. These are the same (or almost the same) every month. Utility bills change with the seasons, so a <a href="../../utility-bill-energy-usage-tracker/">utility bill analysis spreadsheet</a> helps you set a realistic number.</p>
 <h2>Step 3: Give flexible spending a limit</h2>
 <p>Groceries, transport, eating out, subscriptions, gifts and fun money. Look at last month's bank statement for a realistic starting number.</p>
 <h2>Step 4: Pay yourself too</h2>
