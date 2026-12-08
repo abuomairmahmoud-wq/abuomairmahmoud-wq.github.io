@@ -652,7 +652,8 @@
     "Invoice tracker with overdue days",
     "Project profit and hourly rate",
     "Up to 200 clients, projects and invoices"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Set the right rate first</h2><p>This tracker shows your effective hourly rate on every project. To know what that rate should be, work out your minimum and recommended rate with the free <a href=\"../tools/freelance-rate-calculator/\">freelance rate calculator</a>, or use the <a href=\"../dazzx/\">freelance pricing calculator download for Excel</a> to build quotes and packages from it.</p></div>"
   },
   {
    "slug": "freelancer-income-tax-planner",
@@ -667,7 +668,8 @@
     "Q1 to Q4 summary",
     "Estimated tax reserve",
     "After-tax profit"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Set the right rate first</h2><p>The tax you set aside should be part of your price. The <a href=\"../dazzx/\">freelance pricing calculator (Excel hourly rate and quote builder)</a> grosses your income goal up for tax and costs, so every quote covers what you will owe.</p></div>"
   },
   {
    "slug": "content-creator-planner-2026",
@@ -1436,7 +1438,8 @@
     "Up to 50 invoices with client, issue date, due date, amount and paid date",
     "Automatic Paid / Due / Overdue status and days overdue",
     "Summary with total invoiced, paid, outstanding and overdue plus a paid vs owed by client chart"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Set the right rate first</h2><p>Before you send the next invoice, check that your price is high enough: the free <a href=\"../tools/freelance-rate-calculator/\">freelance rate calculator</a> gives your minimum hourly rate, and the <a href=\"../dazzx/\">freelance pricing calculator download</a> adds a quote builder and package pricing.</p></div>"
   },
   {
    "slug": "loan-amortization-schedule-excel",
@@ -1927,7 +1930,7 @@
    "cat": "creators",
    "price_cents": 399,
    "cover": "vcle737t0pm46byubu96j87oa1gv",
-   "h1": "Freelance Pricing Calculator & Quote Builder (Excel Hourly Rate, Project Quote & Package Pricing)",
+   "h1": "Freelance Pricing Calculator Download: Excel Hourly Rate",
    "desc": "Know your minimum freelance rate, send confident quotes and stop working below cost. An Excel workbook with 6 tabs plus a 5-page Start Here guide with copy-paste scripts.",
    "bullets": [
     "Rate Calculator: minimum and recommended hourly, day and week rate from your income goal, costs and billable hours",
@@ -1935,7 +1938,27 @@
     "Basic / Standard / Premium package builder with effective hourly rate per package",
     "Project Check: ACCEPT, NEGOTIATE or WALK AWAY for a client's budget",
     "Works in Excel, Google Sheets and Numbers (no macros)"
-   ]
+   ],
+   "meta": "Freelance pricing calculator download for Excel: work out your minimum and recommended hourly rate, then build project quotes and packages. Works in Google Sheets.",
+   "faq": [
+    [
+     "How do I calculate my freelance hourly rate in Excel?",
+     "Type your yearly income goal, business costs, tax set-aside and realistic billable hours into the yellow cells of the Rate Calculator tab. It returns a minimum hourly rate (below this you lose money) and a recommended hourly, day and week rate."
+    ],
+    [
+     "Why should I use billable hours instead of all the hours I work?",
+     "Clients only pay for billable hours. Emails, sales calls, admin and invoicing take time too, so many freelancers bill only 50-75% of the hours they work. Dividing by all hours worked makes your rate too low."
+    ],
+    [
+     "Can I use it for fixed-price projects as well as hourly work?",
+     "Yes. The Quote Builder turns a list of tasks and hours into a project price with a scope buffer, rush fee, discount and deposit, and checks that the quote beats your minimum rate. The Packages tab builds Basic, Standard and Premium offers and shows the effective hourly rate of each."
+    ],
+    [
+     "What should I do when a client's budget is too low?",
+     "Type the client's budget and expected hours into the Project Check tab. It says ACCEPT, NEGOTIATE or WALK AWAY and shows the price you should ask. The Start Here guide includes a copy-paste script for answering \"too expensive\"."
+    ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Freelance hourly rate: a worked example</h2><p>The basic math behind a minimum freelance rate is income goal plus costs, grossed up for tax, divided by the hours you can really bill:</p><table class=\"tbl\"><tr><th>Step</th><th>Example</th></tr><tr><td>Take-home income goal + business costs</td><td>$60,000 + $6,000 = $66,000</td></tr><tr><td>Revenue needed at 25% tax</td><td>$66,000 / 0.75 = $88,000</td></tr><tr><td>Billable hours (46 weeks x 40 hours x 60%)</td><td>1,104 hours</td></tr><tr><td>Minimum hourly rate</td><td>$88,000 / 1,104 = $79.71</td></tr><tr><td>With a 20% safety buffer</td><td>about $95.65 per hour or $765 a day</td></tr><tr><td>25-hour project + 15% contingency</td><td>about $2,750</td></tr></table><p>Try these numbers with your own figures in the free <a href=\"../tools/freelance-rate-calculator/\">freelance rate calculator</a>. This workbook takes the same inputs further: quotes, packages, a project check and a rate review of finished projects.</p></div>"
   },
   {
    "slug": "gozukj",
