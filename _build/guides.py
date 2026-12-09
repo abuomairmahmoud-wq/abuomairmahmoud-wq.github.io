@@ -117,6 +117,7 @@ G = [
 <p>Seeing "remaining: $85" stops impulse buys much better than guessing. If one person goes over, take it from someone else's line or from the extras.</p>
 <h2>How much do people spend on Christmas gifts?</h2>
 <p>It varies hugely by family and income, so national averages are not a target. The right number is the one that leaves your January bills fully paid.</p>
+<p>Want the per-person numbers worked out for you? The free <a href="../../tools/christmas-budget-calculator/">Christmas budget calculator</a> does steps 1 to 3 in seconds.</p>
 <p>The free Christmas Gift List & Budget template does steps 3 to 5 for you: add each person and their limit, log gifts, and see what is left at a glance.</p>"""),
 ("52-week-savings-challenge",
  "52-Week Savings Challenge: Chart, Rules and Free Tracker",
@@ -168,6 +169,7 @@ G = [
 <h2>4. Split the rest with a simple rule</h2>
 <p>The 50/30/20 rule is a good starting point: about 50% for needs, 30% for wants and 20% for savings and extra debt payments. If your rent is high, 60/20/20 is fine. Try your numbers in the free <a href="../../tools/budget-calculator-50-30-20/">50/30/20 budget calculator</a>.</p>
 <h2>5. Add sinking funds for the yearly costs</h2>
+<p>Paid every two weeks? Check <a href="../../tools/three-paycheck-months-calculator/">which months have 3 paychecks in 2027</a> and plan the extra checks into your sinking funds.</p>
 <p>Car repairs, birthdays, holidays, school costs, annual insurance and next Christmas are not surprises - they just don't happen every month. Divide each yearly cost by 12 and save that amount monthly. Our guide <a href="../how-to-make-a-yearly-budget-sinking-funds/">How to Make a Yearly Budget for 2027 with Sinking Funds</a> shows the full method.</p>
 <h2>6. Pick one money goal for the year</h2>
 <p>One clear goal beats five vague ones: a $1,000 emergency fund, paying off one credit card, or saving $1,378 with the <a href="../52-week-savings-challenge/">52-week savings challenge</a>. If you have several debts, compare the <a href="../debt-snowball-vs-avalanche/">snowball and avalanche methods</a> first.</p>
