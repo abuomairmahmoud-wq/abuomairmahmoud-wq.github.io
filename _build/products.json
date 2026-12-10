@@ -276,7 +276,8 @@
     "Next renewal date and days remaining",
     "Keep, review or cancel workflow",
     "Potential savings and cost by category"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: annual card fees</h2><p>Annual credit card fees are easy to forget, just like subscriptions. The <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a> shows each card's annual fee and next fee date, and whether its rewards are worth the fee.</p></div>"
   },
   {
    "slug": "meal-planner-grocery-budget",
@@ -414,7 +415,8 @@
     "3 editable Excel workbooks",
     "3 quick start guides",
     "Dashboards, sample data and formulas"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: wedding guest list</h2><p>Planning a wedding? Pair the wedding budget with the <a href=\"../wedding-guest-list-rsvp-tracker/\">wedding guest list spreadsheet template</a> to track RSVPs, meal choices and seating.</p></div>"
   },
   {
    "slug": "rzpbfs",
@@ -803,7 +805,8 @@
     "Vendor comparison",
     "Guest list with RSVP and meals",
     "Planning timeline"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: guest list and RSVPs</h2><p>Your headcount drives most wedding costs. Track invitations, RSVPs, meal choices and table seating in the <a href=\"../wedding-guest-list-rsvp-tracker/\">wedding guest list spreadsheet template</a>.</p></div>"
   },
   {
    "slug": "travel-planner-trip-budget",
@@ -979,7 +982,7 @@
    "cat": "money",
    "price_cents": 499,
    "cover": "3jbus6hxwewxmwukkoegwc12j5pj",
-   "h1": "Credit Card Rewards & Sign-Up Bonus Tracker (Excel)",
+   "h1": "Credit Card Rewards Tracker Spreadsheet: Sign-Up Bonus & Annual Fee Tracker (Excel)",
    "desc": "Never miss a sign-up bonus or a surprise annual fee. Log your cards and purchases and this Excel tracker shows how much spend is left for each bonus, days left, points earned, the value of your rewards and whether each card earns more than its fee.",
    "bullets": [
     "Up to 15 cards: open date, annual fee, next fee date, bonus points, minimum spend and bonus window",
@@ -987,7 +990,31 @@
     "Spending log with earn rate (e.g. 3x dining) and points earned per purchase",
     "Redemptions log with real cents-per-point value",
     "Dashboard: rewards value vs annual fees per card, next fee due and cards to review"
-   ]
+   ],
+   "meta": "Credit card rewards tracker spreadsheet for Excel or Google Sheets: track sign-up bonus spend and days left, points earned, cents per point and if each card beats its annual fee.",
+   "faq": [
+    [
+     "How do I track credit card rewards in a spreadsheet?",
+     "Add each card once with its open date, annual fee, bonus points, minimum spend and bonus window, then log your purchases with the earn rate (for example 3x on dining). The tracker adds up the points for each card, shows the spend and days left for every sign-up bonus, and values your rewards from what you actually redeemed."
+    ],
+    [
+     "How do I know if I will hit a sign-up bonus in time?",
+     "Subtract what you have spent from the minimum spend, then divide by the days left. Example: a $4,000 minimum spend in 90 days with $2,500 spent after 40 days leaves $1,500 in 50 days, about $30 a day. The tracker shows spend left, days left and a status of Earned, In progress or Missed for each card."
+    ],
+    [
+     "How do I calculate cents per point?",
+     "Divide the cash value of a redemption by the points used and multiply by 100. Example: 60,000 points redeemed for a $750 flight is $750 / 60,000 x 100 = 1.25 cents per point. The redemptions log does this for every redemption."
+    ],
+    [
+     "How do I know if a card is worth its annual fee?",
+     "Compare the value of the rewards a card earns with its annual fee. The dashboard shows rewards value against the annual fee for each card, the next fee date and the cards to review, so you can decide before the fee posts."
+    ],
+    [
+     "Does it connect to my bank or card accounts?",
+     "No. You type in your cards and purchases yourself, so no logins or account links are needed and your data stays in your own file."
+    ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Credit card rewards tracker: a worked example</h2><p>Say a new card offers 60,000 bonus points after $4,000 of spending in 90 days and has a $95 annual fee:</p><table class=\"tbl\"><tr><th>Item</th><th>Value</th></tr><tr><td>Spent after 40 days</td><td>$2,500</td></tr><tr><td>Spend left for the bonus</td><td>$1,500</td></tr><tr><td>Days left</td><td>50 (about $30 a day)</td></tr><tr><td>Bonus value at 1.25 cents per point</td><td>60,000 x $0.0125 = $750</td></tr><tr><td>Annual fee</td><td>$95</td></tr></table><p>Hitting the bonus is worth about $750 against a $95 fee. Miss it by a few days and you keep the fee without the bonus, which is why the tracker shows spend left and days left for every card. To keep card spending inside your plan, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p></div>"
   },
   {
    "slug": "thanksgiving-dinner-planner-budget-2026",
@@ -1029,7 +1056,24 @@
    "cover": "vfzzpli7v7ixhrn845juptvoi071",
    "h1": "Utility Bill Analysis Spreadsheet: Track Electricity, Gas & Water Costs (Excel)",
    "meta": "Utility bill analysis spreadsheet for Excel or Google Sheets: log electricity, gas and water bills, get the cost per kWh or therm and spot price rises fast.",
-   "faq": [["How do I analyse my utility bills in a spreadsheet?", "Enter one row per bill with the month, utility, usage (for example kWh), unit and amount. The tracker divides the amount by the usage to get the cost per unit, so you can see whether a higher bill came from using more energy or from a higher price."], ["How do I calculate my cost per kWh?", "Divide the electricity bill by the kWh used. Example: $132 for 880 kWh is $132 / 880 = $0.15 per kWh. The tracker does this for every bill automatically."], ["Which utilities can I track?", "Up to six utilities, such as electricity, gas, water, internet and phone. You can rename them in Settings and set a monthly budget for each one."], ["Can I track off-peak electricity separately?", "There is no separate time-of-use calculation, but you can rename one of the utilities in Settings (for example Electricity off-peak) and log the off-peak kWh and cost from your bill on its own row to compare its cost per kWh."]],
+   "faq": [
+    [
+     "How do I analyse my utility bills in a spreadsheet?",
+     "Enter one row per bill with the month, utility, usage (for example kWh), unit and amount. The tracker divides the amount by the usage to get the cost per unit, so you can see whether a higher bill came from using more energy or from a higher price."
+    ],
+    [
+     "How do I calculate my cost per kWh?",
+     "Divide the electricity bill by the kWh used. Example: $132 for 880 kWh is $132 / 880 = $0.15 per kWh. The tracker does this for every bill automatically."
+    ],
+    [
+     "Which utilities can I track?",
+     "Up to six utilities, such as electricity, gas, water, internet and phone. You can rename them in Settings and set a monthly budget for each one."
+    ],
+    [
+     "Can I track off-peak electricity separately?",
+     "There is no separate time-of-use calculation, but you can rename one of the utilities in Settings (for example Electricity off-peak) and log the off-peak kWh and cost from your bill on its own row to compare its cost per kWh."
+    ]
+   ],
    "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Utility bill analysis: a worked example</h2><p>A lower bill does not always mean a better month. Compare two electricity bills by cost per kWh:</p><table class=\"tbl\"><tr><th>Month</th><th>Bill</th><th>Usage</th><th>Cost per kWh</th></tr><tr><td>January</td><td>$150.00</td><td>1,000 kWh</td><td>$0.150</td></tr><tr><td>February</td><td>$147.00</td><td>840 kWh</td><td>$0.175</td></tr></table><p>February's bill was only $3 lower even though you used 16% less electricity, because the price per kWh rose by about 17%. That points to a price or tariff change, not just your usage. The tracker shows this cost per unit for every bill, so changes like this stand out. To fit your bills into a monthly plan, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p></div>",
    "desc": "Analyse your utility bills in one Excel file: log every electricity, gas, water, internet and phone bill with its usage, and the tracker works out the cost per unit (per kWh, therm, m3 or gallon) so you can spot price rises and high-usage months. The monthly summary compares spend with your budget, and the dashboard shows unpaid bills and your most expensive month. Works in any currency.",
    "bullets": [
@@ -1193,7 +1237,8 @@
     "Payment log and paid/due checklist for all 12 months",
     "Monthly, quarterly and yearly bills plus autopay tracking",
     "Dashboard with bills due in the next 7 days and category chart"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>Paying cards on time is half of it. To see the points each card earns, your sign-up bonus progress and the next annual fee date, use the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a>.</p></div>"
   },
   {
    "slug": "monthly-expense-tracker",
@@ -1234,7 +1279,7 @@
    "cat": "home",
    "price_cents": 399,
    "cover": "biiu0knphedkivm9ikunad3tfqxv",
-   "h1": "Wedding Guest List & RSVP Tracker (Excel Spreadsheet Template)",
+   "h1": "Wedding Guest List Spreadsheet Template: RSVP & Seating Tracker (Excel)",
    "desc": "A wedding guest list template in Excel: add each invitation once and it counts guests invited and attending, replies still outstanding, meals per option, seats per table and thank-you notes still to send.",
    "bullets": [
     "Guest list for 300 invitations with RSVP, meal choice and dietary notes",
@@ -1242,7 +1287,31 @@
     "Table seating with free seats and over-capacity warning",
     "Gift received and thank-you sent tracking",
     "Dashboard with RSVP and meal-choice charts"
-   ]
+   ],
+   "meta": "Wedding guest list spreadsheet template for Excel or Google Sheets: track up to 300 invitations, RSVPs, headcount, meal choices, table seating and thank-you notes.",
+   "faq": [
+    [
+     "How do I make a wedding guest list spreadsheet?",
+     "Use one row per invitation (a couple or family), with the number of guests invited, the RSVP reply, meal choice and dietary notes. This template is set up that way: add each invitation once and it counts guests invited and attending and the invitations still awaiting a reply."
+    ],
+    [
+     "Can I use this wedding guest list template in Google Sheets?",
+     "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. It is a standard workbook with no macros, so it also works in Microsoft Excel."
+    ],
+    [
+     "How does the table seating plan work?",
+     "Give each guest a table. The seating sheet shows how many seats are taken and free at each table and warns you when a table is over capacity."
+    ],
+    [
+     "How do I count meal choices for the caterer?",
+     "Record each guest's meal option and dietary notes when they reply. The tracker totals the meals per option for attending guests, ready to send to your caterer."
+    ],
+    [
+     "Can I track wedding gifts and thank-you notes?",
+     "Yes. Mark the gift received from each invitation and tick off thank-you notes as you send them, so you can see which notes are still to write."
+    ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Wedding guest list spreadsheet: a worked example</h2><p>Three invitations, one row each:</p><table class=\"tbl\"><tr><th>Invitation</th><th>Invited</th><th>RSVP</th><th>Attending</th></tr><tr><td>The Smith family</td><td>4</td><td>Yes</td><td>3</td></tr><tr><td>Ana and Sam Lee</td><td>2</td><td>No reply yet</td><td>-</td></tr><tr><td>Maria Garcia</td><td>1</td><td>Yes</td><td>1</td></tr></table><p>That is 7 guests invited, 4 attending so far and 1 invitation awaiting a reply, which tells you who to chase before the caterer deadline. If table 2 seats 8 and you have placed the 4 attending guests there, it shows 4 free seats. To plan the wedding costs as well, see the <a href=\"../wedding-planning-command-center/\">wedding budget and planning spreadsheet</a>.</p></div>"
   },
   {
    "slug": "free-paycheck-budget",
