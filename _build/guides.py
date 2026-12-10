@@ -149,7 +149,7 @@ G = [
 <h2>Step 2: List your regular monthly costs</h2>
 <p>Housing, utilities, groceries, transport, phone, subscriptions and minimum debt payments.</p>
 <h2>Step 3: List every irregular cost</h2>
-<p>Go through last year's bank statements month by month. Typical items: annual subscriptions, insurance, car service, Christmas and birthdays, back to school, travel, vet bills and medical costs.</p>
+<p>Go through last year's bank statements month by month. Typical items: annual subscriptions, credit card annual fees (a <a href="../../credit-card-rewards-bonus-tracker/">credit card rewards tracker spreadsheet</a> shows the next fee date for each card), insurance, car service, Christmas and birthdays, back to school, travel, vet bills and medical costs.</p>
 <h2>Step 4: Divide each irregular cost by 12</h2>
 <p>That monthly amount is your sinking fund contribution. Add the contributions to your monthly budget like any other bill.</p>
 <h2>Step 5: Review every month</h2>
