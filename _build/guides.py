@@ -149,7 +149,7 @@ G = [
 <h2>Step 2: List your regular monthly costs</h2>
 <p>Housing, utilities, groceries, transport, phone, subscriptions and minimum debt payments.</p>
 <h2>Step 3: List every irregular cost</h2>
-<p>Go through last year's bank statements month by month. Typical items: annual subscriptions, credit card annual fees (a <a href="../../credit-card-rewards-bonus-tracker/">credit card rewards tracker spreadsheet</a> shows the next fee date for each card), insurance, car service, Christmas and birthdays, back to school, travel, vet bills and medical costs (a <a href="../../medical-expense-hsa-fsa-tracker/">medical expense tracker spreadsheet</a> shows last year's out-of-pocket total).</p>
+<p>Go through last year's bank statements month by month. Typical items: annual subscriptions, credit card annual fees (a <a href="../../credit-card-rewards-bonus-tracker/">credit card rewards tracker spreadsheet</a> shows the next fee date for each card), insurance, car service, Christmas and birthdays, back to school, travel, vet bills and medical costs.</p>
 <h2>Step 4: Divide each irregular cost by 12</h2>
 <p>That monthly amount is your sinking fund contribution. Add the contributions to your monthly budget like any other bill.</p>
 <h2>Step 5: Review every month</h2>
@@ -205,4 +205,34 @@ G = [
 <h2>No spend challenge FAQ</h2>
 <h3>What counts as essential?</h3><p>Whatever you agree before you start: usually housing, bills, debt payments, planned groceries, transport to work and health costs.</p>
 <h3>What if I break the rules?</h3><p>Note it, don't quit. A month with 25 no spend days still saves a lot more than a normal month.</p>"""),
+("business-expense-tracker-for-taxes",
+ "Business Expense Tracker for Taxes: What to Track + Free Template (2027)",
+ "How to track business expenses for taxes: what to record for each expense, common deductible categories, receipts, mixed-use costs and a free Excel tax deduction tracker.",
+ "free-tax-deduction-tracker", "small-business-income-expense-tracker",
+ """<p>Most small business owners and freelancers don't lose money at tax time because they forgot a rule - they lose it because they can't find the receipts or remember what a payment was for. A simple expense log that you update once a week fixes that. Here is what to track and a free template to do it.</p>
+<p class="win"><strong>Free download:</strong> <a href="../../free-tax-deduction-tracker/">Free Tax Deduction Tracker 2027 (Excel, .xlsx)</a> - expense log with category drop-downs, business use %, receipt check and automatic totals by category and month. Works in Excel and Google Sheets.</p>
+<h2>What to record for every business expense</h2>
+<ul><li><strong>Date</strong> you paid.</li>
+<li><strong>Payee</strong> - the store, supplier or person you paid.</li>
+<li><strong>Category</strong> - e.g. software, advertising, office supplies, phone, travel.</li>
+<li><strong>What it was for</strong> - one short line ("printer ink for client orders"). This is the part people forget, and it is what you need if you are ever asked.</li>
+<li><strong>Amount</strong> and, for mixed-use items, the <strong>business use %</strong>.</li>
+<li><strong>Receipt kept?</strong> Yes or no - so you can chase missing receipts in January, not in April.</li></ul>
+<h2>Common business expense categories</h2>
+<p>Categories differ by country, but most small businesses use a list like this: advertising and marketing, bank and payment fees, car and mileage, contract labor, education and training, equipment, home office, insurance, internet and phone, legal and professional fees, business meals, office supplies, rent and utilities, software and subscriptions, and travel. Keep the list short - 10 to 16 categories is enough - and use the same names your accountant or tax form uses.</p>
+<h2>Mixed-use expenses: use a business %</h2>
+<p>A phone, internet plan or car that you also use privately is usually only partly a business cost. Decide a reasonable business share (for example 40% for a phone), write it next to the expense and track only that part as deductible. The free tracker does this for you: type the amount and the business use %, and it calculates the deductible amount.</p>
+<h2>Receipts: photograph them the same day</h2>
+<p>Take a photo of every paper receipt when you get it and save it in one folder per month (e.g. "2027-01"). In the tracker, mark Receipt = N for anything you don't have yet - those rows turn orange, and the summary shows how much of your deductible total has no receipt.</p>
+<h2>A 10-minute weekly routine</h2>
+<ol><li>Open your bank and card statements for the week.</li>
+<li>Add every business payment to the log (one row each).</li>
+<li>Match receipts, mark Y or N.</li>
+<li>Glance at the summary: total by category and by month.</li></ol>
+<p>If you are self-employed, also set money aside for tax every month - see the <a href="../../freelancer-income-tax-planner/">Self-Employed Tax Planner</a> - and make sure your prices cover it with the free <a href="../../tools/freelance-rate-calculator/">freelance rate calculator</a>. Drivers can log miles in the <a href="../../gig-driver-mileage-earnings-tracker/">Gig Driver Mileage &amp; Earnings Tracker</a>, and household medical bills belong in the <a href="../../medical-expense-hsa-fsa-tracker/">Medical Expense Tracker for Taxes</a>.</p>
+<h2>Business expense tracker FAQ</h2>
+<h3>Is there a free business expense tracker for taxes?</h3><p>Yes. <a href="../../free-tax-deduction-tracker/">Get the free Tax Deduction Tracker (Lite)</a>: up to 200 expenses, category drop-downs, business use %, receipt check and totals by category and month.</p>
+<h3>Can I use it in Google Sheets?</h3><p>Yes. Open Google Sheets, choose File &gt; Import and upload the .xlsx file. The formulas and drop-downs keep working.</p>
+<h3>What is the difference between the free and the full version?</h3><p>The free tracker logs expenses only. The <a href="../../small-business-income-expense-tracker/">Business Expense Tracker for Taxes</a> also logs income and shows monthly profit, margin and a running bank balance on a dashboard; the <a href="../../small-business-bookkeeping-tax-organizer-2026/">Tax Deduction Tracker &amp; Bookkeeping Organizer</a> adds a monthly profit summary.</p>
+<h3>Is this tax advice?</h3><p>No. These are record-keeping tools. What you can deduct depends on your country and situation, so check with a tax professional or your tax authority.</p>"""),
 ]
