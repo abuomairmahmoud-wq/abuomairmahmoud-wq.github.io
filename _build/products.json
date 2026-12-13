@@ -137,7 +137,8 @@
     "Automatic saving and saving %",
     "BUY NOW / Close / Wait / Bought flags",
     "Total budget, planned spend, money left and total saved"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Free: Black Friday countdown</h2><p>Count the days to Black Friday 2027 and test any sale price against your target with the free <a href=\"../tools/black-friday-countdown/\">Black Friday countdown and deal checker</a>.</p></div>"
   },
   {
    "slug": "free-grocery-unit-price-calculator",
@@ -197,7 +198,8 @@
     "BUY NOW flags when a price hits your target",
     "Price Watch log, budget by category and a gift list for 30 people",
     "Countdowns to Black Friday, Cyber Monday and Boxing Day"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Free: Black Friday countdown</h2><p>See how many days are left until Black Friday 2027 (Friday, November 26) and Cyber Monday, and check if a sale price is really a deal, with the free <a href=\"../tools/black-friday-countdown/\">Black Friday countdown and deal checker</a>.</p></div>"
   },
   {
    "slug": "grocery-price-book-deal-finder",
@@ -322,7 +324,8 @@
     "Up to 15 sinking funds with monthly savings amount",
     "1,000-row transaction log",
     "Savings rate and dashboard"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: medical costs</h2><p>Deductibles, dental work and prescriptions are classic sinking-fund items. To log each bill, what insurance paid and your HSA/FSA spending, use the <a href=\"../medical-expense-hsa-fsa-tracker/\">medical expense tracker spreadsheet for taxes</a>.</p></div>"
   },
   {
    "slug": "debt-payoff-calculator",
@@ -926,7 +929,8 @@
     "Dose log with injection site rotation",
     "Protein, water, steps and side effects",
     "Progress dashboard"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: tracking medication costs</h2><p>To keep pharmacy and doctor bills, insurance payments and HSA/FSA spending in one place for tax time, see the <a href=\"../medical-expense-hsa-fsa-tracker/\">medical expense tracker spreadsheet</a>.</p></div>"
   },
   {
    "slug": "gig-driver-mileage-earnings-tracker",
@@ -1090,7 +1094,7 @@
    "cat": "health",
    "price_cents": 499,
    "cover": "hmwbcon8560whuw08n4efyw0lqne",
-   "h1": "Medical Expense Tracker for Taxes: HSA/FSA Excel Tracker for Bills, Receipts and Mileage",
+   "h1": "Medical Expense Tracker Spreadsheet for Taxes: HSA/FSA Excel & Google Sheets Template",
    "desc": "Log every doctor, dentist, pharmacy and vision bill for your household in one Excel file. See what insurance paid and what you paid out of pocket, track HSA and FSA spending, count missing receipts and log medical mileage on one dashboard.",
    "bullets": [
     "Expenses log with automatic out-of-pocket cost per bill",
@@ -1098,7 +1102,31 @@
     "Receipts-missing and awaiting-reimbursement counters",
     "Out-of-pocket by category and family member with charts",
     "Medical mileage log using the rate you enter"
-   ]
+   ],
+   "meta": "Medical expense tracker spreadsheet for taxes (Excel or Google Sheets): log bills, insurance paid, out-of-pocket costs, HSA/FSA spending, receipts and mileage.",
+   "faq": [
+    [
+     "How do I track medical expenses for taxes?",
+     "Log every bill once: date, family member, provider, category (doctor, dental, vision, pharmacy), amount billed and what insurance paid. The tracker works out your out-of-pocket cost for each bill, tracks your HSA and FSA spending, counts missing receipts and totals everything on the dashboard, so the yearly figure is ready at tax time."
+    ],
+    [
+     "Can I deduct medical expenses on my taxes?",
+     "In the US you can only deduct medical and dental expenses if you itemize, and only the part of your unreimbursed qualified expenses above 7.5% of your adjusted gross income (see IRS Publication 502). Example: with an AGI of $60,000 the threshold is $4,500, so $6,200 of expenses gives a $1,700 deduction. Expenses paid with HSA or FSA money cannot be deducted again. This is general information, not tax advice."
+    ],
+    [
+     "Do I need to keep receipts for HSA and FSA spending?",
+     "Yes. Keep records that show each HSA withdrawal was for a qualified medical expense, and FSA administrators often ask for receipts to approve a claim. The tracker's Receipts missing counter shows which bills still need a receipt, and the Awaiting reimbursement counter shows claims you have sent but not been paid for yet."
+    ],
+    [
+     "How do I know how much FSA money I have left to spend?",
+     "The dashboard shows FSA used and FSA left to spend. Many FSAs are use-it-or-lose-it at the end of the plan year, while some plans allow a grace period of up to 2.5 months or a limited carryover, so check your plan's deadline and spend what is left on eligible costs in time."
+    ],
+    [
+     "Can I track mileage to medical appointments?",
+     "Yes. The medical mileage log multiplies the miles you drive to appointments by the rate you enter (for example the current IRS medical mileage rate), so you have a record of trip costs at tax time."
+    ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Medical expense tracker: a worked example</h2><p>Three bills from one month, with an FSA election of $1,200 of which $880 was already used:</p><table class=\"tbl\"><tr><th>Bill</th><th>Billed</th><th>Insurance paid</th><th>Out of pocket</th></tr><tr><td>Dentist (cleaning and filling)</td><td>$420</td><td>$250</td><td>$170</td></tr><tr><td>Pharmacy</td><td>$90</td><td>$60</td><td>$30</td></tr><tr><td>Specialist visit</td><td>$600</td><td>$480</td><td>$120</td></tr><tr><td><strong>Total</strong></td><td>$1,110</td><td>$790</td><td><strong>$320</strong></td></tr></table><p>Paying the $320 out of pocket from the FSA uses up the $320 that was left ($1,200 - $880), so FSA left to spend drops to $0. Any bill still without a receipt shows up in the Receipts missing counter. To plan yearly costs like deductibles and dental work, see the <a href=\"../guides/how-to-make-a-yearly-budget-sinking-funds/\">yearly budget with sinking funds guide</a>, or check where your paycheck goes with the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p></div>"
   },
   {
    "slug": "pet-care-expense-tracker",
