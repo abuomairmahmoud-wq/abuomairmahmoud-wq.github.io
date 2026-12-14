@@ -131,7 +131,7 @@ document.querySelectorAll('.calc input').forEach(e=>e.addEventListener('input',r
  "50/30/20 Budget Calculator",
  "50/30/20 Calculator: Monthly, Biweekly or Weekly Pay",
  "Free 50/30/20 calculator (50 30 20 budget rule): enter your take-home pay and see what goes to needs, wants and savings per paycheck and per month.",
- "<p>The 50/30/20 rule splits take-home pay into 50% needs, 30% wants and 20% savings and debt payoff. Adjust the percentages if your situation is different.</p>",
+ "<p>The 50/30/20 rule splits take-home pay into 50% needs, 30% wants and 20% savings and debt payoff. Adjust the percentages if your situation is different. Planning January? Follow the 7-step <a href=\"../../guides/new-year-budget-2027/\">new year budget 2027</a> guide.</p>",
  """<div class="calc"><div class="row"><label>Take-home pay<input id="bp" type="number" value="4000"></label><label>Paid<select id="bf"><option value="12">Monthly</option><option value="26">Every 2 weeks</option><option value="52">Weekly</option><option value="24">Twice a month</option></select></label></div>
 <div class="row"><label>Needs %<input id="b1" type="number" value="50"></label><label>Wants %<input id="b2" type="number" value="30"></label><label>Savings & debt %<input id="b3" type="number" value="20"></label></div><div class="out" id="bout"></div></div>
 <script>
@@ -191,7 +191,7 @@ document.querySelectorAll('.calc input').forEach(function(e){e.addEventListener(
  "Gig Driver Earnings Calculator",
  "Gig Driver Earnings Calculator: Real Hourly Pay After Gas and Mileage",
  "Free calculator for Uber, Lyft, DoorDash and Instacart drivers: see your real hourly pay after gas and car costs, plus your estimated mileage deduction.",
- "<p>App payouts look higher than what you really keep. Enter a week of driving to see your profit per hour and per mile after gas and other car costs, and a mileage deduction estimate.</p>",
+ "<p>App payouts look higher than what you really keep. Enter a week of driving to see your profit per hour and per mile after gas and other car costs, and a mileage deduction estimate. To log every shift and trip, use the <a href=\"../../gig-driver-mileage-earnings-tracker/\">gig driver mileage tracker</a> spreadsheet.</p>",
  """<div class="calc"><div class="row"><label>Payouts incl. tips<input id="ge" type="number" value="850"></label><label>Hours online<input id="gh" type="number" value="35"></label><label>Miles driven<input id="gm" type="number" value="620"></label></div>
 <div class="row"><label>Fuel price per gallon<input id="gp" type="number" step="0.01" value="3.40"></label><label>Car MPG<input id="gg" type="number" value="28"></label><label>Other car cost per mile (wear, repairs)<input id="gw" type="number" step="0.01" value="0.10"></label><label>Mileage rate per mile for deduction (check irs.gov)<input id="gr" type="number" step="0.005" value="0.70"></label></div>
 <div class="out" id="gout"></div></div>
@@ -206,7 +206,7 @@ document.querySelectorAll('.calc input').forEach(function(e){e.addEventListener(
  "3 Paycheck Months Calculator 2027",
  "3 Paycheck Months 2027: Which Months Have 3 Pay Periods? (Calculator)",
  "3 paycheck months 2027: biweekly Fridays from Jan 1 get January, July and December (27 checks); from Jan 8, April and October. Full table for every payday.",
- "<p>If you are paid every two weeks, most months have two paydays but two (sometimes three) months have three. Enter any recent payday and the calculator lists every payday in the year, highlights the 3-paycheck months and suggests what to do with the extra money.</p>",
+ "<p>If you are paid every two weeks, most months have two paydays but two (sometimes three) months have three. Enter any recent payday and the calculator lists every payday in the year, highlights the 3-paycheck months and suggests what to do with the extra money. Then build your plan with the <a href=\"../../guides/new-year-budget-2027/\">new year budget 2027</a> guide.</p>",
  """<div class="calc"><div class="row"><label>One of your paydays<input id="tp" type="date" value="2027-01-08"></label><label>Year<select id="ty"><option>2026</option><option selected>2027</option><option>2028</option></select></label><label>Take-home pay per paycheck<input id="ta" type="number" value="2000"></label><label>Paid<select id="tf"><option value="14">Every 2 weeks</option><option value="7">Every week</option></select></label></div>
 <div class="out" id="tout"></div></div>
 <script>
