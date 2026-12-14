@@ -935,7 +935,31 @@
    "cat": "business",
    "price_cents": 449,
    "cover": "wmuen2gsz6k48dviifc632t76ssa",
-   "h1": "Gig Driver Mileage Log & Earnings Tracker (Excel)",
+   "h1": "Gig Driver Mileage Tracker: Mileage Log & Earnings Spreadsheet (Excel)",
+   "meta": "Gig driver mileage tracker for Excel or Google Sheets: log business miles, earnings and expenses, get your mileage deduction, profit, $ per hour and $ per mile.",
+   "faq": [
+    [
+     "How do I track mileage as a gig driver?",
+     "Add a row in the mileage log for each shift or trip with the date and the business miles you drove. The tracker totals your business miles and multiplies them by the mileage rate you enter, so your estimated mileage deduction is always up to date."
+    ],
+    [
+     "Does it work for Uber, Lyft, DoorDash and Instacart?",
+     "Yes. It works for any rideshare or delivery platform. Log each shift with its platform, hours, trips, base pay, tips and bonuses, and the platform comparison shows which app pays you best per hour."
+    ],
+    [
+     "How is the mileage deduction calculated?",
+     "Business miles x the rate per mile you enter in the file. For example, 310 miles at $0.70 per mile (the IRS standard business rate for 2025) is $217. Check irs.gov for the rate for the year you are filing."
+    ],
+    [
+     "Why track $ per mile and not just $ per hour?",
+     "Two shifts can pay the same per hour but use very different miles. Dividing your earnings by the miles you drove shows which shifts and platforms really cover your fuel and car costs."
+    ],
+    [
+     "Is this tax advice?",
+     "No. The tracker gives estimates from the numbers you enter and helps you keep organised records. For your own tax return, check the IRS rules or ask a tax professional."
+    ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Gig driver mileage tracker: a worked example</h2><p>One week of delivery driving, logged in the tracker:</p><table class=\"tbl\"><tr><th>Item</th><th>Amount</th></tr><tr><td>Earnings (base pay + tips + bonuses)</td><td>$520.00</td></tr><tr><td>Hours online</td><td>18</td></tr><tr><td>Business miles</td><td>310</td></tr><tr><td>Out-of-pocket expenses (car wash, phone mount)</td><td>$35.00</td></tr></table><p>Earnings per hour: $520 / 18 = <strong>$28.89</strong>. Earnings per mile: $520 / 310 = <strong>$1.68</strong>. At a mileage rate of $0.70 per mile the estimated mileage deduction is 310 x $0.70 = <strong>$217.00</strong>, so the estimated profit for tax is $520 - $217 - $35 = <strong>$268.00</strong>. If you set aside 25% of that, put $67 away for tax this week. The dashboard shows your estimated profit, tax set-aside, $ per hour and $ per mile from everything you log. For a quick one-week estimate, try the free <a href=\"../tools/gig-driver-earnings-calculator/\">gig driver earnings calculator</a>.</p></div>",
    "desc": "Log driving miles, shift earnings and out-of-pocket costs, then see what you actually keep after mileage and expenses on one dashboard. Built for rideshare and delivery drivers.",
    "bullets": [
     "Mileage log with business miles and mileage deduction calculated automatically",
