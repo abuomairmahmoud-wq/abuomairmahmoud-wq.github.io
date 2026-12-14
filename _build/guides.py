@@ -156,8 +156,8 @@ G = [
 <p>Compare actual spending with the plan and adjust. A yearly budget is a plan, not a promise; small corrections each month keep it realistic.</p>
 <p>Start with the free Simple Monthly Budget for your monthly costs, or use the 2027 Annual Budget & Sinking Funds Planner to plan the whole year in one file.</p>"""),
 ("new-year-budget-2027",
- "New Year Budget 2027: A 7-Step Plan (Free Budget Template)",
- "Start 2027 with a budget you can keep: a simple 7-step new year budget plan with sinking funds, 3-paycheck months, the 50/30/20 split and a free Excel template.",
+ "New Year Budget 2027: How to Make a Budget in 7 Steps (Free Template)",
+ "New year budget 2027 in 7 steps: work out your monthly take-home pay, list fixed bills, split the rest 50/30/20, add sinking funds and track weekly. Free Excel template.",
  "free-simple-monthly-budget", "2027-budget-planner-spreadsheet",
  """<p>January is the most popular month to start a budget, and also the month most budgets are abandoned. The difference is usually not willpower but a plan that is too complicated. This 7-step new year budget takes about an hour and gives you one simple sheet to check once a week.</p>
 <h2>1. Look back at the last 3 months</h2>
@@ -169,15 +169,21 @@ G = [
 <h2>4. Split the rest with a simple rule</h2>
 <p>The 50/30/20 rule is a good starting point: about 50% for needs, 30% for wants and 20% for savings and extra debt payments. If your rent is high, 60/20/20 is fine. Try your numbers in the free <a href="../../tools/budget-calculator-50-30-20/">50/30/20 budget calculator</a>.</p>
 <h2>5. Add sinking funds for the yearly costs</h2>
-<p>Paid every two weeks? Check <a href="../../tools/three-paycheck-months-calculator/">which months have 3 paychecks in 2027</a> and plan the extra checks into your sinking funds.</p>
-<p>Car repairs, birthdays, holidays, school costs, annual insurance and next Christmas are not surprises - they just don't happen every month. Divide each yearly cost by 12 and save that amount monthly. Our guide <a href="../how-to-make-a-yearly-budget-sinking-funds/">How to Make a Yearly Budget for 2027 with Sinking Funds</a> shows the full method.</p>
+<p>Car repairs, birthdays, holidays, school costs, annual insurance and next Christmas are not surprises - they just don't happen every month. Divide each yearly cost by 12 and save that amount monthly. Our guide <a href="../how-to-make-a-yearly-budget-sinking-funds/">How to Make a Yearly Budget for 2027 with Sinking Funds</a> shows the full method. Paid every two weeks? Check <a href="../../tools/three-paycheck-months-calculator/">which months have 3 paychecks in 2027</a> and plan the extra checks into your sinking funds.</p>
 <h2>6. Pick one money goal for the year</h2>
 <p>One clear goal beats five vague ones: a $1,000 emergency fund, paying off one credit card, or saving $1,378 with the <a href="../52-week-savings-challenge/">52-week savings challenge</a>. If you have several debts, compare the <a href="../debt-snowball-vs-avalanche/">snowball and avalanche methods</a> first.</p>
 <h2>7. Track weekly, adjust monthly</h2>
 <p>Put a 10-minute check in your calendar every Sunday: type what you spent and see what is left in each category. At the end of January, move money between categories based on what really happened. A budget gets more accurate every month you use it.</p>
+<h2>New year budget 2027: a worked example</h2>
+<p>Say you take home $1,800 every two weeks. Your monthly income is $1,800 x 26 / 12 = <strong>$3,900</strong> (not $3,600). With the 50/30/20 rule:</p>
+<table class="tbl"><tr><th>Category</th><th>Share</th><th>Per month</th></tr><tr><td>Needs (rent, bills, groceries, transport)</td><td>50%</td><td>$1,950</td></tr><tr><td>Wants (eating out, fun, shopping)</td><td>30%</td><td>$1,170</td></tr><tr><td>Savings and extra debt payments</td><td>20%</td><td>$780</td></tr></table>
+<p>Now add the yearly costs as sinking funds: car insurance of $1,080 a year is $90 a month, next Christmas at $900 is $75 a month and a $480 car service is $40 a month - $205 a month in total, taken from wants or savings. Because 26 paychecks do not fit evenly into 12 months, usually two months of the year (three in some years) bring a third paycheck of $1,800 that is not needed for monthly bills; putting two of them into savings or debt adds $3,600 in the year.</p>
 <h2>New year budget FAQ</h2>
 <h3>When should I start my 2027 budget?</h3><p>Any time before your first January paycheck. Many people start between December 26 and January 5, but starting mid-month works too - just budget the money you have left until the next payday.</p>
-<h3>Do I need an app?</h3><p>No. A simple spreadsheet in Excel or Google Sheets works and keeps your data private. Start with the free template below.</p>"""),
+<h3>Do I need an app?</h3><p>No. A simple spreadsheet in Excel or Google Sheets works and keeps your data private. Start with the free template below.</p>
+<h3>What is the easiest way to make a budget for the new year?</h3><p>Start with your monthly take-home pay, subtract fixed bills, then split what is left with a simple rule such as 50/30/20. Add a monthly amount for each yearly cost (sinking funds) and check your spending once a week.</p>
+<h3>How do I budget if I am paid every two weeks?</h3><p>Use paycheck x 26 / 12 as your monthly income and plan your bills around two paychecks a month. The months with a third paycheck (usually two a year) are a bonus for savings, debt or sinking funds.</p>
+<h3>What if I overspend in January?</h3><p>Do not give up on the budget. Move money from another category to cover it, then adjust the plan for February based on what really happened. Most budgets need two or three months of small changes before they fit.</p>"""),
 ("no-spend-challenge",
  "No Spend Challenge: Rules, Ideas and a Free Tracker",
  "How a no spend challenge works: simple rules, what counts as essential, ideas for a no spend weekend, week or month (great for January), and a free tracker spreadsheet.",
@@ -229,7 +235,7 @@ G = [
 <li>Add every business payment to the log (one row each).</li>
 <li>Match receipts, mark Y or N.</li>
 <li>Glance at the summary: total by category and by month.</li></ol>
-<p>If you are self-employed, also set money aside for tax every month - see the <a href="../../freelancer-income-tax-planner/">Self-Employed Tax Planner</a> - and make sure your prices cover it with the free <a href="../../tools/freelance-rate-calculator/">freelance rate calculator</a>. Drivers can log miles in the <a href="../../gig-driver-mileage-earnings-tracker/">Gig Driver Mileage &amp; Earnings Tracker</a>, and household medical bills belong in the <a href="../../medical-expense-hsa-fsa-tracker/">Medical Expense Tracker for Taxes</a>.</p>
+<p>If you are self-employed, also set money aside for tax every month - see the <a href="../../freelancer-income-tax-planner/">Self-Employed Tax Planner</a> - and make sure your prices cover it with the free <a href="../../tools/freelance-rate-calculator/">freelance rate calculator</a>. Drivers can log miles in the <a href="../../gig-driver-mileage-earnings-tracker/">gig driver mileage tracker</a>, and household medical bills belong in the <a href="../../medical-expense-hsa-fsa-tracker/">Medical Expense Tracker for Taxes</a>.</p>
 <h2>Business expense tracker FAQ</h2>
 <h3>Is there a free business expense tracker for taxes?</h3><p>Yes. <a href="../../free-tax-deduction-tracker/">Get the free Tax Deduction Tracker (Lite)</a>: up to 200 expenses, category drop-downs, business use %, receipt check and totals by category and month.</p>
 <h3>Can I use it in Google Sheets?</h3><p>Yes. Open Google Sheets, choose File &gt; Import and upload the .xlsx file. The formulas and drop-downs keep working.</p>
