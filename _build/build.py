@@ -325,7 +325,13 @@ def build():
 <div class="cta" style="background:#eff6ff;border-color:#bfdbfe"><h3>Want the full version? {E(pd[1])}</h3><p>{E(short(pd[6], 180))}</p><a class="btn" href="../../{pd[0]}/">See {E(pd[1])}: {pr(pd)}</a></div></article>"""
         art = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "datePublished": TODAY, "dateModified": TODAY,
                "author": {"@type": "Organization", "name": "LaunchKit Labs"}, "publisher": {"@type": "Organization", "name": "LaunchKit Labs"}, "image": IMG + pd[4]}
-        page(f"guides/{slug}/index.html", title, desc, body, img=IMG + pd[4], jsonld=[art], typ="article")
+        gj = [art]
+        if "FAQ</h2>" in content:
+            import re as _re
+            qa = _re.findall(r"<h3>(.*?)</h3><p>(.*?)</p>", content.split("FAQ</h2>", 1)[1], _re.S)
+            if qa:
+                gj.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": html.unescape(_re.sub(r"<[^>]+>", "", q)), "acceptedAnswer": {"@type": "Answer", "text": html.unescape(_re.sub(r"<[^>]+>", "", a))}} for q, a in qa]})
+        page(f"guides/{slug}/index.html", title, desc, body, img=IMG + pd[4], jsonld=gj, typ="article")
         urls.append(BASE + f"/guides/{slug}/")
         gl += f'<li style="margin:10px 0"><a href="{slug}/"><strong>{E(title)}</strong></a><br><span style="color:var(--mut)">{E(desc)}</span></li>'
     page("guides/index.html", "Money-Saving Guides: Budgeting, Deals & Grocery Savings | LaunchKit Labs",
