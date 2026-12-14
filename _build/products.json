@@ -1553,6 +1553,22 @@
    "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">What to track for taxes</h2><p>Not sure what to record for each expense? Read <a href=\"../guides/business-expense-tracker-for-taxes/\">Business Expense Tracker for Taxes: What to Track</a>. Need income and profit too? See the <a href=\"../small-business-income-expense-tracker/\">Business Expense Tracker for Taxes</a> (full version).</p></div>"
   },
   {
+   "slug": "free-freelance-rate-calculator",
+   "title": "Free Freelance Rate Calculator (Lite)",
+   "cat": "free",
+   "price_cents": 0,
+   "cover": "2uq29cwocwgoi509lgybscwzt2ag",
+   "h1": "Free Freelance Rate Calculator Excel: Hourly Rate, Day Rate and Project Quote",
+   "desc": "A free Excel freelance rate calculator: type your take-home income goal, business costs, tax %, weeks off and billable hours, and it works out your minimum and recommended hourly rate, day rate, week rate, project price and monthly revenue target. Works in any currency, in Excel or Google Sheets.",
+   "bullets": [
+    "10 yellow input cells with a tip next to each one",
+    "Minimum hourly rate (below this you lose money) and recommended hourly rate",
+    "Day rate, week rate and project price with contingency",
+    "Monthly revenue target and billable hours per year"
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Try it online first</h2><p>Use the same formulas in your browser with the free <a href=\"../tools/freelance-rate-calculator/\">freelance rate calculator</a>. Need quotes and packages too? See the <a href=\"../dazzx/\">Freelance Pricing Calculator &amp; Quote Builder</a>, and track what clients owe with the free <a href=\"../free-invoice-tracker/\">Invoice Tracker (Lite)</a>.</p></div>"
+  },
+  {
    "slug": "loan-amortization-schedule-excel",
    "title": "Loan Amortization Schedule with Extra Payments",
    "cat": "money",
