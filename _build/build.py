@@ -114,11 +114,11 @@ def page(path, title, desc, body, canon=None, img=None, jsonld=None, typ="websit
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{canon}">
 <meta property="og:type" content="{typ}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canon}"><meta property="og:image" content="{img}"><meta property="og:site_name" content="LaunchKit Labs">
 <meta name="twitter:card" content="summary_large_image"><meta name="p:domain_verify" content="1035c7f2c4361dd960e4be7650a13619"><link rel="stylesheet" href="{rel(path)}style.css">{ld}</head><body>
-<header><div class="w"><a class="logo" href="{rel(path)}">LaunchKit Labs</a><nav><a href="{rel(path)}tools/">Free calculators</a><a href="{rel(path)}free/">Free templates</a><a href="{rel(path)}#all">All templates</a><a href="{rel(path)}guides/">Guides</a><a href="{rel(path)}deals/">Deals</a><a href="{rel(path)}services/">Hire me</a><a href="https://www.teepublic.com/user/launchkittees" rel="noopener">Shirts &amp; gifts</a></nav></div></header>
+<header><div class="w"><a class="logo" href="{rel(path)}">LaunchKit Labs</a><nav><a href="{rel(path)}tools/">Free calculators</a><a href="{rel(path)}free/">Free templates</a><a href="{rel(path)}#all">All templates</a><a href="{rel(path)}guides/">Guides</a><a href="{rel(path)}deals/">Deals</a><a href="{rel(path)}services/">Hire me</a><a href="{rel(path)}affiliates/">Affiliates - earn 50%</a><a href="https://www.teepublic.com/user/launchkittees" rel="noopener">Shirts &amp; gifts</a></nav></div></header>
 <div style="background:#b91c1c;color:#fff;text-align:center;padding:10px 12px;font-weight:700;font-size:15px"><a href="https://mahmoudian113.gumroad.com/l/qbgmon" style="color:#fff">Free Christmas activity pages for kids - download the 8-page sampler</a></div>
 {body}
 <footer><div class="w"><p><strong style="color:#fff">LaunchKit Labs</strong>: practical Excel templates, planners and calculators. Instant download, no subscriptions.</p>
-<p><a href="{rel(path)}tools/">Free calculators</a> · <a href="{rel(path)}free/">Free templates</a> · <a href="{rel(path)}guides/">Guides</a> · <a href="{rel(path)}deals/">Deals &amp; buying guides</a> · <a href="https://www.teepublic.com/user/launchkittees" rel="noopener">Shirts &amp; gifts</a> · <a href="https://mahmoudian113.gumroad.com" rel="noopener">Shop on Gumroad</a> · <a href="https://payhip.com/BestLaunchKitLabs" rel="noopener">Payhip store</a> · <a href="https://mahmoudian113.gumroad.com/affiliates" rel="noopener">Earn 30% as an affiliate</a></p>
+<p><a href="{rel(path)}tools/">Free calculators</a> · <a href="{rel(path)}free/">Free templates</a> · <a href="{rel(path)}guides/">Guides</a> · <a href="{rel(path)}deals/">Deals &amp; buying guides</a> · <a href="https://www.teepublic.com/user/launchkittees" rel="noopener">Shirts &amp; gifts</a> · <a href="https://mahmoudian113.gumroad.com" rel="noopener">Shop on Gumroad</a> · <a href="https://payhip.com/BestLaunchKitLabs" rel="noopener">Payhip store</a> · <a href="{rel(path)}affiliates/">Affiliates - earn 50%</a></p>
 {('<p><a class="kofi" href="'+KOFI+'" rel="noopener">☕ Support LaunchKit Labs on Ko-fi</a></p>') if KOFI else ''}
 <p>Templates are planning tools, not financial, legal, tax or medical advice. © {datetime.date.today().year} LaunchKit Labs</p></div></footer><script src="https://gumroad.com/js/gumroad.js"></script></body></html>"""
     full = os.path.join(OUT, path)
@@ -258,6 +258,32 @@ def build():
          "Hire a freelancer to build a custom Excel or Google Sheets dashboard, an automatic weekly sales report from your CSV exports, or AI prompt templates for your business. Fixed prices from $20.",
          body, jsonld=svcld)
     urls.append(BASE + "/services/")
+    # ---------- affiliate program page ----------
+    AFFP = [("iwbyc", "Team Manager Excel Bundle", "6 Excel templates with dashboards for managers and small-business owners."),
+            ("wxcihf", "Home Admin Excel Bundle", "7 household trackers - a good fit for budgeting and family-organisation audiences."),
+            ("druthz", "Family Library Bundle", "18 English and Arabic PDFs for families and teachers."),
+            ("employee-shift-schedule-pto-tracker", "Employee Shift Schedule & PTO Tracker", "A weekly staff schedule and PTO tracker for small teams."),
+            ("vihaee", "Money Made Simple After 50", "Money basics for readers over 50."),
+            ("zqkrl", "Christmas Color by Number for Adults", "A seasonal printable for crafts and holiday audiences.")]
+    JOIN = "https://mahmoudian113.gumroad.com/affiliates"
+    alist = "".join(f'<li style="margin:10px 0"><a href="{GUM}{s_}" rel="noopener"><strong>{E(n)}</strong></a>{" (" + pr(BYSLUG[s_]) + ")" if s_ in BYSLUG else ""}<br><span style="color:var(--mut)">{E(t)}</span></li>' for s_, n, t in AFFP)
+    afaq = [("Who pays the commission?", "Gumroad handles the payment. When someone buys through your affiliate link, Gumroad tracks the sale and pays your 50% share to your Gumroad account."),
+            ("Does it cost anything to join?", "No. Joining is free - you only need a free Gumroad account."),
+            ("How are referrals tracked?", "Tracking and cookies are handled by Gumroad through your personal affiliate link, so you do not need to install anything on your site."),
+            ("Which products can I promote?", "All paid LaunchKit Labs products on Gumroad pay 50% commission. Free products have no commission, but they are a good way to introduce your audience to the shop.")]
+    afaqhtml = "".join(f"<h3>{E(q)}</h3><p>{E(a)}</p>" for q, a in afaq)
+    abody = f"""<section class="hero"><div class="w"><h1>Earn 50% Promoting Excel Templates &amp; Printables</h1><p>The LaunchKit Labs affiliate program pays a 50% commission on every paid product you refer. It is free to join with a Gumroad account.</p><a class="btn" href="{JOIN}" rel="noopener">Join the affiliate program</a></div></section>
+<main class="w" style="padding-top:24px"><div class="box" style="margin-bottom:20px"><h2 style="margin-top:0">What it is</h2><p>LaunchKit Labs sells practical Excel templates, planners, calculators and printables on Gumroad. As an affiliate you share your own link to any paid product and earn <strong>50% of each sale you refer</strong>, on all paid products in the shop.</p>
+<h2>Who it suits</h2><ul class="ck"><li>Bloggers writing about budgeting, productivity or home organisation</li><li>YouTubers who show spreadsheets, planners or printables</li><li>Teachers and parents sharing classroom and family resources</li><li>Budget and personal-finance creators</li><li>Small-business creators writing for managers and owners</li></ul>
+<h2>How it works in 3 steps</h2><ol><li><strong>Join:</strong> open the <a href="{JOIN}" rel="noopener">LaunchKit Labs affiliate page</a> on Gumroad and sign up with a free Gumroad account.</li><li><strong>Share:</strong> use your affiliate link in a post, video description, newsletter or resource list.</li><li><strong>Earn:</strong> when someone buys a paid product through your link, you receive 50% of the sale, paid by Gumroad.</li></ol></div>
+<div class="box" style="margin-bottom:20px"><h2 style="margin-top:0">Best products to promote</h2><ul style="list-style:none;padding:0">{alist}</ul><p>Browse <a href="../#all">all templates</a> to find products that match your audience.</p></div>
+<div class="box faq"><h2 style="margin-top:0">Affiliate program FAQ</h2>{afaqhtml}</div>
+<div class="cta"><h3>Ready to start?</h3><p>Free to join. 50% commission on every paid product.</p><a class="btn" href="{JOIN}" rel="noopener">Join on Gumroad</a></div></main>"""
+    afld = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in afaq]}]
+    page("affiliates/index.html", "Earn 50% Promoting Excel Templates & Printables - LaunchKit Labs Affiliate Program",
+         "Join the LaunchKit Labs affiliate program free with a Gumroad account and earn 50% of every paid Excel template or printable sale you refer. Payments and tracking handled by Gumroad.",
+         abody, jsonld=afld)
+    urls.append(BASE + "/affiliates/")
 
     # ---------- free page ----------
     fr = [p for p in P if p[3] == 0]
