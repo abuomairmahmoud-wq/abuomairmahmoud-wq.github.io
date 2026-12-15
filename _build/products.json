@@ -1080,7 +1080,7 @@
    "price_cents": 399,
    "cover": "vfzzpli7v7ixhrn845juptvoi071",
    "h1": "Utility Bill Analysis Spreadsheet: Track Electricity, Gas & Water Costs (Excel)",
-   "meta": "Utility bill analysis spreadsheet for Excel or Google Sheets: log electricity, gas and water bills, get the cost per kWh or therm and spot price rises fast.",
+   "meta": "Utility bill analysis spreadsheet and utility bill tracker for Excel or Google Sheets: log electricity, gas and water bills, see cost per kWh and due dates.",
    "faq": [
     [
      "How do I analyse my utility bills in a spreadsheet?",
@@ -1097,9 +1097,21 @@
     [
      "Can I track off-peak electricity separately?",
      "There is no separate time-of-use calculation, but you can rename one of the utilities in Settings (for example Electricity off-peak) and log the off-peak kWh and cost from your bill on its own row to compare its cost per kWh."
+    ],
+    [
+     "Can I use it as a utility bill tracker for due dates and unpaid bills?",
+     "Yes. Each bill row has a due date, a paid tick box and a paid-on date, and the dashboard shows how many bills are unpaid and the amount still due, so it works as a utility bill tracker as well as an analysis sheet."
+    ],
+    [
+     "How many months of utility bills can I track?",
+     "The bill log has 200 rows. With six utilities billed monthly that is 72 rows a year, so about two and a half years of bills before you need to add rows or start a new copy."
+    ],
+    [
+     "What is utility expense tracking and how often should I do it?",
+     "Utility expense tracking means writing down every utility bill with its usage and cost, so you can see seasonal patterns and price changes. Entering each bill when it arrives takes a minute; review the monthly summary once a month and use the yearly average when you set your budget, for example in the free 50/30/20 calculator."
     ]
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Utility bill analysis: a worked example</h2><p>A lower bill does not always mean a better month. Compare two electricity bills by cost per kWh:</p><table class=\"tbl\"><tr><th>Month</th><th>Bill</th><th>Usage</th><th>Cost per kWh</th></tr><tr><td>January</td><td>$150.00</td><td>1,000 kWh</td><td>$0.150</td></tr><tr><td>February</td><td>$147.00</td><td>840 kWh</td><td>$0.175</td></tr></table><p>February's bill was only $3 lower even though you used 16% less electricity, because the price per kWh rose by about 17%. That points to a price or tariff change, not just your usage. The tracker shows this cost per unit for every bill, so changes like this stand out. To fit your bills into a monthly plan, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p></div>",
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Utility bill analysis: a worked example</h2><p>A lower bill does not always mean a better month. Compare two electricity bills by cost per kWh:</p><table class=\"tbl\"><tr><th>Month</th><th>Bill</th><th>Usage</th><th>Cost per kWh</th></tr><tr><td>January</td><td>$150.00</td><td>1,000 kWh</td><td>$0.150</td></tr><tr><td>February</td><td>$147.00</td><td>840 kWh</td><td>$0.175</td></tr></table><p>February's bill was only $3 lower even though you used 16% less electricity, because the price per kWh rose by about 17%. That points to a price or tariff change, not just your usage. The tracker shows this cost per unit for every bill, so changes like this stand out. </p><h3>Set a yearly utility budget</h3><p>Add up the last 12 months in the monthly summary and divide by 12. Example: electricity bills of $1,560, gas of $720 and water of $480 in a year total $2,760, or <strong>$230 a month</strong>. Budgeting $230 every month covers the expensive winter or summer months without a surprise. To fit that number into a monthly plan, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p></div>",
    "desc": "Analyse your utility bills in one Excel file: log every electricity, gas, water, internet and phone bill with its usage, and the tracker works out the cost per unit (per kWh, therm, m3 or gallon) so you can spot price rises and high-usage months. The monthly summary compares spend with your budget, and the dashboard shows unpaid bills and your most expensive month. Works in any currency.",
    "bullets": [
     "Bill log (200 rows): bill month, utility, provider, usage, unit, amount, due date, paid and paid-on date",
