@@ -165,7 +165,7 @@ G = [
 <h2>2. Write down your monthly take-home pay</h2>
 <p>Use the money that lands in your account after tax. If you are paid every two weeks, your monthly income is <strong>paycheck x 26 / 12</strong>, not paycheck x 2. Some months of 2027 will have three paydays; check yours with the free <a href="../../tools/three-paycheck-months-calculator/">3 paycheck months 2027 calculator</a> and plan those extra checks for savings or debt.</p>
 <h2>3. List fixed bills first</h2>
-<p>Rent or mortgage, utilities, insurance, phone, internet, subscriptions and minimum debt payments. Cancel or downgrade any subscription you did not use in December.</p>
+<p>Rent or mortgage, utilities, insurance, phone, internet, subscriptions and minimum debt payments. For utilities, use your average month from a <a href="../../utility-bill-energy-usage-tracker/">utility bill tracker</a>, not the cheapest bill. Cancel or downgrade any subscription you did not use in December.</p>
 <h2>4. Split the rest with a simple rule</h2>
 <p>The 50/30/20 rule is a good starting point: about 50% for needs, 30% for wants and 20% for savings and extra debt payments. If your rent is high, 60/20/20 is fine. Try your numbers in the free <a href="../../tools/budget-calculator-50-30-20/">50/30/20 budget calculator</a>.</p>
 <h2>5. Add sinking funds for the yearly costs</h2>
@@ -207,7 +207,7 @@ G = [
 <li>Walks, home workouts, board-game nights.</li>
 <li>Swap, sell or donate things you no longer use.</li></ul>
 <h2>Step 5: Move the money you saved</h2>
-<p>At the end, compare what you spent with a normal month and move the difference straight to savings or a debt payment - otherwise it tends to disappear. Then use what you learned to set realistic categories in your <a href="../new-year-budget-2027/">2027 budget</a>.</p>
+<p>At the end, compare what you spent with a normal month and move the difference straight to savings or a debt payment - otherwise it tends to disappear. Then use what you learned to set realistic categories (the <a href="../../tools/budget-calculator-50-30-20/">50/30/20 calculator</a> gives a quick starting split) in your <a href="../new-year-budget-2027/">2027 budget</a>.</p>
 <h2>No spend challenge FAQ</h2>
 <h3>What counts as essential?</h3><p>Whatever you agree before you start: usually housing, bills, debt payments, planned groceries, transport to work and health costs.</p>
 <h3>What if I break the rules?</h3><p>Note it, don't quit. A month with 25 no spend days still saves a lot more than a normal month.</p>"""),
