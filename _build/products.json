@@ -326,6 +326,7 @@
   },
   {
    "slug": "debt-payoff-calculator",
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Compare the two methods first</h2><p>Not sure which order to pay your debts in? Enter them in the free <a href=\"../tools/debt-snowball-calculator/\">snowball vs avalanche calculator</a> to see which method is faster and how much interest each one costs. Then use this workbook to plan and track every payment.</p></div>",
    "title": "Debt Payoff Strategy Calculator",
    "cat": "money",
    "price_cents": 399,
@@ -1170,6 +1171,7 @@
   },
   {
    "slug": "free-debt-snowball-tracker",
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Snowball or avalanche?</h2><p>This tracker follows the debt snowball. To check whether the avalanche (highest APR first) would save you more, run your debts through the free <a href=\"../tools/debt-snowball-calculator/\">debt snowball vs avalanche calculator</a> first.</p></div>",
    "title": "Free Debt Snowball Tracker (Lite)",
    "cat": "free",
    "price_cents": 0,
@@ -1461,6 +1463,7 @@
   },
   {
    "slug": "hours-worked-tracker-timesheet",
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Freelancer? Price your hours</h2><p>Once you know how many hours you really work, set a rate that covers them. The <a href=\"../dazzx/\">freelance pricing calculator download</a> turns your income goal, costs and billable hours into a minimum and recommended hourly rate, quotes and packages.</p></div>",
    "title": "Hours Worked Tracker & Timesheet",
    "cat": "business",
    "price_cents": 399,
@@ -2069,7 +2072,7 @@
    "cat": "creators",
    "price_cents": 399,
    "cover": "vcle737t0pm46byubu96j87oa1gv",
-   "h1": "Freelance Pricing Calculator Download: Excel Hourly Rate",
+   "h1": "Freelance Excel Work Hourly Rate Calculator: Pricing Calculator Download",
    "desc": "Know your minimum freelance rate, send confident quotes and stop working below cost. An Excel workbook with 6 tabs plus a 5-page Start Here guide with copy-paste scripts.",
    "bullets": [
     "Rate Calculator: minimum and recommended hourly, day and week rate from your income goal, costs and billable hours",
@@ -2078,7 +2081,7 @@
     "Project Check: ACCEPT, NEGOTIATE or WALK AWAY for a client's budget",
     "Works in Excel, Google Sheets and Numbers (no macros)"
    ],
-   "meta": "Freelance pricing calculator download for Excel: work out your minimum and recommended hourly rate, then build project quotes and packages. Works in Google Sheets.",
+   "meta": "Work out your freelance hourly rate in Excel: this freelance pricing calculator download gives your minimum and recommended rate, then builds quotes and packages.",
    "faq": [
     [
      "How do I calculate my freelance hourly rate in Excel?",
@@ -2095,9 +2098,21 @@
     [
      "What should I do when a client's budget is too low?",
      "Type the client's budget and expected hours into the Project Check tab. It says ACCEPT, NEGOTIATE or WALK AWAY and shows the price you should ask. The Start Here guide includes a copy-paste script for answering \"too expensive\"."
+    ],
+    [
+     "What hourly rate should I charge for freelance Excel work?",
+     "Start from your own numbers, not a guess: income goal, business costs, tax and the hours you can really bill. With a $60,000 goal, $6,000 of costs, 25% tax and 60% billable time the minimum is about $79.71 an hour. Then compare that with what clients in your niche pay, and quote repeatable Excel jobs per project rather than per hour."
+    ],
+    [
+     "Is this a download or an online calculator?",
+     "It is a download: an Excel .xlsx workbook with 6 tabs plus a 5-page Start Here guide, which also opens in Google Sheets and Numbers. If you only need a quick number, the free online freelance rate calculator on this site uses the same basic math."
+    ],
+    [
+     "How much does billable time change my hourly rate?",
+     "A lot. To earn the same $88,000 before tax over 46 weeks of 40 hours, you need about $95.65 an hour at 50% billable time, $79.71 at 60% and $63.77 at 75%."
     ]
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Freelance hourly rate: a worked example</h2><p>The basic math behind a minimum freelance rate is income goal plus costs, grossed up for tax, divided by the hours you can really bill:</p><table class=\"tbl\"><tr><th>Step</th><th>Example</th></tr><tr><td>Take-home income goal + business costs</td><td>$60,000 + $6,000 = $66,000</td></tr><tr><td>Revenue needed at 25% tax</td><td>$66,000 / 0.75 = $88,000</td></tr><tr><td>Billable hours (46 weeks x 40 hours x 60%)</td><td>1,104 hours</td></tr><tr><td>Minimum hourly rate</td><td>$88,000 / 1,104 = $79.71</td></tr><tr><td>With a 20% safety buffer</td><td>about $95.65 per hour or $765 a day</td></tr><tr><td>25-hour project + 15% contingency</td><td>about $2,750</td></tr></table><p>Try these numbers with your own figures in the free <a href=\"../tools/freelance-rate-calculator/\">freelance rate calculator</a>. This workbook takes the same inputs further: quotes, packages, a project check and a rate review of finished projects.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Freelance hourly rate: a worked example</h2><p>The basic math behind a minimum freelance rate is income goal plus costs, grossed up for tax, divided by the hours you can really bill:</p><table class=\"tbl\"><tr><th>Step</th><th>Example</th></tr><tr><td>Take-home income goal + business costs</td><td>$60,000 + $6,000 = $66,000</td></tr><tr><td>Revenue needed at 25% tax</td><td>$66,000 / 0.75 = $88,000</td></tr><tr><td>Billable hours (46 weeks x 40 hours x 60%)</td><td>1,104 hours</td></tr><tr><td>Minimum hourly rate</td><td>$88,000 / 1,104 = $79.71</td></tr><tr><td>With a 20% safety buffer</td><td>about $95.65 per hour or $765 a day</td></tr><tr><td>25-hour project + 15% contingency</td><td>about $2,750</td></tr></table><h3 style=\"margin-bottom:6px\">Minimum hourly rate by billable time</h3><table class=\"tbl\"><tr><th>Billable share (46 weeks x 40 hours)</th><th>Billable hours</th><th>Minimum rate for $88,000</th></tr><tr><td>50%</td><td>920</td><td>$95.65</td></tr><tr><td>60%</td><td>1,104</td><td>$79.71</td></tr><tr><td>75%</td><td>1,380</td><td>$63.77</td></tr></table><p>Try these numbers with your own figures in the free <a href=\"../tools/freelance-rate-calculator/\">freelance rate calculator</a>. This workbook takes the same inputs further: quotes, packages, a project check and a rate review of finished projects.</p></div>"
   },
   {
    "slug": "gozukj",
