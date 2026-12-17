@@ -322,7 +322,8 @@
     "Up to 15 sinking funds with monthly savings amount",
     "1,000-row transaction log",
     "Savings rate and dashboard"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Extra paychecks for your sinking funds</h2><p>Biweekly pay gives you two or three months with 3 paychecks. Check yours with the free <a href=\"../tools/three-paycheck-months-calculator/\">3 payday months 2027 calculator</a> and send them straight to your sinking funds.</p></div>"
   },
   {
    "slug": "debt-payoff-calculator",
@@ -1519,7 +1520,8 @@
     "Sent and received columns for this year and last year",
     "Card + domestic or international postage cost per card",
     "Dashboard: cards to write, received, total cost, budget left and cards by group chart"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Plan the whole Christmas budget</h2><p>Cards, postage and gifts add up. Work out how much to spend per person with the free <a href=\"../tools/christmas-budget-calculator/\">Christmas budget calculator</a>.</p></div>"
   },
   {
    "slug": "2027-budget-planner-spreadsheet",
@@ -1534,7 +1536,8 @@
     "1,000-row transaction log with category drop-down",
     "Monthly Budget: budget vs actual, left over and Over budget flag for any month",
     "Yearly Budget: every category across 12 months, plus a dashboard with savings rate and 2 charts"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Paid every two weeks?</h2><p>Find your 3 payday months in 2027 with the free <a href=\"../tools/three-paycheck-months-calculator/\">3 paycheck months 2027 calculator</a>, then plan those extra paychecks in this budget.</p></div>"
   },
   {
    "slug": "free-invoice-tracker",
@@ -1626,7 +1629,8 @@
     "Participants list with 3 wishlist ideas and sizes / likes per person",
     "Printable slips for every giver",
     "Gift tracker and dashboard: bought, wrapped, delivered, total spent and over-budget check"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Set a spending limit first</h2><p>Not sure what limit to set? The free <a href=\"../tools/christmas-budget-calculator/\">Christmas budget calculator</a> shows how much you can spend per person.</p></div>"
   },
   {
    "slug": "free-workout-log",
@@ -1778,7 +1782,8 @@
     "Shopping list by aisle and December 2026 calendar",
     "Week-by-week countdown checklist",
     "US Letter PDF, prints fine on A4"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">How much to spend per person?</h2><p>Before you fill in the budget page, try the free <a href=\"../tools/christmas-budget-calculator/\">Christmas budget calculator</a> to get a gift limit for each person.</p></div>"
   },
   {
    "slug": "kywxs",
@@ -1970,7 +1975,8 @@
     "Bill Payment Tracker, Debt Payoff Calculator, Savings Challenge Tracker",
     "Net Worth & Dividend Tracker",
     "Excel Budgeting in 7 Days mini course + setup guide"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Which months have 3 paychecks in 2027?</h2><p>Use the free <a href=\"../tools/three-paycheck-months-calculator/\">3 paycheck months calculator</a> to see your extra-paycheck months before you build your 2027 plan.</p></div>"
   },
   {
    "slug": "fexvgd",
