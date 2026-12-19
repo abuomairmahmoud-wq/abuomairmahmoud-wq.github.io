@@ -185,9 +185,9 @@ G = [
 <h3>How do I budget if I am paid every two weeks?</h3><p>Use paycheck x 26 / 12 as your monthly income and plan your bills around two paychecks a month. The months with a third paycheck (usually two a year) are a bonus for savings, debt or sinking funds.</p>
 <h3>What if I overspend in January?</h3><p>Do not give up on the budget. Move money from another category to cover it, then adjust the plan for February based on what really happened. Most budgets need two or three months of small changes before they fit.</p>"""),
 ("no-spend-challenge",
- "No Spend Challenge: Rules, Ideas and a Free Tracker",
- "How a no spend challenge works: simple rules, what counts as essential, ideas for a no spend weekend, week or month (great for January), and a free tracker spreadsheet.",
- "free-habit-tracker", "2027-budget-planner-spreadsheet",
+ "No Spend January 2027: Challenge Rules, Ideas and a Free Printable Tracker",
+ "How to do a no spend challenge in January 2027: simple rules, what counts as essential, free ideas for a no spend month, and a free printable tracker and calendar (PDF).",
+ "free-no-spend-january-tracker", "2027-budget-planner-spreadsheet",
  """<p>A no spend challenge is a set period - a weekend, a week or a whole month - where you buy only the essentials you agreed on in advance. It is popular in January after holiday spending, and it works because it turns "spend less" into a clear yes/no rule for each day.</p>
 <h2>Step 1: Choose the length</h2>
 <ul><li><strong>No spend weekend:</strong> a good first try.</li>
@@ -201,6 +201,7 @@ G = [
 <li>Tell your family or partner, so plans can be free ones.</li></ul>
 <h2>Step 4: Track every no spend day</h2>
 <p>Mark each day you kept your rules. Seeing a streak grow is what keeps most people going. A habit tracker works perfectly: make "No spend day" one of your habits and type an x on each successful day. The free Habit Tracker below shows your completion rate automatically.</p>
+<p class="win"><strong>Free printable:</strong> <a href="../../free-no-spend-january-tracker/">No Spend January 2027 Tracker (PDF)</a> - rules page, a January 2027 colour-in calendar, a money saved log and an end-of-month review. Print it and stick it on the fridge.</p>
 <h2>Free and cheap ideas for a no spend month</h2>
 <ul><li>Cook from what is already in the freezer and pantry ("pantry challenge").</li>
 <li>Library books, films and free museum days.</li>
@@ -209,6 +210,8 @@ G = [
 <h2>Step 5: Move the money you saved</h2>
 <p>At the end, compare what you spent with a normal month and move the difference straight to savings or a debt payment - otherwise it tends to disappear. Then use what you learned to set realistic categories (the <a href="../../tools/budget-calculator-50-30-20/">50/30/20 calculator</a> gives a quick starting split) in your <a href="../new-year-budget-2027/">2027 budget</a>.</p>
 <h2>No spend challenge FAQ</h2>
+<h3>When does No Spend January 2027 start?</h3><p>Most people start on Friday, January 1, 2027 and finish on Sunday, January 31 - 31 days. Write your rules before the 1st so the first weekend is easy.</p>
+<h3>Is there a free No Spend January printable?</h3><p>Yes - the <a href="../../free-no-spend-january-tracker/">free No Spend January 2027 Tracker</a> has a rules page, a January 2027 calendar, a money saved log and a review page (4-page PDF).</p>
 <h3>What counts as essential?</h3><p>Whatever you agree before you start: usually housing, bills, debt payments, planned groceries, transport to work and health costs.</p>
 <h3>What if I break the rules?</h3><p>Note it, don't quit. A month with 25 no spend days still saves a lot more than a normal month.</p>"""),
 ("business-expense-tracker-for-taxes",

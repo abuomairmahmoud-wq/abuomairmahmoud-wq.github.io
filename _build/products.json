@@ -1571,6 +1571,22 @@
    "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">What to track for taxes</h2><p>Not sure what to record for each expense? Read <a href=\"../guides/business-expense-tracker-for-taxes/\">Business Expense Tracker for Taxes: What to Track</a>. Need income and profit too? See the <a href=\"../small-business-income-expense-tracker/\">Business Expense Tracker for Taxes</a> (full version).</p></div>"
   },
   {
+   "slug": "free-no-spend-january-tracker",
+   "title": "Free No Spend January 2027 Tracker (Printable)",
+   "cat": "free",
+   "price_cents": 0,
+   "cover": "u2obm2ez6ve61blapt12429oxcpp",
+   "h1": "Free No Spend January 2027 Challenge Printable (31-Day Tracker PDF)",
+   "desc": "A free 4-page printable for the No Spend January 2027 challenge: write your allowed and not-allowed rules, colour one box a day on the January 2027 calendar, log every purchase you skipped and review the month on January 31.",
+   "bullets": [
+    "Start Here page: allowed (needs) and not allowed (wants) rule lists, your why and your goal",
+    "January 2027 calendar tracker (Monday start) with a saved $ line for every day",
+    "Money Saved Log: what you skipped, amount saved and where the money went",
+    "End of January review questions + links to free budget tools for 2027"
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">How to run a no spend month</h2><p>Read <a href=\"../guides/no-spend-challenge/\">No Spend January 2027: Challenge Rules and Ideas</a>, then plan the rest of the year with the <a href=\"../guides/new-year-budget-2027/\">New Year Budget 2027 guide</a> and the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p></div>"
+  },
+  {
    "slug": "free-freelance-rate-calculator",
    "title": "Free Freelance Rate Calculator (Lite)",
    "cat": "free",
