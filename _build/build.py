@@ -413,10 +413,11 @@ def build():
 
     # ---------- 404, robots, sitemap ----------
     page("404.html", "Page not found | LaunchKit Labs", "Page not found.", '<article><h1>Page not found</h1><p><a href="/">Go to the home page</a></p></article>', canon=BASE + "/")
-    open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+    open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/sitemap.txt\n")
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n"
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
+    open(os.path.join(OUT, "sitemap.txt"), "w").write("\n".join(urls) + "\n")
     return urls
 
 
