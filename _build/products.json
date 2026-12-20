@@ -137,7 +137,8 @@
     "Automatic saving and saving %",
     "BUY NOW / Close / Wait / Bought flags",
     "Total budget, planned spend, money left and total saved"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Free: Black Friday countdown</h2><p>Count the days to Black Friday 2027 and test any sale price against your target with the free <a href=\"../tools/black-friday-countdown/\">Black Friday countdown and deal checker</a>.</p></div>"
   },
   {
    "slug": "free-grocery-unit-price-calculator",
@@ -197,7 +198,8 @@
     "BUY NOW flags when a price hits your target",
     "Price Watch log, budget by category and a gift list for 30 people",
     "Countdowns to Black Friday, Cyber Monday and Boxing Day"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Free: Black Friday countdown</h2><p>See how many days are left until Black Friday 2027 (Friday, November 26) and Cyber Monday, and check if a sale price is really a deal, with the free <a href=\"../tools/black-friday-countdown/\">Black Friday countdown and deal checker</a>.</p></div>"
   },
   {
    "slug": "grocery-price-book-deal-finder",
@@ -307,7 +309,8 @@
     "Assign each bill to a paycheck",
     "Red warning when a paycheck is over-assigned",
     "Paid / unpaid status and dashboard"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>If your paycheck budget runs through rewards cards, the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a> shows spend left for each sign-up bonus, days left and the next annual fee date.</p></div>"
   },
   {
    "slug": "2027-annual-budget-sinking-funds-planner",
@@ -323,7 +326,7 @@
     "1,000-row transaction log",
     "Savings rate and dashboard"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Extra paychecks for your sinking funds</h2><p>Biweekly pay gives you two or three months with 3 paychecks. Check yours with the free <a href=\"../tools/three-paycheck-months-calculator/\">3 payday months 2027 calculator</a> and send them straight to your sinking funds.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Extra paychecks for your sinking funds</h2><p>Biweekly pay gives you two or three months with 3 paychecks. Check yours with the free <a href=\"../tools/three-paycheck-months-calculator/\">3 payday months 2027 calculator</a> and send them straight to your sinking funds.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: medical costs</h2><p>Deductibles, dental work and prescriptions are classic sinking-fund items. To log each bill, what insurance paid and your HSA/FSA spending, use the <a href=\"../medical-expense-hsa-fsa-tracker/\">medical expense tracker spreadsheet for taxes</a>.</p></div>"
   },
   {
    "slug": "debt-payoff-calculator",
@@ -355,7 +358,8 @@
     "40 holdings with gain/loss and yield",
     "Projected annual dividend income",
     "Dividends by month chart"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>Points and miles have real cash value too. Log your cards, bonuses and redemptions with the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a> and see the value of your rewards against your annual fees.</p></div>"
   },
   {
    "slug": "trading-journal-performance-dashboard",
@@ -929,7 +933,8 @@
     "Dose log with injection site rotation",
     "Protein, water, steps and side effects",
     "Progress dashboard"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: tracking medication costs</h2><p>To keep pharmacy and doctor bills, insurance payments and HSA/FSA spending in one place for tax time, see the <a href=\"../medical-expense-hsa-fsa-tracker/\">medical expense tracker spreadsheet</a>.</p></div>"
   },
   {
    "slug": "gig-driver-mileage-earnings-tracker",
@@ -1018,7 +1023,7 @@
     "Redemptions log with real cents-per-point value",
     "Dashboard: rewards value vs annual fees per card, next fee due and cards to review"
    ],
-   "meta": "Credit card rewards tracker spreadsheet for Excel or Google Sheets: track sign-up bonus spend and days left, points earned, cents per point and if each card beats its annual fee.",
+   "meta": "Credit card rewards tracker spreadsheet template (Excel or Google Sheets): track sign-up bonus spend and days left, points earned, cents per point and if each card beats its annual fee.",
    "faq": [
     [
      "How do I track credit card rewards in a spreadsheet?",
@@ -1039,9 +1044,21 @@
     [
      "Does it connect to my bank or card accounts?",
      "No. You type in your cards and purchases yourself, so no logins or account links are needed and your data stays in your own file."
+    ],
+    [
+     "How many credit cards can I track?",
+     "Up to 15 cards, each with its open date, annual fee, next fee date, bonus points, minimum spend and bonus window. That covers most households, including two people tracking their cards in one file."
+    ],
+    [
+     "How do I avoid paying an annual fee on a card I no longer use?",
+     "Watch the next fee date. The dashboard lists the next fee due and flags cards to review, and compares each card's rewards value with its fee, so you can decide before the fee posts whether to keep the card or contact the issuer about your options."
+    ],
+    [
+     "Is a credit card rewards tracker worth it if I only have two or three cards?",
+     "Yes if any of them has a sign-up bonus in progress or an annual fee. One missed bonus or one unwanted fee usually costs more than the tracker, and with few cards it takes only a few minutes a month to keep up to date."
     ]
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Credit card rewards tracker: a worked example</h2><p>Say a new card offers 60,000 bonus points after $4,000 of spending in 90 days and has a $95 annual fee:</p><table class=\"tbl\"><tr><th>Item</th><th>Value</th></tr><tr><td>Spent after 40 days</td><td>$2,500</td></tr><tr><td>Spend left for the bonus</td><td>$1,500</td></tr><tr><td>Days left</td><td>50 (about $30 a day)</td></tr><tr><td>Bonus value at 1.25 cents per point</td><td>60,000 x $0.0125 = $750</td></tr><tr><td>Annual fee</td><td>$95</td></tr></table><p>Hitting the bonus is worth about $750 against a $95 fee. Miss it by a few days and you keep the fee without the bonus, which is why the tracker shows spend left and days left for every card. To keep card spending inside your plan, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Credit card rewards tracker: a worked example</h2><p>Say a new card offers 60,000 bonus points after $4,000 of spending in 90 days and has a $95 annual fee:</p><table class=\"tbl\"><tr><th>Item</th><th>Value</th></tr><tr><td>Spent after 40 days</td><td>$2,500</td></tr><tr><td>Spend left for the bonus</td><td>$1,500</td></tr><tr><td>Days left</td><td>50 (about $30 a day)</td></tr><tr><td>Bonus value at 1.25 cents per point</td><td>60,000 x $0.0125 = $750</td></tr><tr><td>Annual fee</td><td>$95</td></tr></table><p>Hitting the bonus is worth about $750 against a $95 fee. Miss it by a few days and you keep the fee without the bonus, which is why the tracker shows spend left and days left for every card. To keep card spending inside your plan, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p><h3>Example 2: is the card worth its annual fee?</h3><table class=\"tbl\"><tr><th>Year after the bonus</th><th>Value</th></tr><tr><td>Points earned from everyday spending</td><td>18,000</td></tr><tr><td>Value at 1.25 cents per point</td><td>18,000 x $0.0125 = $225</td></tr><tr><td>Annual fee</td><td>$95</td></tr><tr><td>Rewards minus fee</td><td><strong>+$130</strong></td></tr></table><p>If the same card earned only 6,000 points ($75), it would cost $20 more than it gives back, so it is worth reviewing before the next fee date.</p></div>"
   },
   {
    "slug": "thanksgiving-dinner-planner-budget-2026",
@@ -1129,7 +1146,7 @@
    "cat": "health",
    "price_cents": 499,
    "cover": "hmwbcon8560whuw08n4efyw0lqne",
-   "h1": "Medical Expense Tracker for Taxes: HSA/FSA Excel Tracker for Bills, Receipts and Mileage",
+   "h1": "Medical Expense Tracker Spreadsheet for Taxes: HSA/FSA Excel & Google Sheets Template",
    "desc": "Log every doctor, dentist, pharmacy and vision bill for your household in one Excel file. See what insurance paid and what you paid out of pocket, track HSA and FSA spending, count missing receipts and log medical mileage on one dashboard.",
    "bullets": [
     "Expenses log with automatic out-of-pocket cost per bill",
@@ -1137,7 +1154,39 @@
     "Receipts-missing and awaiting-reimbursement counters",
     "Out-of-pocket by category and family member with charts",
     "Medical mileage log using the rate you enter"
-   ]
+   ],
+   "meta": "Medical expense tracker spreadsheet for taxes (Excel or Google Sheets): log bills, insurance paid, out-of-pocket costs, HSA/FSA spending, receipts and mileage.",
+   "faq": [
+    [
+     "How do I track medical expenses for taxes?",
+     "Log every bill once: date, family member, provider, category (doctor, dental, vision, pharmacy), amount billed and what insurance paid. The tracker works out your out-of-pocket cost for each bill, tracks your HSA and FSA spending, counts missing receipts and totals everything on the dashboard, so the yearly figure is ready at tax time."
+    ],
+    [
+     "Can I deduct medical expenses on my taxes?",
+     "In the US you can only deduct medical and dental expenses if you itemize, and only the part of your unreimbursed qualified expenses above 7.5% of your adjusted gross income (see IRS Publication 502). Example: with an AGI of $60,000 the threshold is $4,500, so $6,200 of expenses gives a $1,700 deduction. Expenses paid with HSA or FSA money cannot be deducted again. This is general information, not tax advice."
+    ],
+    [
+     "Do I need to keep receipts for HSA and FSA spending?",
+     "Yes. Keep records that show each HSA withdrawal was for a qualified medical expense, and FSA administrators often ask for receipts to approve a claim. The tracker's Receipts missing counter shows which bills still need a receipt, and the Awaiting reimbursement counter shows claims you have sent but not been paid for yet."
+    ],
+    [
+     "How do I know how much FSA money I have left to spend?",
+     "The dashboard shows FSA used and FSA left to spend. Many FSAs are use-it-or-lose-it at the end of the plan year, while some plans allow a grace period of up to 2.5 months or a limited carryover, so check your plan's deadline and spend what is left on eligible costs in time."
+    ],
+    [
+     "Can I track mileage to medical appointments?",
+     "Yes. The medical mileage log multiplies the miles you drive to appointments by the rate you enter (for example the current IRS medical mileage rate), so you have a record of trip costs at tax time."
+    ],
+    [
+     "What is the difference between an HSA and an FSA?",
+     "An HSA (health savings account) is only available with an HSA-eligible high-deductible health plan, and the money stays yours and rolls over from year to year. An FSA (flexible spending account) is usually offered through an employer and generally has to be spent within the plan year, although some plans allow a short grace period or a limited carryover. The tracker records spending from both separately, so you can see what came from each account."
+    ],
+    [
+     "Which medical expenses can I log?",
+     "Any health cost your household pays: doctor and specialist visits, dental, vision and glasses, prescriptions and pharmacy, therapy, tests and medical mileage. The tracker records them; it does not decide what is tax-deductible or HSA/FSA-eligible, so check IRS Publication 502 or your plan if you are unsure."
+    ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Medical expense tracker: a worked example</h2><p>Three bills from one month, with an FSA election of $1,200 of which $880 was already used:</p><table class=\"tbl\"><tr><th>Bill</th><th>Billed</th><th>Insurance paid</th><th>Out of pocket</th></tr><tr><td>Dentist (cleaning and filling)</td><td>$420</td><td>$250</td><td>$170</td></tr><tr><td>Pharmacy</td><td>$90</td><td>$60</td><td>$30</td></tr><tr><td>Specialist visit</td><td>$600</td><td>$480</td><td>$120</td></tr><tr><td><strong>Total</strong></td><td>$1,110</td><td>$790</td><td><strong>$320</strong></td></tr></table><p>Paying the $320 out of pocket from the FSA uses up the $320 that was left ($1,200 - $880), so FSA left to spend drops to $0. Any bill still without a receipt shows up in the Receipts missing counter. To plan yearly costs like deductibles and dental work, see the <a href=\"../guides/how-to-make-a-yearly-budget-sinking-funds/\">yearly budget with sinking funds guide</a>, or check where your paycheck goes with the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p></div>"
   },
   {
    "slug": "pet-care-expense-tracker",
@@ -1296,7 +1345,8 @@
     "January to December summary by category",
     "Dashboard with savings rate, spending-by-month and by-category charts"
    ],
-   "pwyw": true
+   "pwyw": true,
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>Paying most expenses by card? Track sign-up bonus spend, points earned and whether each card beats its annual fee with the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a>.</p></div>"
   },
   {
    "slug": "employee-shift-schedule-pto-tracker",
