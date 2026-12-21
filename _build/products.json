@@ -1520,7 +1520,7 @@
   },
   {
    "slug": "hours-worked-tracker-timesheet",
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Freelancer? Price your hours</h2><p>Once you know how many hours you really work, set a rate that covers them. The <a href=\"../dazzx/\">freelance pricing calculator download</a> turns your income goal, costs and billable hours into a minimum and recommended hourly rate, quotes and packages.</p></div>",
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Freelancer? Price your hours</h2><p>Once you know how many hours you really work, set a rate that covers them. The <a href=\"../dazzx/\">freelance pricing calculator download</a> turns your income goal, costs and billable hours into a minimum and recommended hourly rate, quotes and packages. Then see paid and unpaid invoices, profit and your real hourly rate per client in the <a href=\"../asnthb/\">freelance dashboard</a>.</p></div>",
    "title": "Hours Worked Tracker & Timesheet",
    "cat": "business",
    "price_cents": 399,
@@ -2616,7 +2616,7 @@
     "Expenses tab with 10 business categories and monthly totals",
     "6 tabs, works in Excel 2016+, Excel Online and Google Sheets"
    ],
-   "meta": "Freelance dashboard Excel template: paid, unpaid and overdue invoices, effective hourly rate per client, expenses, profit and tax set-aside in one view. Works in Google Sheets.",
+   "meta": "Freelance dashboard template for Excel and Google Sheets: see paid, unpaid and overdue invoices, profit, tax set-aside and your real hourly rate per client on one page.",
    "faq": [
     [
      "What is a freelance dashboard?",
@@ -2637,9 +2637,21 @@
     [
      "Can I use this freelance dashboard in Google Sheets?",
      "Yes. It is a standard .xlsx file that works in Excel 2016 or later, Excel Online and Google Sheets (File > Import). It does not connect to your bank or invoicing app; you type in your own invoices and expenses."
+    ],
+    [
+     "How do I make a freelance dashboard in Excel?",
+     "Keep three logs - clients, invoices & projects (amount, hours, due date, paid date) and expenses - and add one summary page that totals paid, unpaid and overdue money, profit and hours with SUMIFS formulas. This template already has the logs, formulas and dashboard set up, so you only type in your own rows."
+    ],
+    [
+     "Freelance dashboard or invoice tracker: which do I need?",
+     "An invoice tracker only follows what clients owe you. A freelance dashboard adds expenses, profit, tax set-aside and your effective hourly rate per client. If you only need to chase payments, the free Invoice Tracker (Lite) is enough; if you want to see the whole freelance business on one page, use this dashboard."
+    ],
+    [
+     "How much should a freelancer set aside for taxes?",
+     "It depends on your country and income, so check with an accountant or your tax office. Many US freelancers set aside roughly 25-30% of profit for income and self-employment tax. The dashboard shows a tax set-aside figure next to your profit so that money is not spent by accident."
     ]
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Freelance dashboard: a worked example</h2><p>Say you log one month with two clients and $300 of expenses:</p><table class=\"tbl\"><tr><th>Client / invoice</th><th>Amount</th><th>Hours</th><th>Effective rate</th><th>Status</th></tr><tr><td>Client A, monthly retainer</td><td>$1,000</td><td>20</td><td>$50/h</td><td>PAID</td></tr><tr><td>Client B, fixed-price project</td><td>$1,200</td><td>40</td><td>$30/h</td><td>DUE</td></tr><tr><td>Client B, extra revisions (due date passed)</td><td>$300</td><td>6</td><td>$50/h</td><td>OVERDUE</td></tr></table><p>The dashboard then reads: invoiced $2,500, paid $1,000, unpaid $1,500 (of which $300 overdue) and expenses $300, next to your profit and tax set-aside. Client B looks like the bigger client, but the fixed-price project paid only $30 an hour, which tells you to quote the next one higher. To work out what your rate should be, try the free <a href=\"../tools/freelance-rate-calculator/\">freelance rate calculator</a> or the <a href=\"../dazzx/\">freelance pricing calculator download</a>.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Freelance dashboard: a worked example</h2><p>Say you log one month with two clients and $300 of expenses:</p><table class=\"tbl\"><tr><th>Client / invoice</th><th>Amount</th><th>Hours</th><th>Effective rate</th><th>Status</th></tr><tr><td>Client A, monthly retainer</td><td>$1,000</td><td>20</td><td>$50/h</td><td>PAID</td></tr><tr><td>Client B, fixed-price project</td><td>$1,200</td><td>40</td><td>$30/h</td><td>DUE</td></tr><tr><td>Client B, extra revisions (due date passed)</td><td>$300</td><td>6</td><td>$50/h</td><td>OVERDUE</td></tr></table><p>The dashboard then reads: invoiced $2,500, paid $1,000, unpaid $1,500 (of which $300 overdue) and expenses $300, next to your profit and tax set-aside. Client B looks like the bigger client, but the fixed-price project paid only $30 an hour, which tells you to quote the next one higher. To work out what your rate should be, try the free <a href=\"../tools/freelance-rate-calculator/\">freelance rate calculator</a> or the <a href=\"../dazzx/\">freelance pricing calculator download</a>.</p><p>Tax example: a profit of $2,200 ($2,500 invoiced minus $300 expenses) with 25% set aside means keeping $550 for tax. Seeing that next to your unpaid invoices shows how much of the month is really yours to spend. Only need to chase payments? Start with the free <a href=\"../free-invoice-tracker/\">invoice tracker</a>.</p></div>"
   },
   {
    "slug": "yvwceo",
