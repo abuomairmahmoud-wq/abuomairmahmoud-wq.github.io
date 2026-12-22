@@ -1,4 +1,23 @@
 G = [
+("3-paycheck-months-2027",
+ "3-Paycheck Months in 2027: Exact Biweekly Paydays (Friday & Thursday)",
+ "Which months have 3 paychecks in 2027? Exact dates for biweekly Friday and Thursday paydays, 27-paycheck years, and how to budget the extra paychecks.",
+ "free-paycheck-budget", "paycheck-budget-planner",
+ """<p>If you are paid every two weeks, most months have two paydays - but in 2027 some months have three. Those "extra" paychecks are the easiest money of the year to save, pay off debt with, or put into sinking funds. Here are the exact 2027 dates.</p>
+<h2>3-paycheck months in 2027 (paid every other Friday)</h2>
+<table border="1" cellpadding="8" style="border-collapse:collapse;width:100%;max-width:620px"><tr><th>Your first 2027 payday</th><th>3-paycheck months</th><th>Paydays in those months</th></tr>
+<tr><td>Friday 1 January 2027</td><td><strong>January, July, December</strong></td><td>Jan 1, 15, 29 · Jul 2, 16, 30 · Dec 3, 17, 31</td></tr>
+<tr><td>Friday 8 January 2027</td><td><strong>April, October</strong></td><td>Apr 2, 16, 30 · Oct 1, 15, 29</td></tr></table>
+<p>If your first payday is 1 January, you get 27 paychecks in 2027 instead of 26. Because 1 January is New Year's Day, many employers pay on Thursday 31 December 2026 instead - check your first pay stub.</p>
+<h2>3-paycheck months in 2027 (paid every other Thursday)</h2>
+<table border="1" cellpadding="8" style="border-collapse:collapse;width:100%;max-width:620px"><tr><th>Your first 2027 payday</th><th>3-paycheck months</th><th>Paydays in those months</th></tr>
+<tr><td>Thursday 7 January 2027</td><td><strong>April, September</strong></td><td>Apr 1, 15, 29 · Sep 2, 16, 30</td></tr>
+<tr><td>Thursday 14 January 2027</td><td><strong>July, December</strong></td><td>Jul 1, 15, 29 · Dec 2, 16, 30</td></tr></table>
+<p>Paid on a different weekday? Use the free <a href="https://abuomairmahmoud-wq.github.io/tools/three-paycheck-months-calculator/">3-paycheck months calculator</a>: enter one payday and it lists every 3-paycheck month.</p>
+<h2>How to budget with 3-paycheck months</h2>
+<ol><li>Build your monthly budget on <strong>two</strong> paychecks only, so normal months are covered.</li><li>Write the 3-paycheck months on your 2027 calendar now.</li><li>Decide in advance where each extra paycheck goes: emergency fund, debt payoff, or a sinking fund for Christmas 2027, car repairs or holidays.</li><li>Move the money the same day it arrives, before it disappears into daily spending.</li></ol>
+<h2>Tools that help</h2>
+<p>The <a href="https://abuomairmahmoud-wq.github.io/free-paycheck-budget/">free paycheck budget spreadsheet</a> splits each paycheck into bills and savings. The <a href="https://abuomairmahmoud-wq.github.io/paycheck-budget-planner/">Biweekly Budget Template</a> plans all 26 or 27 paychecks of the year, and the <a href="https://abuomairmahmoud-wq.github.io/2027-annual-budget-sinking-funds-planner/">2027 Annual Budget &amp; Sinking Funds Planner</a> shows where every extra paycheck goes.</p>"""),
 ("january-2027-printable-calendar",
  "January 2027 Printable Calendar (Free PDF, US Letter & A4)",
  "Free January 2027 printable calendar: the full month at a glance, key dates (New Year's Day, MLK Day 18 January) and a free PDF download in US Letter and A4.",
