@@ -180,14 +180,14 @@ def build():
     tl = "".join(f'<li><a href="tools/{t[0]}/">{E(t[1])}</a></li>' for t in T)
     # Holiday / newest picks (edit this list to change the homepage "picks" row)
     PICKS = [
-        ("qbgmon", "FREE: Christmas Activities for Kids - 8 printable pages", 0, "ma5r8divvxgow8x4qpk1zeysgj6c", ""),
-        ("zxbocl", "NEW: 12 AI Skills for Excel & Google Sheets + 120 prompts", 499, "6ifcrbeh5gfnh4w876ive82ljroz", "EARLYSHEETS"),
-        ("vffeef", "Christmas Printables Bundle - 5 packs, 85 pages (save 35%)", 799, "r2g6i725uso6r9zzuf91ijiwm8zp", "EARLYXMAS"),
-        ("ldqvfj", "Christmas Coloring & Activity Pack for Kids", 249, "90muqz3xzi5wvrii0qlsh9p38sj5", "EARLYKIDS"),
-        ("gozukj", "Letter from Santa Kit - printable + editable", 399, "6np6w8krwg0i3p9wgk2wlxfqpm2u", "EARLYSANTA"),
-        ("free-simple-monthly-budget", "FREE: Budget Template 2027 - simple monthly budget spreadsheet", 0, "wdnhb6spej9yka7r7huk1fp0smqn", ""),
-        ("jiets", "2027 Personal Finance System - 9 Excel tools + course", 1900, "hazhlkbxdrj18m3fav3kef8k8sfk", "EARLYMONEY"),
-        ("cjdze", "12 AI Skills for Small Business (Claude)", 499, "8lkrl5c55mvwd5mkx4s5yghfqlq1", "EARLYSKILLS"),
+        ("zrmjhn", "Printable Christmas Gift Certificates & Coupon Book - print tonight", 399, "hf9jhqhquko6rywzg9i224jrlhay", ""),
+        ("gozukj", "Letter from Santa Kit - printable + editable", 399, "6np6w8krwg0i3p9wgk2wlxfqpm2u", ""),
+        ("etrkidb", "Winter Break Activity Book for Kids - 19 pages", 399, "u62qrqq0lkxsfiz2scz5cd26025m", ""),
+        ("vffeef", "Christmas Printables Bundle - 5 packs, 85 pages", 799, "r2g6i725uso6r9zzuf91ijiwm8zp", ""),
+        ("qollik", "New Year's Eve Party Games 2027 - family, kids & adults", 299, "z3du3n7wfdfm6mon0m1eiwoe1w1h", ""),
+        ("xowuxd", "Happy New Year 2027 Party Printables - banner & photo signs", 249, "zze50jbr98u7jnp6wixybg7ovgf1", ""),
+        ("kwvuhk", "2027 Calendar with Holidays - US & UK", 299, "4armemmhi9sf0trck2m5xa24el1k", ""),
+        ("free-2027-printable-calendar", "FREE: 2027 Printable Calendar - US Letter & A4", 0, "qw00m76l30sfh8iub169hi2k7qre", ""),
     ]
     def pick_card(k):
         perm, title, cents, img, code = k
@@ -212,7 +212,7 @@ def build():
         f'<div style="padding:12px 14px"><span style="display:inline-block;background:#fde68a;color:#7c2d12;font-size:12px;font-weight:700;padding:2px 8px;border-radius:8px;margin-bottom:6px">Bundle deal</span><br><b>{E(t)}</b>'
         f'<div class="big" style="font-size:18px;margin:6px 0"><s style="color:#94a3b8;font-size:14px;font-weight:400">{w}</s> {p}</div><a class="btn" style="padding:8px 16px;font-size:14px" href="{u}" rel="noopener">Get the bundle</a></div></div>'
         for u, t, p, w, im in BUNDLES) + '</div></section>'
-    picks_html = f'<section id="picks"><h2>Holiday &amp; New Year picks</h2><p class="sub">Printables, planners and AI packs for Christmas and a fresh start in 2027. Instant download.</p><div class="grid">{"".join(pick_card(k) for k in PICKS)}</div></section>'
+    picks_html = f'<section id="picks"><h2>Holiday &amp; New Year picks</h2><p class="sub">Last-minute gifts and New Year printables: download now, print tonight, nothing to ship. Christmas Sale 30% off applied at checkout until Dec 26.</p><div class="grid">{"".join(pick_card(k) for k in PICKS)}</div></section>'
     body = f"""<section class="hero"><div class="w"><h1>Excel Templates, Printables &amp; Planners for 2027</h1>
 <p>Budget spreadsheets, small business dashboards, kids printables and English &amp; Arabic books that do the work for you. Instant download, no subscription and a 30-day money-back guarantee on every paid product.</p>
 <a class="btn" href="#picks">Holiday picks</a><a class="btn ghost" href="free/">Free templates</a>
