@@ -43,7 +43,15 @@ def price(c):
 PWYW = {p['slug'] for p in _D['products'] if p.get('pwyw')}
 
 
-GALLERY = {"zrmjhn": ["rvef28su9lwo47slvxe83q7dej1s", "iyv569y94wnhud5jt568bonmo1eq", "co900n8xtj8ua9x94fk5xo78l38h"],
+GALLERY = {"fouvnp": ["sr47cl2i2e97qvd8z01x0s404n5m", "uih3p4jvmabi641ngh4g2ch8owf5", "9w9k7jghmjv90gm0uvthka4si3o7"],
+           "xowuxd": ["yemd68f7sgq233pkzy41g6ucggu7", "a1omk2mavgxl3215f4q14m6j1cbh", "a7bp6x644qussjqhfa1s7mz6nzof"],
+           "rqfnv": ["d3925urayxcaw7lt4tijuqscfafz", "4y2o7bnv5s4ofk22gcdj3jcb7gyu", "77bkl4xcricu9uvd4aqyfz2rkrou"],
+           "caiuhy": ["cl9ztfvrm4lolm6m96p96km5q1pb", "07bfkoobg0ckmt28wx7f2bfdtu9a", "nj7tdmx2waaaa49qtk8khgn8ef8l"],
+           "rbqvlc": ["7d6x0g8ki650mgtlcaz543hn8nc9", "yzsipzibqlpkn3rifkly5tdt6ao9", "qttsaxnuccedlt0e4es54ouvcuuj"],
+           "bcyoo": ["flr59q8fhck25j6rghoutg87yhna", "0fyqqj1mj8qoyicj1sgabhjsofru", "z2vmy35vxmf7r4zfyuwkjd8qvdac"],
+           "kugncc": ["6ekh23nsx3juj11iv0l0riejlk2l", "91d4zavrfx6bi1cszk6eximi44gq", "wq5mwdbib6npqpzluugdi0si94dn"],
+           "sxzgkq": ["l1mg9n1nolk17npdm2jhktpv6c3a", "6b7jstw66447bac20y3gmryb1xad", "hlhdoyu9t25p48oozytyh3yg9tgm"],
+           "zrmjhn": ["rvef28su9lwo47slvxe83q7dej1s", "iyv569y94wnhud5jt568bonmo1eq", "co900n8xtj8ua9x94fk5xo78l38h"],
            "qollik": ["zdpsg06igez0wx06gooo0qw08mgo", "termvpj0ewwwxxshv5vtk3zx2tio", "9agh54rm8uuuuqr450k01k3yr456"],
            "etrkidb": ["iei9fhg100nvilz54y830ta34pyh", "xuqrto9koh1aawfte5z1jgsowbnl", "vjbjb6pop9srtkyssb0iu5tb612r"],
            "kwvuhk": ["6r9b0hudmqq29xuou8hgjnr5vgpc", "8oksyvmgj8dm36774a187jqfmhgs", "vkhkca27pttjyzdr9v0pzb7rhbsm"]}  # extra inside-page preview images (Gumroad public-files ids)
