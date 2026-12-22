@@ -1,4 +1,20 @@
 G = [
+("january-2027-printable-calendar",
+ "January 2027 Printable Calendar (Free PDF, US Letter & A4)",
+ "Free January 2027 printable calendar: the full month at a glance, key dates (New Year's Day, MLK Day 18 January) and a free PDF download in US Letter and A4.",
+ "free-2027-printable-calendar", "kwvuhk",
+ """<p>Looking for a January 2027 calendar you can print today? Below is the full month at a glance, the key dates to know, and a free download with every month of 2027 in US Letter and A4 sizes.</p>
+<table style="width:100%;max-width:520px;border-collapse:collapse;text-align:center" border="1" cellpadding="8"><caption><strong>January 2027</strong> (Sunday start)</caption><tr><th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th></tr><tr><td></td><td></td><td></td><td></td><td></td><td style="font-weight:700;color:#b91c1c">1</td><td>2</td></tr><tr><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr><tr><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td></tr><tr><td>17</td><td style="font-weight:700;color:#b91c1c">18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td></tr><tr><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td></tr><tr><td>31</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<h2>Key dates in January 2027</h2>
+<ul><li><strong>Friday 1 January</strong> - New Year's Day (public holiday in the US and UK)</li><li><strong>Monday 4 January</strong> - Scotland's 2 January bank holiday is moved to this day, because 2 January falls on a Saturday</li><li><strong>Monday 18 January</strong> - Martin Luther King Jr. Day (US federal holiday)</li><li>January 2027 has 31 days, with 5 Fridays, 5 Saturdays and 5 Sundays</li></ul>
+<h2>Free January 2027 printable calendar (PDF)</h2>
+<p>The <a href="https://abuomairmahmoud-wq.github.io/free-2027-printable-calendar/">free 2027 printable calendar</a> includes January and every other month: a Sunday-start US Letter version, a Monday-start A4 version and a year-at-a-glance page. Print only the January page, or the whole year.</p>
+<h2>Want the holidays already filled in?</h2>
+<p>The <a href="https://abuomairmahmoud-wq.github.io/kwvuhk/">2027 Calendar with Holidays (US &amp; UK)</a> has every public holiday written on the monthly pages, plus a full holiday list, so you never have to look them up.</p>
+<h2>5 ways to use a January calendar</h2>
+<ol><li>Write in every bill due date first, so nothing is missed after the holidays.</li><li>Add birthdays and school dates for the whole family.</li><li>Mark one "no spend" day a week - or try the full <a href="https://abuomairmahmoud-wq.github.io/free-no-spend-january-tracker/">No Spend January tracker</a>.</li><li>Pick one habit and tick each day you do it.</li><li>Put it on the fridge where everyone can see it.</li></ol>
+<h2>Printing tips</h2>
+<p>Choose "fit to page" in your print settings so the calendar prints fully on both US Letter and A4 paper. Thicker paper or card stock makes a wall calendar last the whole month.</p>"""),
 ("last-minute-christmas-gifts-you-can-print",
  "Last-Minute Christmas Gifts You Can Print Tonight (2026)",
  "Out of time? 7 thoughtful last-minute Christmas gift ideas you can print at home tonight: gift certificates, coupon books, activity books, puzzles for grandparents and more.",
