@@ -316,7 +316,7 @@
     "Red warning when a paycheck is over-assigned",
     "Paid / unpaid status and dashboard"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>If your paycheck budget runs through rewards cards, the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a> shows spend left for each sign-up bonus, days left and the next annual fee date.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>If your paycheck budget runs through rewards cards, the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a> shows spend left for each sign-up bonus, days left and the next annual fee date.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Free: 50/30/20 calculator</h2><p>Not sure how much of each paycheck should go to needs, wants and savings? The free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a> splits biweekly, weekly or twice-a-month pay in seconds.</p></div>"
   },
   {
    "slug": "2027-annual-budget-sinking-funds-planner",
@@ -1089,6 +1089,7 @@
    "price_cents": 449,
    "cover": "znorzk594uuqznx9szrvd88sq2fw",
    "h1": "Home Maintenance Schedule & Repair Log Spreadsheet",
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: utility bills</h2><p>After a repair or a new appliance, check whether your energy use actually dropped with the <a href=\"../utility-bill-energy-usage-tracker/\">utility bill analysis spreadsheet</a>, which shows the cost per kWh, therm or gallon for every bill.</p></div>",
    "desc": "Keep your home in shape with one Excel file: recurring jobs get a next-due date and Overdue / Due soon status, every repair is logged with its cost, and appliance warranties show when they end. The dashboard compares repair spend with your yearly budget.",
    "bullets": [
     "Maintenance schedule: task, area, season, frequency in months, last done - next due date, days left and status",
@@ -1134,9 +1135,21 @@
     [
      "What is utility expense tracking and how often should I do it?",
      "Utility expense tracking means writing down every utility bill with its usage and cost, so you can see seasonal patterns and price changes. Entering each bill when it arrives takes a minute; review the monthly summary once a month and use the yearly average when you set your budget, for example in the free 50/30/20 calculator."
-    ]
+    ],
+    [
+     "What should a utility bill analysis spreadsheet include?",
+   "For each bill: the month, the utility, the provider, the usage with its unit (kWh, therms, m3 or gallons), the amount and the due date. From that the sheet can show cost per unit, a monthly total per utility, budget vs actual and the most expensive month, which is what this tracker calculates."
+  ],
+    [
+     "How do I compare utility bills year over year?",
+   "Put the same month of two years side by side and compare both the usage and the cost per unit. If usage is flat but the bill is higher, the price went up; if usage rose, look at weather, new appliances or more people at home. Example: 600 kWh for $84 last January ($0.14/kWh) vs 600 kWh for $96 this January ($0.16/kWh) means the whole $12 increase came from price."
+  ],
+    [
+     "How do I split utility bills with roommates?",
+   "Add up the month's utility bills and divide by the number of people, or by an agreed share. Example: electricity $96, gas $54 and internet $60 is $210, or $70 each for three roommates. The tracker gives you the monthly total per utility to split; it does not calculate shares per person."
+  ]
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Utility bill analysis: a worked example</h2><p>A lower bill does not always mean a better month. Compare two electricity bills by cost per kWh:</p><table class=\"tbl\"><tr><th>Month</th><th>Bill</th><th>Usage</th><th>Cost per kWh</th></tr><tr><td>January</td><td>$150.00</td><td>1,000 kWh</td><td>$0.150</td></tr><tr><td>February</td><td>$147.00</td><td>840 kWh</td><td>$0.175</td></tr></table><p>February's bill was only $3 lower even though you used 16% less electricity, because the price per kWh rose by about 17%. That points to a price or tariff change, not just your usage. The tracker shows this cost per unit for every bill, so changes like this stand out. </p><h3>Set a yearly utility budget</h3><p>Add up the last 12 months in the monthly summary and divide by 12. Example: electricity bills of $1,560, gas of $720 and water of $480 in a year total $2,760, or <strong>$230 a month</strong>. Budgeting $230 every month covers the expensive winter or summer months without a surprise. To fit that number into a monthly plan, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p></div>",
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Utility bill analysis: a worked example</h2><p>A lower bill does not always mean a better month. Compare two electricity bills by cost per kWh:</p><table class=\"tbl\"><tr><th>Month</th><th>Bill</th><th>Usage</th><th>Cost per kWh</th></tr><tr><td>January</td><td>$150.00</td><td>1,000 kWh</td><td>$0.150</td></tr><tr><td>February</td><td>$147.00</td><td>840 kWh</td><td>$0.175</td></tr></table><p>February's bill was only $3 lower even though you used 16% less electricity, because the price per kWh rose by about 17%. That points to a price or tariff change, not just your usage. The tracker shows this cost per unit for every bill, so changes like this stand out. </p><h3>Set a yearly utility budget</h3><p>Add up the last 12 months in the monthly summary and divide by 12. Example: electricity bills of $1,560, gas of $720 and water of $480 in a year total $2,760, or <strong>$230 a month</strong>. Budgeting $230 every month covers the expensive winter or summer months without a surprise. To fit that number into a monthly plan, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p><h3>Year-over-year check</h3><p>Same month, two years: 600 kWh for $84 last January ($0.14 per kWh) and 600 kWh for $96 this January ($0.16 per kWh). Usage did not change, so the whole $12 rise came from the price, which is a reason to compare plans or providers rather than to cut usage.</p></div>",
    "desc": "Analyse your utility bills in one Excel file: log every electricity, gas, water, internet and phone bill with its usage, and the tracker works out the cost per unit (per kWh, therm, m3 or gallon) so you can spot price rises and high-usage months. The monthly summary compares spend with your budget, and the dashboard shows unpaid bills and your most expensive month. Works in any currency.",
    "bullets": [
     "Bill log (200 rows): bill month, utility, provider, usage, unit, amount, due date, paid and paid-on date",
@@ -1334,7 +1347,7 @@
     "Monthly, quarterly and yearly bills plus autopay tracking",
     "Dashboard with bills due in the next 7 days and category chart"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>Paying cards on time is half of it. To see the points each card earns, your sign-up bonus progress and the next annual fee date, use the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a>.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>Paying cards on time is half of it. To see the points each card earns, your sign-up bonus progress and the next annual fee date, use the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a>.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: utility bills</h2><p>Want to know why the electric or gas bill went up, not just when it is due? The <a href=\"../utility-bill-energy-usage-tracker/\">utility bill analysis spreadsheet</a> works out the cost per kWh, therm or gallon for every bill.</p></div>"
   },
   {
    "slug": "monthly-expense-tracker",
@@ -1352,7 +1365,7 @@
     "Dashboard with savings rate, spending-by-month and by-category charts"
    ],
    "pwyw": true,
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>Paying most expenses by card? Track sign-up bonus spend, points earned and whether each card beats its annual fee with the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a>.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>Paying most expenses by card? Track sign-up bonus spend, points earned and whether each card beats its annual fee with the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a>.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Set your budget targets</h2><p>Use the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a> to get a target for needs, wants and savings, then compare it with what this tracker shows you actually spent.</p></div>"
   },
   {
    "slug": "employee-shift-schedule-pto-tracker",
@@ -1432,6 +1445,7 @@
    "price_cents": 399,
    "cover": "njd000yxfu2bpgpt7qh8o5p1vek7",
    "h1": "Apartment Hunting Spreadsheet Template (Excel & Google Sheets)",
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">After you move in</h2><p>Keep the real cost of your new place in view: log every electricity, gas, water and internet bill in the <a href=\"../utility-bill-energy-usage-tracker/\">utility bill tracker</a> and see the cost per unit and your average month. To set the whole monthly budget, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p></div>",
    "desc": "This apartment hunting spreadsheet compares every rental you view side by side and calculates the true monthly cost, move-in cash and a weighted score for each one.",
    "bullets": [
     "Total monthly cost per apartment: rent + utilities + parking + pet and other fees",
@@ -1593,7 +1607,7 @@
     "Monthly Budget: budget vs actual, left over and Over budget flag for any month",
     "Yearly Budget: every category across 12 months, plus a dashboard with savings rate and 2 charts"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Paid every two weeks?</h2><p>Find your 3 payday months in 2027 with the free <a href=\"../tools/three-paycheck-months-calculator/\">3 paycheck months 2027 calculator</a>, then plan those extra paychecks in this budget.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Paid every two weeks?</h2><p>Find your 3 payday months in 2027 with the free <a href=\"../tools/three-paycheck-months-calculator/\">3 paycheck months 2027 calculator</a>, then plan those extra paychecks in this budget. For a quick needs, wants and savings target, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p></div>"
   },
   {
    "slug": "free-invoice-tracker",
