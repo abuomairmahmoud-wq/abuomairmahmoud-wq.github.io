@@ -206,7 +206,7 @@ def build():
         url = GUM + perm + (("/" + code) if code else "")
         btxt = "Black Friday: 40% off until Dec 2" if code == "BLACKFRIDAY" else "First 20 buyers: 25% off"
         badge = f'<span style="display:inline-block;background:#fde68a;color:#7c2d12;font-size:12px;font-weight:700;padding:2px 8px;border-radius:8px;margin-bottom:6px">{btxt}</span><br>' if code else ""
-        ptxt = (f'<s style="color:#94a3b8;font-size:14px;font-weight:400">${cents/100:.2f}</s> {sale(cents)}' if code == "BLACKFRIDAY" else ("FREE" if cents == 0 else f"${cents/100:.2f}"))
+        ptxt = (f'<s style="color:#94a3b8;font-size:14px;font-weight:400">${cents/100:.2f}</s> {sale(cents)}' if code == "BLACKFRIDAY" else ("FREE" if cents == 0 else (f'<s style="color:#94a3b8;font-size:14px;font-weight:400">${cents/100:.2f}</s> {xsale(cents)} <span style="font-size:12px;color:#991b1b">sale</span>' if XMAS else f"${cents/100:.2f}")))
         return (f'<div class="card"><a href="{url}" data-gumroad-overlay-checkout="true" rel="noopener"><img src="{IMG}{img}" alt="{E(title)}" loading="lazy" style="width:100%;aspect-ratio:1/1;object-fit:cover;display:block"></a>'
                 f'<div style="padding:12px 14px">{badge}<b>{E(title)}</b><div class="big" style="font-size:18px;margin:6px 0">{ptxt}</div>'
                 f'<a class="btn" style="padding:8px 16px;font-size:14px" href="{url}" data-gumroad-overlay-checkout="true" rel="noopener">{"Download free" if cents == 0 else "Buy now"}</a></div></div>')
