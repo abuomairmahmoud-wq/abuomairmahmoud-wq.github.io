@@ -43,7 +43,9 @@ def price(c):
 PWYW = {p['slug'] for p in _D['products'] if p.get('pwyw')}
 
 
-GALLERY = {"fouvnp": ["sr47cl2i2e97qvd8z01x0s404n5m", "uih3p4jvmabi641ngh4g2ch8owf5", "9w9k7jghmjv90gm0uvthka4si3o7"],
+GALLERY = {"gozukj": ["mxla7z3hgqd3um471evke20qoi3n", "f7n6mweuz5aylmoy0eawlodmmfbu", "xrs9ntoxfr9qxgc746pmaietksvv"],
+           "zqkrl": ["7sbz8rhvs1cmvrqt4af0kk6y12gq", "dlblm9cap9aayfjw474qqndn5kub", "f360lalpi47xx8yqj0330k3m5n0c"],
+           "fouvnp": ["sr47cl2i2e97qvd8z01x0s404n5m", "uih3p4jvmabi641ngh4g2ch8owf5", "9w9k7jghmjv90gm0uvthka4si3o7"],
            "xowuxd": ["yemd68f7sgq233pkzy41g6ucggu7", "a1omk2mavgxl3215f4q14m6j1cbh", "a7bp6x644qussjqhfa1s7mz6nzof"],
            "rqfnv": ["d3925urayxcaw7lt4tijuqscfafz", "4y2o7bnv5s4ofk22gcdj3jcb7gyu", "77bkl4xcricu9uvd4aqyfz2rkrou"],
            "caiuhy": ["cl9ztfvrm4lolm6m96p96km5q1pb", "07bfkoobg0ckmt28wx7f2bfdtu9a", "nj7tdmx2waaaa49qtk8khgn8ef8l"],
