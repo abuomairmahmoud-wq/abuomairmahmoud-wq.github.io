@@ -172,12 +172,17 @@ def build():
     urls = []
 
     # ---------- home ----------
+    ORDER = ["free", "money", "home", "health", "business", "creators", "career", "bundles", "deals"]  # seasonal order (January: budgets + family printables first)
+    HOMECATS = sorted(CATS, key=lambda c: ORDER.index(c[0]) if c[0] in ORDER else 99)
+    chips = '<nav aria-label="Shop by goal" style="display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px"><b style="width:100%;font-size:15px">Shop by goal:</b>' + "".join(
+        f'<a href="#{c[0]}" style="padding:7px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:14px;background:var(--card,#fff)">{E(c[1])} ({len([p for p in P if p[2] == c[0]])})</a>'
+        for c in HOMECATS if any(p[2] == c[0] for p in P)) + '<a href="guides/" style="padding:7px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:14px">Free guides</a></nav>'
     secs = ""
-    for cid, cname, cdesc in CATS:
+    for cid, cname, cdesc in HOMECATS:
         items = [p for p in P if p[2] == cid]
         if not items:
             continue
-        anchor = ' id="all"' if cid == "deals" else ""
+        anchor = ' id="all"' if cid == HOMECATS[0][0] else ""
         more = f'<p style="margin:14px 0 0"><a href="c/{cid}/" style="font-weight:700">See all {len(items)} in {E(cname)} &rarr;</a></p>' if len(items) > 8 else ""
         secs += f'<section{anchor}><h2 id="{cid}">{E(cname)}</h2><p class="sub">{E(cdesc)}</p><div class="grid">{"".join(card(p, "") for p in items[:8])}</div>{more}</section>'
     guides = "".join(f'<li><a href="guides/{g[0]}/">{E(g[1])}</a></li>' for g in G)
@@ -223,7 +228,7 @@ def build():
 <a class="btn" href="#picks">Holiday picks</a><a class="btn ghost" href="free/">Free templates</a>
 <div style="margin-top:18px;max-width:560px"><input id="lksearch" type="search" placeholder="Search templates, ebooks and bundles (e.g. budget, kids, arabic, invoice)" aria-label="Search products" style="width:100%;padding:12px 14px;border-radius:10px;border:0;font-size:16px"></div>
 <div class="trust"><span>✓ Instant download</span><span>✓ No subscription</span><span>✓ Works in Excel &amp; Google Sheets</span><span>✓ Sample data included</span></div></div></section>
-<main class="w">{picks_html}{bundles_html}<div class="cta" style="margin:8px 0 28px"><h3>Need a spreadsheet built for you?</h3><p>I build custom Excel dashboards, fix broken spreadsheets and translate Arabic and English - fixed prices from $20, fast delivery.</p><a class="btn" href="services/">See custom services</a></div><section><h2 id="tools">Free online calculators</h2><p class="sub">Quick answers in your browser, no download needed.</p><ul>{tl}</ul></section>{secs}<section><h2>Free money-saving guides</h2><ul>{guides}</ul></section><section><h2 id="deals-guides">Deals &amp; buying guides</h2><ul>{dl}</ul></section><p id="lknone" style="display:none">No match - try another word, or see <a href="free/">free templates</a>.</p></main><script>(function(){{var i=document.getElementById("lksearch");if(!i)return;i.addEventListener("input",function(){{var q=i.value.toLowerCase().trim(),n=0;document.querySelectorAll("main .card").forEach(function(c){{var m=!q||c.innerText.toLowerCase().indexOf(q)>=0;c.style.display=m?"":"none";if(m&&q)n++;}});document.querySelectorAll("main section").forEach(function(sec){{var cs=sec.querySelectorAll(".card");if(!cs.length){{sec.style.display=q?"none":"";return;}}var v=[].some.call(cs,function(c){{return c.style.display!=="none";}});sec.style.display=v?"":"none";}});document.getElementById("lknone").style.display=(q&&!n)?"":"none";}});}})();</script>"""
+<main class="w">{chips}{picks_html}{bundles_html}<div class="cta" style="margin:8px 0 28px"><h3>Need a spreadsheet built for you?</h3><p>I build custom Excel dashboards, fix broken spreadsheets and translate Arabic and English - fixed prices from $20, fast delivery.</p><a class="btn" href="services/">See custom services</a></div><section><h2 id="tools">Free online calculators</h2><p class="sub">Quick answers in your browser, no download needed.</p><ul>{tl}</ul></section>{secs}<section><h2>Free money-saving guides</h2><ul>{guides}</ul></section><section><h2 id="deals-guides">Deals &amp; buying guides</h2><ul>{dl}</ul></section><p id="lknone" style="display:none">No match - try another word, or see <a href="free/">free templates</a>.</p></main><script>(function(){{var i=document.getElementById("lksearch");if(!i)return;i.addEventListener("input",function(){{var q=i.value.toLowerCase().trim(),n=0;document.querySelectorAll("main .card").forEach(function(c){{var m=!q||c.innerText.toLowerCase().indexOf(q)>=0;c.style.display=m?"":"none";if(m&&q)n++;}});document.querySelectorAll("main section").forEach(function(sec){{var cs=sec.querySelectorAll(".card");if(!cs.length){{sec.style.display=q?"none":"";return;}}var v=[].some.call(cs,function(c){{return c.style.display!=="none";}});sec.style.display=v?"":"none";}});document.getElementById("lknone").style.display=(q&&!n)?"":"none";}});}})();</script>"""
     org = {"@context": "https://schema.org", "@type": "Organization", "name": "LaunchKit Labs", "url": BASE + "/",
            "sameAs": ["https://mahmoudian113.gumroad.com", "https://payhip.com/BestLaunchKitLabs", "https://contra.com/mahmoud_abuomair_7sxshnhl"]}
     site = {"@context": "https://schema.org", "@type": "WebSite", "name": "LaunchKit Labs", "url": BASE + "/"}
