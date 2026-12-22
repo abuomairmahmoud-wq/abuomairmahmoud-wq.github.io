@@ -1,4 +1,48 @@
 G = [
+("last-minute-christmas-gifts-you-can-print",
+ "Last-Minute Christmas Gifts You Can Print Tonight (2026)",
+ "Out of time? 7 thoughtful last-minute Christmas gift ideas you can print at home tonight: gift certificates, coupon books, activity books, puzzles for grandparents and more.",
+ "qbgmon", "zrmjhn",
+ """<p>Shipping deadlines have passed, the shops are packed and there is still someone on your list. The good news: some of the most loved gifts are the ones you can print at home tonight. Here are seven ideas that feel personal, cost very little and arrive instantly.</p>
+<h2>1. A gift certificate for an experience</h2>
+<p>A dinner out, a spa day, concert tickets, driving lessons or simply "a day of help with the garden". Write it on a nice certificate, put it in an envelope and it becomes a real present. <a href="https://abuomairmahmoud-wq.github.io/zrmjhn/">Printable Christmas gift certificates and coupon book</a>.</p>
+<h2>2. A coupon book for someone you love</h2>
+<p>Breakfast in bed, a movie night of their choice, a day without chores. Coupon books work for partners, parents and kids, and they are often kept for years.</p>
+<h2>3. An activity book for the kids</h2>
+<p>Children are home from school until early January. A printed activity book with word searches, mazes and games keeps them busy without screens. <a href="https://abuomairmahmoud-wq.github.io/etrkidb/">Winter Break Activity Book for Kids</a> or the <a href="https://abuomairmahmoud-wq.github.io/qbgmon/">free Christmas activity pages</a>.</p>
+<h2>4. Large print puzzles for grandparents</h2>
+<p>Big, clear word searches are relaxing and easy on the eyes. Print a stack, staple it and add a nice pen. <a href="https://abuomairmahmoud-wq.github.io/fouvnp/">Large Print Word Search for Seniors</a>.</p>
+<h2>5. Memory cards for a family visit</h2>
+<p>Conversation cards with questions like "What was your first job?" turn a Christmas visit into stories everyone remembers. <a href="https://abuomairmahmoud-wq.github.io/kugncc/">Reminiscence Conversation Cards</a>.</p>
+<h2>6. A colouring book for grown-ups</h2>
+<p>Colour by number pages are a calm way to spend Boxing Day. <a href="https://abuomairmahmoud-wq.github.io/zqkrl/">Christmas Color by Number for Adults</a>.</p>
+<h2>7. A planner for the year ahead</h2>
+<p>A printed 2027 calendar with the family birthdays already filled in is a gift that gets used every single day. Start with the <a href="https://abuomairmahmoud-wq.github.io/free-2027-printable-calendar/">free 2027 printable calendar</a>.</p>
+<h2>How to make a printed gift look special</h2>
+<p>Print on thicker card stock if you have it, trim the edges neatly, roll or fold the pages and tie them with ribbon or twine. Add a handwritten note - that is the part people remember most.</p>"""),
+("new-years-eve-at-home-with-kids",
+ "New Year's Eve at Home with Kids: 9 Easy Ideas (2027)",
+ "Simple ideas for a fun New Year's Eve at home with kids: an hourly countdown, party games, a noon countdown for little ones, decorations you can print and a 2027 goals activity.",
+ "free-2027-printable-calendar", "qollik",
+ """<p>You do not need a big party or a late night out to make New Year's Eve special. These nine ideas work for toddlers, school-age kids and teens, and most of them cost nothing.</p>
+<h2>1. Do a "noon year" countdown for little ones</h2>
+<p>Count down to 12 noon instead of midnight, with balloons or confetti. Little kids get the excitement and still go to bed on time.</p>
+<h2>2. Open an activity every hour</h2>
+<p>Write one small activity on a card for each hour from 8 pm (a dance party, a game, a snack, a photo) and open one each hour until midnight.</p>
+<h2>3. Play party games everyone can join</h2>
+<p>Would You Rather questions, "find a guest who" bingo and charades work across ages. <a href="https://abuomairmahmoud-wq.github.io/qollik/">New Year's Eve Party Games 2027 printable</a>.</p>
+<h2>4. Decorate in ten minutes</h2>
+<p>A paper banner, a few photo signs and some cupcake toppers make the room feel like a party. <a href="https://abuomairmahmoud-wq.github.io/xowuxd/">Happy New Year 2027 party printables</a>.</p>
+<h2>5. Write a 2026 year in review</h2>
+<p>Everyone writes their favourite memory, the best thing they learned and one word for the year. Keep the sheets and read them again next December.</p>
+<h2>6. Make 2027 goals together</h2>
+<p>Kids love setting a goal for the new year: a book to read, a skill to learn, a kind thing to do. <a href="https://abuomairmahmoud-wq.github.io/rqfnv/">New Year 2027 activity pack for kids</a>.</p>
+<h2>7. Colour while you wait</h2>
+<p>Big, simple colouring pages keep younger children calm as the evening goes on. Print a few pages from the activity pack above or draw a giant "2027" for everyone to colour in.</p>
+<h2>8. Plan the year on paper</h2>
+<p>Hang a printed calendar and let each person add one thing they are looking forward to. <a href="https://abuomairmahmoud-wq.github.io/free-2027-printable-calendar/">Free 2027 printable calendar</a>.</p>
+<h2>9. Toast with something sparkly</h2>
+<p>Sparkling juice in nice glasses makes kids feel part of the celebration at midnight (or at noon).</p>"""),
 ("how-to-tell-if-a-black-friday-deal-is-real",
  "How to Tell If a Black Friday Deal Is Real (Free Spreadsheet)",
  "A simple 4-step method to spot fake Black Friday and Boxing Day discounts, set target prices and stay on budget, with a free Excel wishlist.",
