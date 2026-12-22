@@ -112,7 +112,28 @@ h2{font-size:26px;margin:40px 0 6px}.sub{color:var(--mut);margin:0 0 18px}
 article{max-width:760px;margin:0 auto;padding:32px 16px}article h1{font-size:clamp(26px,3.6vw,38px);line-height:1.2}article h2{font-size:22px;margin-top:28px}
 .cta{background:#ecfdf5;border:1px solid #bbf7d0;border-radius:14px;padding:20px;margin:28px 0}.cta h3{margin:0 0 6px}
 footer{background:var(--acc2);color:#94a3b8;margin-top:56px;padding:28px 0;font-size:14px}footer a{color:#cbd5e1}
-.trust{display:flex;gap:18px;flex-wrap:wrap;color:#cbd5e1;font-size:15px;margin-top:18px}"""
+.trust{display:flex;gap:18px;flex-wrap:wrap;color:#cbd5e1;font-size:15px;margin-top:18px}
+/* 2026 modern layer: warm background, softer cards, tactile buttons, sticky header */
+:root{--bg:#faf8f4;--line:#ece6dc;--acc3:#0f766e}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--acc3)}
+header{position:sticky;top:0;z-index:40;background:rgba(15,23,42,.94);backdrop-filter:saturate(1.4) blur(8px);-webkit-backdrop-filter:saturate(1.4) blur(8px)}
+h1,h2,h3{letter-spacing:-.015em}h2{font-size:28px;margin:52px 0 8px}
+.grid{gap:24px}
+.card{border-radius:20px;border-color:var(--line);box-shadow:0 1px 2px rgba(15,23,42,.04),0 2px 8px rgba(15,23,42,.04);transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(15,23,42,.12)}
+.card img{transition:transform .45s cubic-bezier(.2,.8,.2,1)}.card:hover img{transform:scale(1.035)}
+.card .b{padding:14px 16px 18px}.card h3{font-size:16.5px}
+.btn{border-radius:999px;padding:12px 24px;box-shadow:0 6px 18px rgba(22,163,74,.22);transition:transform .12s ease,filter .15s,box-shadow .15s}
+.btn:hover{filter:brightness(1.06);box-shadow:0 10px 24px rgba(22,163,74,.3)}.btn:active{transform:scale(.97)}
+.btn.ghost{box-shadow:none}
+a:focus-visible,.btn:focus-visible,input:focus-visible{outline:3px solid #f59e0b;outline-offset:2px;border-radius:10px}
+.box,.cta{border-radius:20px}.box{box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.prod img{border-radius:18px}
+.hero{background:radial-gradient(1200px 400px at 80% -10%,rgba(45,212,191,.18),transparent),linear-gradient(135deg,#0f172a,#1e293b)}
+.tag{border-radius:999px}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}.card .b{padding:10px 10px 14px}.card h3{font-size:14px}h2{font-size:23px;margin-top:40px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.card:hover,.card:hover img{transform:none}}"""
 
 
 def page(path, title, desc, body, canon=None, img=None, jsonld=None, typ="website"):
