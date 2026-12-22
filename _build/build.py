@@ -43,7 +43,11 @@ def price(c):
 PWYW = {p['slug'] for p in _D['products'] if p.get('pwyw')}
 
 
-GALLERY = {"gozukj": ["mxla7z3hgqd3um471evke20qoi3n", "f7n6mweuz5aylmoy0eawlodmmfbu", "xrs9ntoxfr9qxgc746pmaietksvv"],
+GALLERY = {"2027-budget-planner-spreadsheet": ["lo7bffd00zw6kvbrfk9qlz9j926k", "98h82k51yfvnmd25qf4rlznf1sq7", "jogiyvj7yfryu9e1k1yr9jcqxx6c"],
+           "paycheck-budget-planner": ["gwf1xrnr2arezm9j9ajto8txhqwo", "82fco4rqohez4jq48zfp6dc85bvd", "xmvffa79rn1hhgwd1l4lppgijus0"],
+           "2027-annual-budget-sinking-funds-planner": ["qs89r89f563kkieln2eklvwqpefd", "jehnsd1g311ipn6i553pojtlb7og", "j4d6vwgnmpvo8hl1yo55eo5en0gh"],
+           "debt-payoff-calculator": ["0xqvk2lhbeyi1zcicg5wr1h3qyem", "c06583xyo78k83rhzi3c4zu0ayrd", "vqm7sdf0hv5rtqsfbourm0f9gev5"],
+           "gozukj": ["mxla7z3hgqd3um471evke20qoi3n", "f7n6mweuz5aylmoy0eawlodmmfbu", "xrs9ntoxfr9qxgc746pmaietksvv"],
            "zqkrl": ["7sbz8rhvs1cmvrqt4af0kk6y12gq", "dlblm9cap9aayfjw474qqndn5kub", "f360lalpi47xx8yqj0330k3m5n0c"],
            "fouvnp": ["sr47cl2i2e97qvd8z01x0s404n5m", "uih3p4jvmabi641ngh4g2ch8owf5", "9w9k7jghmjv90gm0uvthka4si3o7"],
            "xowuxd": ["yemd68f7sgq233pkzy41g6ucggu7", "a1omk2mavgxl3215f4q14m6j1cbh", "a7bp6x644qussjqhfa1s7mz6nzof"],
