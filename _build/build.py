@@ -43,6 +43,10 @@ def price(c):
 PWYW = {p['slug'] for p in _D['products'] if p.get('pwyw')}
 
 
+GALLERY = {"zrmjhn": ["rvef28su9lwo47slvxe83q7dej1s", "iyv569y94wnhud5jt568bonmo1eq", "co900n8xtj8ua9x94fk5xo78l38h"],
+           "qollik": ["zdpsg06igez0wx06gooo0qw08mgo", "termvpj0ewwwxxshv5vtk3zx2tio", "9agh54rm8uuuuqr450k01k3yr456"],
+           "etrkidb": ["iei9fhg100nvilz54y830ta34pyh", "xuqrto9koh1aawfte5z1jgsowbnl", "vjbjb6pop9srtkyssb0iu5tb612r"],
+           "kwvuhk": ["6r9b0hudmqq29xuou8hgjnr5vgpc", "8oksyvmgj8dm36774a187jqfmhgs", "vkhkca27pttjyzdr9v0pzb7rhbsm"]}  # extra inside-page preview images (Gumroad public-files ids)
 SALE = TODAY <= "2026-12-02"  # Black Friday: 40% off with code BLACKFRIDAY
 XMAS = TODAY <= "2026-12-26"  # Christmas Sale: 30% off auto-applied (Gumroad discount XMAS30)
 
@@ -344,6 +348,10 @@ def build():
             btn = "Get it: pay what you want"
             faqs.insert(0, ("How does pay what you want work?", f"Enter any amount you like at checkout, from $0. The suggested price is {price(cents)}. If you download it for less, a rating on Gumroad helps a small shop a lot."))
             faqhtml = "".join(f"<h3>{E(q)}</h3><p>{E(a)}</p>" for q, a in faqs)
+        gl = GALLERY.get(slug, [])
+        galhtml = ('<div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">' + "".join(
+            f'<img src="{IMG}{g}" alt="{E(name)} - inside page {k + 1}" loading="lazy" width="120" height="68" style="width:23%;height:auto;border-radius:8px;border:1px solid var(--line);cursor:pointer" onclick="document.getElementById(\'mainimg\').src=this.src">'
+            for k, g in enumerate([img] + gl)) + '</div><p class="mut" style="font-size:13px;margin:6px 0 0">Click a picture to see inside the pack.</p>') if gl else ""
         xm = XMAS and cents > 0 and not pw and not onsale(p)
         if xm:
             ptag = f'<s style="color:var(--mut);font-size:.6em;font-weight:400">{price(cents)}</s> {xsale(cents)} <span style="display:inline-block;background:#fee2e2;color:#991b1b;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;vertical-align:middle">Christmas Sale -30% until Dec 26</span>'
@@ -356,7 +364,7 @@ def build():
         sticky = (f'<style>.sbuy{{display:none}}@media(max-width:760px){{.sbuy{{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:12px;align-items:center;justify-content:space-between;padding:10px 16px;background:var(--bg,#fff);border-top:1px solid var(--line,#e5e7eb);box-shadow:0 -4px 16px rgba(0,0,0,.08)}}.sbuy .btn{{margin:0;padding:10px 18px}}body{{padding-bottom:72px}}}}</style>'
                   f'<div class="sbuy"><b>{sprice}</b><a class="btn" href="{link}" data-gumroad-overlay-checkout="true" rel="noopener">{"Download free" if cents == 0 else "Buy now"}</a></div>')
         body = f"""<main class="w"><div class="crumb"><a href="../">Home</a> › <a href="../#{cat}">{E(CATNAME[cat])}</a> › {E(name)}</div>
-<div class="prod"><div><img src="{IMG}{img}" alt="{E(name)} preview" width="1280" height="720" style="border-radius:14px;border:1px solid var(--line)"></div>
+<div class="prod"><div><img id="mainimg" src="{IMG}{img}" alt="{E(name)} preview" width="1280" height="720" style="border-radius:14px;border:1px solid var(--line)">{galhtml}</div>
 <div><h1>{E(kw)}</h1><div class="big">{ptag}</div><p>{E(desc)}</p><a class="btn" href="{link}" data-gumroad-overlay-checkout="true" rel="noopener">{btn}</a>{trust}</div></div>{sticky}
 <div class="prod" style="padding-top:0"><div class="box"><h2 style="margin-top:0">What's included</h2><ul class="ck">{"".join(f"<li>{E(b)}</li>" for b in bullets)}</ul></div>
 <div class="box faq"><h2 style="margin-top:0">Questions</h2>{faqhtml}</div></div>
