@@ -90,6 +90,7 @@ def is_excel(p):
     return ("excel" in t or "spreadsheet" in t) and "word" not in t and "flutter" not in t and "binder" not in t
 
 
+CSSV = "20261222b"  # bump when CSS changes (cache busting)
 CSS = """:root{--bg:#f8fafc;--card:#fff;--ink:#0f172a;--mut:#475569;--line:#e2e8f0;--acc:#16a34a;--acc2:#0f172a;--hl:#fef3c7}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
 a{color:#0b63c5}img{max-width:100%;height:auto;display:block}
@@ -143,7 +144,7 @@ def page(path, title, desc, body, canon=None, img=None, jsonld=None, typ="websit
     doc = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{canon}">
 <meta property="og:type" content="{typ}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canon}"><meta property="og:image" content="{img}"><meta property="og:site_name" content="LaunchKit Labs">
-<meta name="twitter:card" content="summary_large_image"><meta name="p:domain_verify" content="1035c7f2c4361dd960e4be7650a13619"><link rel="stylesheet" href="{rel(path)}style.css">{ld}</head><body>
+<meta name="twitter:card" content="summary_large_image"><meta name="p:domain_verify" content="1035c7f2c4361dd960e4be7650a13619"><link rel="stylesheet" href="{rel(path)}style.css?v={CSSV}">{ld}</head><body>
 <header><div class="w"><a class="logo" href="{rel(path)}">LaunchKit Labs</a><nav><a href="{rel(path)}tools/">Free calculators</a><a href="{rel(path)}free/">Free templates</a><a href="{rel(path)}#all">All templates</a><a href="{rel(path)}guides/">Guides</a><a href="{rel(path)}deals/">Deals</a><a href="{rel(path)}services/">Hire me</a><a href="{rel(path)}affiliates/">Affiliates - earn 50%</a><a href="https://www.teepublic.com/user/launchkittees" rel="noopener">Shirts &amp; gifts</a></nav></div></header>
 <div style="background:#b91c1c;color:#fff;text-align:center;padding:10px 12px;font-weight:700;font-size:15px"><a href="https://mahmoudian113.gumroad.com" style="color:#fff">CHRISTMAS SALE: 30% off every template, printable &amp; e-book until Dec 26 - applied automatically at checkout</a> &nbsp;|&nbsp; <a href="{rel(path)}guides/last-minute-christmas-gifts-you-can-print/" style="color:#fff">Last-minute gifts you can print tonight</a> &nbsp;|&nbsp; <a href="{rel(path)}free-2027-printable-calendar/" style="color:#fff">Free 2027 calendar</a></div>
 {body}
