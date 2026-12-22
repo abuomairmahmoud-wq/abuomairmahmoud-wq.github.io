@@ -418,6 +418,7 @@ def build():
         f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n"
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
     open(os.path.join(OUT, "sitemap.txt"), "w").write("\n".join(urls) + "\n")
+    open(os.path.join(OUT, "llms.txt"), "w").write("# LaunchKit Labs\n\n> Low-cost printable planners, Excel templates, holiday printables, free calculators and how-to guides. Instant digital download, no subscription.\n\n## Key pages\n- [Home](" + BASE + "/): all products\n- [Guides](" + BASE + "/guides/): free how-to guides\n- [Deals](" + BASE + "/deals/): buying guides\n- [Free 2027 printable calendar](" + BASE + "/free-2027-printable-calendar/)\n\n## Products\n" + "\n".join("- [" + p[1] + "](" + BASE + "/" + p[0] + "/): $" + ("%.2f" % (p[3] / 100)) + ". " + " ".join(str(p[6]).split())[:160] for p in P) + "\n")
     return urls
 
 
