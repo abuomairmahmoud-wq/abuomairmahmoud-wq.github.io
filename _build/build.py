@@ -376,10 +376,17 @@ def build():
 
     # ---------- tools ----------
     tlist = ""
+    XTRA = {"christmas-budget-calculator": '<div class="cta" style="background:#fef2f2;border-color:#fecaca"><h3>Over budget? Gifts under $5 you can print tonight</h3><p>No shipping, nothing to wait for: download, print at home and wrap.</p><ul>'
+             '<li><a href="../../zrmjhn/">Printable Christmas Gift Certificates &amp; Coupon Book</a> - $3.99</li>'
+             '<li><a href="../../gozukj/">Letter from Santa Kit</a> - $3.99</li>'
+             '<li><a href="../../etrkidb/">Winter Break Activity Book for Kids</a> - $3.99</li>'
+             '<li><a href="../../fouvnp/">Large Print Word Search for Seniors</a> - $3.99</li>'
+             '<li><a href="../../qbgmon/">Free Christmas Activities for Kids</a> - free</li></ul>'
+             '<p><a href="../../guides/last-minute-christmas-gifts-you-can-print/">More last-minute gifts you can print</a></p></div>'}
     for slug, title, h1, desc, intro, tool, paid_slug, free_slug in T:
         pd, f = BYSLUG[paid_slug], BYSLUG[free_slug]
         kofi = f'<p class="mut">Found this useful? <a href="{KOFI}" rel="noopener">Buy me a coffee on Ko-fi</a>.</p>' if KOFI else ""
-        body = f"""<article><div class="crumb"><a href="../../">Home</a> \u203a <a href="../">Free calculators</a></div><h1>{E(h1)}</h1>{intro}{tool}
+        body = f"""<article><div class="crumb"><a href="../../">Home</a> \u203a <a href="../">Free calculators</a></div><h1>{E(h1)}</h1>{intro}{tool}{XTRA.get(slug, "")}
 <div class="cta" style="background:#eff6ff;border-color:#bfdbfe"><h3>Want to track this every week? {E(pd[1])}</h3><p>{E(short(pd[6], 200))}</p><a class="btn" href="../../{pd[0]}/">See {E(pd[1])}: {pr(pd)}</a></div>
 <div class="cta"><h3>Free download: {E(f[1])}</h3><p>{E(short(f[6], 160))}</p><a class="btn" href="../../{f[0]}/">Get it free</a></div>{kofi}</article>"""
         app = {"@context": "https://schema.org", "@type": "WebApplication", "name": title, "url": BASE + f"/tools/{slug}/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": desc}
