@@ -140,6 +140,14 @@ def card(p, pre):
 <div class="b">{tag}<h3>{E(p[1])}</h3><span class="pr">{pr(p)}</span></div></a>"""
 
 
+CTRS = ["US", "GB", "CA", "AU", "DE", "FR", "IE", "NL", "ES", "IT", "SE", "NZ"]
+OFFX = {"shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "USD"},
+        "shippingDestination": [{"@type": "DefinedRegion", "addressCountry": c} for c in CTRS],
+        "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"},
+                         "transitTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}}},
+    "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": CTRS, "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 30, "returnFees": "https://schema.org/FreeReturn", "refundType": "https://schema.org/FullRefund"}}
+
 def build():
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
@@ -332,7 +340,7 @@ def build():
 {PX[slug].get('example', '')}{toolbox}<h2>You may also like</h2><div class="grid">{"".join(card(q, "../") for q in rel_items)}</div></main>"""
         prod = {"@context": "https://schema.org", "@type": "Product", "name": name, "description": desc, "image": IMG + img,
                 "brand": {"@type": "Brand", "name": "LaunchKit Labs"}, "url": BASE + f"/{slug}/",
-                "offers": {"@type": "Offer", "price": "0.00" if pw else f"{cents/100:.2f}", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": link}}
+                "offers": {"@type": "Offer", "price": "0.00" if pw else f"{cents/100:.2f}", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": link, **OFFX}}
         faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}
         crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
