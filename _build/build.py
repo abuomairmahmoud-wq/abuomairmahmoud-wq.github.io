@@ -306,7 +306,11 @@ def build():
         slug, name, cat, cents, img, kw, desc, bullets = p
         path = f"{slug}/index.html"
         link = GUM + slug
-        rel_items = [q for q in P if q[2] == cat and q[0] != slug][:4]
+        fr = [q for q in P if q[3] == 0 and q[2] == cat and q[0] != slug]
+        if not fr:
+            dflt = "free-simple-monthly-budget" if is_excel(p) else "free-2027-printable-calendar"
+            fr = [q for q in P if q[0] == dflt and q[0] != slug]
+        rel_items = (fr[:1] + [q for q in P if q[2] == cat and q[0] != slug and q not in fr[:1]])[:4]
         if len(rel_items) < 4:
             rel_items += [q for q in P if q[3] == 0 and q[0] != slug and q not in rel_items][:4 - len(rel_items)]
         faqs = [("How do I get it?", "Click the button to open the secure checkout on Gumroad. You get the download link instantly by email and on screen." if cents else "Click the button, enter your email on Gumroad and download it instantly. It is completely free."),
@@ -316,7 +320,7 @@ def build():
             faqs.append(("Can I edit it?", "Yes. Yellow input cells are for your own data, and categories and labels can be changed to fit you."))
         if cents:
             faqs.append(("What if it is not right for me?", "Every paid LaunchKit Labs template comes with a 30-day money-back guarantee. Just reply to your Gumroad receipt email."))
-            faqs.append(("Is there a free version?", "Yes. Try one of our free Excel templates first: a simple monthly budget, a grocery unit price calculator and a Black Friday wishlist. Links are on the home page under Free templates."))
+            faqs.append(("Is there a free version?", (f"Yes. Try {fr[0][1]} first - it is free and listed below under You may also like." if fr else "Yes. Free templates are on the home page under Free templates.")))
         faqs += [tuple(x) for x in PX[slug].get('faq', [])]
         tl_rel = [t for t in T if slug in (t[6], t[7])]
         toolbox = "".join(f'<div class="cta" style="margin-bottom:24px"><h3>Free calculator: {E(t[2])}</h3><p>{E(short(t[3], 170))}</p><a class="btn" href="../tools/{t[0]}/">Open the free calculator</a></div>' for t in tl_rel)
