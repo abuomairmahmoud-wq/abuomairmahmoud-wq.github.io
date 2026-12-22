@@ -43,7 +43,11 @@ def price(c):
 PWYW = {p['slug'] for p in _D['products'] if p.get('pwyw')}
 
 
-GALLERY = {"monthly-expense-tracker": ["lvd4juijxmujolmf191q1qes8k1z", "4ydnfmqo7waeqg5on65xdi829wi7", "dcyfv0ux6my3kzu44cg2l62gg9mb"],
+GALLERY = {"meal-planner-grocery-budget": ["7y41w7oebv45fz6dvej2ed7aedvm", "ca0lsg9iz0gcr5l3iqygghgd1woc", "eky1ewcufj5ni5l33kb2kf0le4kb"],
+           "gamified-habit-goal-tracker": ["xeel6pbkd2wcz82419lbw87gjln6", "34um7accgo4q7j466nna1bo2t35o", "n1bap78e55167djgbn2fngiqnhd6"],
+           "kids-chore-chart-allowance-tracker": ["ryq80xbcseq4bdux2mk57mro08nf", "0m67kbx9a6o6yjstalqdc50mpnrd", "aivvkqswf6t5rnxjy9w6p03tmkly"],
+           "small-business-income-expense-tracker": ["oderolrzp41504a0bo8c8ikb9rpy", "ewmhc1nqc6lt5fe3pgzjod7137ij", "c2ss9j6jw3sba9nc16cq5z9uaxp6"],
+           "monthly-expense-tracker": ["lvd4juijxmujolmf191q1qes8k1z", "4ydnfmqo7waeqg5on65xdi829wi7", "dcyfv0ux6my3kzu44cg2l62gg9mb"],
            "savings-challenge-tracker": ["h9eg4vrh88ouqn2weborbewfdfrc", "hhpm6f3xyu0vdl9wda2l3d3asib4", "3afhaker5v5g5jjevk90kf764qgd"],
            "bill-payment-tracker-due-date-calendar": ["8pc1rd06fjsqb7r9ukpt1rw907os", "z43byhtgfqtn5pk4e7i1sz2t8aui", "f9pazukg4w2vjwudaxq1qpc197h3"],
            "net-worth-dividend-tracker": ["gj9tne2fie0b43cbkzl97lyoduki", "i82bwr2p63pg0xfty5m0fc7pwfxz", "ge7p4wom5rg1y97de60l7fkli1nb"],
