@@ -184,7 +184,8 @@
     "15 editable categories with budget, actual, left and % used",
     "Red alert when a category is over budget",
     "Income left after budget and after spending"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">How to use this free budget template for the new year</h2><p>Follow the 7-step <a href=\"../guides/new-year-budget-2027/\">new year budget 2027</a> plan: type your monthly take-home pay (paid every two weeks? use paycheck x 26 / 12), list fixed bills, split the rest with the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a> and check what is left once a week.</p></div>"
   },
   {
    "slug": "free-small-business-excel-starter-pack",
@@ -342,7 +343,7 @@
     "1,000-row transaction log",
     "Savings rate and dashboard"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Extra paychecks for your sinking funds</h2><p>Biweekly pay gives you two or three months with 3 paychecks. Check yours with the free <a href=\"../tools/three-paycheck-months-calculator/\">3 payday months 2027 calculator</a> and send them straight to your sinking funds.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: medical costs</h2><p>Deductibles, dental work and prescriptions are classic sinking-fund items. To log each bill, what insurance paid and your HSA/FSA spending, use the <a href=\"../medical-expense-hsa-fsa-tracker/\">medical expense tracker spreadsheet for taxes</a>.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Extra paychecks for your sinking funds</h2><p>Biweekly pay gives you two or three months with 3 paychecks. Check yours with the free <a href=\"../tools/three-paycheck-months-calculator/\">3 payday months 2027 calculator</a> and send them straight to your sinking funds.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: medical costs</h2><p>Deductibles, dental work and prescriptions are classic sinking-fund items. To log each bill, what insurance paid and your HSA/FSA spending, use the <a href=\"../medical-expense-hsa-fsa-tracker/\">medical expense tracker spreadsheet for taxes</a>. New to budgeting? Start with the 7-step <a href=\"../guides/new-year-budget-2027/\">new year budget plan for 2027</a>.</p></div>"
   },
   {
    "slug": "debt-payoff-calculator",
@@ -632,7 +633,8 @@
     "Estimate vs actual tracker",
     "Job profit and collections",
     "Sample project"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Pricing service work by the hour?</h2><p>If you sell time rather than materials - design, writing, bookkeeping or Excel work - the <a href=\"../dazzx/\">freelance hourly rate calculator for Excel</a> works out your minimum hourly and day rate from your income goal, costs and billable hours, then builds quotes and packages.</p></div>"
   },
   {
    "slug": "saas-spend-contract-renewal-dashboard",
@@ -724,7 +726,8 @@
     "Usage and exclusivity multipliers",
     "Brand deal tracker",
     "Effective hourly earnings"
-   ]
+   ],
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Freelance work as well as brand deals?</h2><p>For client work paid by the hour or project, work out your minimum rate with the <a href=\"../dazzx/\">freelance Excel work hourly rate calculator</a> (a freelance pricing calculator download with a quote builder), or try the free online <a href=\"../tools/freelance-rate-calculator/\">freelance rate calculator</a>.</p></div>"
   },
   {
    "slug": "q4-2026-sales-content-planner",
@@ -1617,7 +1620,7 @@
     "Monthly Budget: budget vs actual, left over and Over budget flag for any month",
     "Yearly Budget: every category across 12 months, plus a dashboard with savings rate and 2 charts"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Paid every two weeks?</h2><p>Find your 3 payday months in 2027 with the free <a href=\"../tools/three-paycheck-months-calculator/\">3 paycheck months 2027 calculator</a>, then plan those extra paychecks in this budget. For a quick needs, wants and savings target, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Paid every two weeks?</h2><p>Find your 3 payday months in 2027 with the free <a href=\"../tools/three-paycheck-months-calculator/\">3 paycheck months 2027 calculator</a>, then plan those extra paychecks in this budget. For a quick needs, wants and savings target, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>. New to budgeting? Start with the 7-step <a href=\"../guides/new-year-budget-2027/\">new year budget plan for 2027</a>.</p></div>"
   },
   {
    "slug": "free-invoice-tracker",
@@ -2212,6 +2215,18 @@
     [
      "How much does billable time change my hourly rate?",
      "A lot. To earn the same $88,000 before tax over 46 weeks of 40 hours, you need about $95.65 an hour at 50% billable time, $79.71 at 60% and $63.77 at 75%."
+    ],
+    [
+     "How do I turn my freelance hourly rate into a day rate?",
+     "Multiply your hourly rate by the hours you can bill in a day. At the $95.65 rate (minimum plus a 20% buffer, from the worked example on this page) and 8 billable hours, that is about $765 a day; at the $79.71 minimum rate it is about $638. Quote a day rate only when you are sure the day will be fully billable."
+    ],
+    [
+     "How do I price a fixed-price Excel job, such as a dashboard?",
+     "Estimate the hours, add a contingency for revisions and multiply by your rate. For example, 12 hours x $95.65 = $1,147.80, plus 15% contingency is about $1,320. The Quote Builder tab does this for a full task list and warns you if the quote falls below your minimum rate."
+    ],
+    [
+     "How often should I review my freelance rate?",
+     "Check it after every finished project and at least once a year. If projects regularly take longer than quoted, your effective hourly rate is lower than planned, and that is the signal to raise prices or quote more hours."
     ]
    ],
    "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Freelance hourly rate: a worked example</h2><p>The basic math behind a minimum freelance rate is income goal plus costs, grossed up for tax, divided by the hours you can really bill:</p><table class=\"tbl\"><tr><th>Step</th><th>Example</th></tr><tr><td>Take-home income goal + business costs</td><td>$60,000 + $6,000 = $66,000</td></tr><tr><td>Revenue needed at 25% tax</td><td>$66,000 / 0.75 = $88,000</td></tr><tr><td>Billable hours (46 weeks x 40 hours x 60%)</td><td>1,104 hours</td></tr><tr><td>Minimum hourly rate</td><td>$88,000 / 1,104 = $79.71</td></tr><tr><td>With a 20% safety buffer</td><td>about $95.65 per hour or $765 a day</td></tr><tr><td>25-hour project + 15% contingency</td><td>about $2,750</td></tr></table><h3 style=\"margin-bottom:6px\">Minimum hourly rate by billable time</h3><table class=\"tbl\"><tr><th>Billable share (46 weeks x 40 hours)</th><th>Billable hours</th><th>Minimum rate for $88,000</th></tr><tr><td>50%</td><td>920</td><td>$95.65</td></tr><tr><td>60%</td><td>1,104</td><td>$79.71</td></tr><tr><td>75%</td><td>1,380</td><td>$63.77</td></tr></table><p>Try these numbers with your own figures in the free <a href=\"../tools/freelance-rate-calculator/\">freelance rate calculator</a>. This workbook takes the same inputs further: quotes, packages, a project check and a rate review of finished projects. To see all your clients, unpaid invoices, profit and tax set-aside on one page, use the <a href=\"../asnthb/\">freelance dashboard Excel template</a>.</p></div>"
