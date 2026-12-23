@@ -94,7 +94,9 @@ G = [
 <h2>6. Make 2027 goals together</h2>
 <p>Kids love setting a goal for the new year: a book to read, a skill to learn, a kind thing to do. <a href="https://abuomairmahmoud-wq.github.io/rqfnv/">New Year 2027 activity pack for kids</a>.</p>
 <h2>7. Colour while you wait</h2>
-<p>Big, simple colouring pages keep younger children calm as the evening goes on. Print a few pages from the activity pack above or draw a giant "2027" for everyone to colour in.</p>
+<p>Big, simple colouring pages keep younger children calm as the evening goes on. <a href="https://abuomairmahmoud-wq.github.io/kabusj/">New Year coloring pages for kids</a> have 8 big pages with thick outlines, or draw a giant "2027" for everyone to colour in.</p>
+<h2>Bonus for ages 3-6: winter worksheets</h2>
+<p>For preschoolers, a few tracing, counting and maze pages make a calm activity before bed. <a href="https://abuomairmahmoud-wq.github.io/zlmwam/">Winter & New Year worksheets for preschool and kindergarten</a> (20 pages).</p>
 <h2>8. Plan the year on paper</h2>
 <p>Hang a printed calendar and let each person add one thing they are looking forward to. <a href="https://abuomairmahmoud-wq.github.io/free-2027-printable-calendar/">Free 2027 printable calendar</a>.</p>
 <h2>9. Toast with something sparkly</h2>
