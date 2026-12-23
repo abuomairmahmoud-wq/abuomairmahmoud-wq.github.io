@@ -256,8 +256,8 @@ G = [
 <p>Compare actual spending with the plan and adjust. A yearly budget is a plan, not a promise; small corrections each month keep it realistic.</p>
 <p>Start with the free Simple Monthly Budget for your monthly costs, or use the 2027 Annual Budget & Sinking Funds Planner to plan the whole year in one file.</p>"""),
 ("new-year-budget-2027",
- "New Year Budget 2027: How to Make a Budget in 7 Steps (Free Template)",
- "New year budget 2027 in 7 steps: work out your monthly take-home pay, list fixed bills, split the rest 50/30/20, add sinking funds and track weekly. Free Excel template.",
+ "New Year Budget 2027: How to Make a Budget Plan in 7 Steps (Free Template)",
+ "New year budget plan for 2027 in 7 steps: work out your monthly take-home pay, list fixed bills, split the rest 50/30/20, add sinking funds for yearly costs and check it weekly. Includes a worked example, budgeting tips and a free Excel template.",
  "free-simple-monthly-budget", "2027-budget-planner-spreadsheet",
  """<p>January is the most popular month to start a budget, and also the month most budgets are abandoned. The difference is usually not willpower but a plan that is too complicated. This 7-step new year budget takes about an hour and gives you one simple sheet to check once a week.</p>
 <h2>1. Look back at the last 3 months</h2>
@@ -283,7 +283,7 @@ G = [
 <h3>Do I need an app?</h3><p>No. A simple spreadsheet in Excel or Google Sheets works and keeps your data private. Start with the free template below.</p>
 <h3>What is the easiest way to make a budget for the new year?</h3><p>Start with your monthly take-home pay, subtract fixed bills, then split what is left with a simple rule such as 50/30/20. Add a monthly amount for each yearly cost (sinking funds) and check your spending once a week.</p>
 <h3>How do I budget if I am paid every two weeks?</h3><p>Use paycheck x 26 / 12 as your monthly income and plan your bills around two paychecks a month. The months with a third paycheck (usually two a year) are a bonus for savings, debt or sinking funds.</p>
-<h3>What if I overspend in January?</h3><p>Do not give up on the budget. Move money from another category to cover it, then adjust the plan for February based on what really happened. Most budgets need two or three months of small changes before they fit.</p>"""),
+<h3>What if I overspend in January?</h3><p>Do not give up on the budget. Move money from another category to cover it, then adjust the plan for February based on what really happened. Most budgets need two or three months of small changes before they fit.</p><h3>What should a new year budget plan include?</h3><p>Five things: your monthly take-home pay, your fixed bills, a spending limit for flexible costs such as groceries and fun, a monthly amount for each yearly cost (sinking funds) and one savings or debt goal. Everything else is optional.</p><h3>What are the best new year budgeting tips?</h3><p>Budget from your real spending of the last three months, not from a wish list; move savings automatically on payday; leave a small buffer for things you forgot; and review for 10 minutes every week. Change the plan after January instead of abandoning it.</p><h3>Is there a free new year budget template?</h3><p>Yes. The <a href="../../free-simple-monthly-budget/">free budget template for 2027</a> is a simple monthly budget spreadsheet for Excel or Google Sheets: type your take-home pay and categories, add what you spent and it shows what is left. For a full-year plan with sinking funds there is the paid <a href="../../2027-budget-planner-spreadsheet/">2027 budget planner spreadsheet</a>.</p>"""),
 ("no-spend-challenge",
  "No Spend January 2027: Challenge Rules, Ideas and a Free Printable Tracker",
  "How to do a no spend challenge in January 2027: simple rules, what counts as essential, free ideas for a no spend month, and a free printable tracker and calendar (PDF).",
