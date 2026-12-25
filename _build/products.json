@@ -567,7 +567,7 @@
     "Red warning when a paycheck is over-assigned",
     "Paid / unpaid status and dashboard"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>If your paycheck budget runs through rewards cards, the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a> shows spend left for each sign-up bonus, days left and the next annual fee date.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Free: 50/30/20 calculator</h2><p>Not sure how much of each paycheck should go to needs, wants and savings? The free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a> splits biweekly, weekly or twice-a-month pay in seconds.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>If your paycheck budget runs through rewards cards, the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a> shows spend left for each sign-up bonus, days left and the next annual fee date.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Free: 50/30/20 calculator</h2><p>Not sure how much of each paycheck should go to needs, wants and savings? The free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a> splits biweekly, weekly or twice-a-month pay in seconds.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Want the full personal finance system?</h2><p>Pair your paycheck plan with bill, debt, savings and net worth tracking in the <a href=\"../jiets/\">2027 personal finance spreadsheet template</a> (9 Excel tools + a 7-day budgeting course).</p></div>"
   },
   {
    "slug": "2027-annual-budget-sinking-funds-planner",
@@ -616,7 +616,7 @@
     "Projected annual dividend income",
     "Dividends by month chart"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>Points and miles have real cash value too. Log your cards, bonuses and redemptions with the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a> and see the value of your rewards against your annual fees.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>Points and miles have real cash value too. Log your cards, bonuses and redemptions with the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a> and see the value of your rewards against your annual fees.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Want the full personal finance system?</h2><p>Track net worth alongside your budget, bills and debt payoff with the <a href=\"../jiets/\">personal finance spreadsheet template for 2027</a>, which includes this tracker and 8 more tools.</p></div>"
   },
   {
    "slug": "trading-journal-performance-dashboard",
@@ -1642,7 +1642,7 @@
    "cat": "home",
    "price_cents": 399,
    "cover": "biiu0knphedkivm9ikunad3tfqxv",
-   "h1": "Wedding Guest List Spreadsheet Template: RSVP & Seating Tracker (Excel)",
+   "h1": "Wedding Guest List Template for Excel & Google Sheets: RSVP & Seating Tracker",
    "desc": "A wedding guest list template in Excel: add each invitation once and it counts guests invited and attending, replies still outstanding, meals per option, seats per table and thank-you notes still to send.",
    "bullets": [
     "Guest list for 300 invitations with RSVP, meal choice and dietary notes",
@@ -1651,7 +1651,7 @@
     "Gift received and thank-you sent tracking",
     "Dashboard with RSVP and meal-choice charts"
    ],
-   "meta": "Wedding guest list spreadsheet template for Excel or Google Sheets: track up to 300 invitations, RSVPs, headcount, meal choices, table seating and thank-you notes.",
+   "meta": "Wedding guest list template for Excel and Google Sheets: one row per invitation, automatic RSVP headcount, meal counts for the caterer, table seating and thank-you notes for up to 300 invitations.",
    "faq": [
     [
      "How do I make a wedding guest list spreadsheet?",
@@ -1672,9 +1672,21 @@
     [
      "Can I track wedding gifts and thank-you notes?",
      "Yes. Mark the gift received from each invitation and tick off thank-you notes as you send them, so you can see which notes are still to write."
+    ],
+    [
+     "How many guests can the wedding guest list template hold?",
+     "It has rows for up to 300 invitations. Because each row is one invitation (a couple or family), that covers far more than 300 guests."
+    ],
+    [
+     "Can I use the wedding guest list template on a Mac?",
+     "Yes. It opens in Excel for Mac, and you can also use it in Google Sheets in any browser."
+    ],
+    [
+     "How do I split the guest list between both families?",
+     "Keep each family's invitations together as you add them, for example all of one side's invitations first and then the other's, so you can see at a glance how many invitations and guests each family has."
     ]
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Wedding guest list spreadsheet: a worked example</h2><p>Three invitations, one row each:</p><table class=\"tbl\"><tr><th>Invitation</th><th>Invited</th><th>RSVP</th><th>Attending</th></tr><tr><td>The Smith family</td><td>4</td><td>Yes</td><td>3</td></tr><tr><td>Ana and Sam Lee</td><td>2</td><td>No reply yet</td><td>-</td></tr><tr><td>Maria Garcia</td><td>1</td><td>Yes</td><td>1</td></tr></table><p>That is 7 guests invited, 4 attending so far and 1 invitation awaiting a reply, which tells you who to chase before the caterer deadline. If table 2 seats 8 and you have placed the 4 attending guests there, it shows 4 free seats. To plan the wedding costs as well, see the <a href=\"../wedding-planning-command-center/\">wedding budget and planning spreadsheet</a>.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Wedding guest list spreadsheet: a worked example</h2><p>Three invitations, one row each:</p><table class=\"tbl\"><tr><th>Invitation</th><th>Invited</th><th>RSVP</th><th>Attending</th></tr><tr><td>The Smith family</td><td>4</td><td>Yes</td><td>3</td></tr><tr><td>Ana and Sam Lee</td><td>2</td><td>No reply yet</td><td>-</td></tr><tr><td>Maria Garcia</td><td>1</td><td>Yes</td><td>1</td></tr></table><p>That is 7 guests invited, 4 attending so far and 1 invitation awaiting a reply, which tells you who to chase before the caterer deadline. If table 2 seats 8 and you have placed the 4 attending guests there, it shows 4 free seats. To plan the wedding costs as well, see the <a href=\"../wedding-planning-command-center/\">wedding budget and planning spreadsheet</a>.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Wedding guest list template: meal count example for the caterer</h2><p>Say 60 guests have replied yes. In the guest list you record each attending guest's meal option: 32 chicken, 20 fish and 8 vegetarian, with 2 of the vegetarian guests noting a nut allergy. The tracker totals the meals per option for attending guests, so you can send the caterer 32 / 20 / 8 plus the dietary notes without counting by hand, and the totals update when a late reply comes in.</p><p>Also planning the budget? Use the <a href=\"../wedding-planning-command-center/\">wedding planning and budget spreadsheet</a>.</p></div>"
   },
   {
    "slug": "free-paycheck-budget",
@@ -1844,7 +1856,7 @@
     "Card + domestic or international postage cost per card",
     "Dashboard: cards to write, received, total cost, budget left and cards by group chart"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Plan the whole Christmas budget</h2><p>Cards, postage and gifts add up. Work out how much to spend per person with the free <a href=\"../tools/christmas-budget-calculator/\">Christmas budget calculator</a>.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Plan the whole Christmas budget</h2><p>Cards, postage and gifts add up. Work out how much to spend per person with the free <a href=\"../tools/christmas-budget-calculator/\">Christmas budget calculator</a>.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Planning a wedding next?</h2><p>The same one-row-per-household idea works for invitations: the <a href=\"../wedding-guest-list-rsvp-tracker/\">wedding guest list template for Excel &amp; Google Sheets</a> adds RSVP headcounts, meal counts and table seating.</p></div>"
   },
   {
    "slug": "2027-budget-planner-spreadsheet",
@@ -1860,7 +1872,7 @@
     "Monthly Budget: budget vs actual, left over and Over budget flag for any month",
     "Yearly Budget: every category across 12 months, plus a dashboard with savings rate and 2 charts"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Paid every two weeks?</h2><p>Find your 3 payday months in 2027 with the free <a href=\"../tools/three-paycheck-months-calculator/\">3 paycheck months 2027 calculator</a>, then plan those extra paychecks in this budget. For a quick needs, wants and savings target, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>. New to budgeting? Start with the 7-step <a href=\"../guides/new-year-budget-2027/\">new year budget plan for 2027</a>.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Paid every two weeks?</h2><p>Find your 3 payday months in 2027 with the free <a href=\"../tools/three-paycheck-months-calculator/\">3 paycheck months 2027 calculator</a>, then plan those extra paychecks in this budget. For a quick needs, wants and savings target, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>. New to budgeting? Start with the 7-step <a href=\"../guides/new-year-budget-2027/\">new year budget plan for 2027</a>.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Want the full personal finance system?</h2><p>This planner is one of 9 tools in the <a href=\"../jiets/\">personal finance spreadsheet template 2027</a> set, together with sinking funds, bill, debt, savings and net worth trackers and a 7-day budgeting course.</p></div>"
   },
   {
    "slug": "free-invoice-tracker",
@@ -2306,7 +2318,7 @@
    "cat": "bundles",
    "price_cents": 1900,
    "cover": "pwseebz4eucw125cajcn7u0tl1q0",
-   "h1": "2027 Personal Finance System: 9 Excel Money Tools and a 7-Day Budgeting Course",
+   "h1": "Personal Finance Spreadsheet Template 2027: 9 Excel Money Tools + 7-Day Budgeting Course",
    "desc": "Take control of your money in 2027: a plan for every paycheck, savings for every big bill, a debt-free date and a growing net worth - 9 Excel tools plus a 7-day budgeting course in one download.",
    "bullets": [
     "2027 Budget Planner and Sinking Funds & Annual Budget Planner",
@@ -2315,7 +2327,30 @@
     "Net Worth & Dividend Tracker",
     "Excel Budgeting in 7 Days mini course + setup guide"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Which months have 3 paychecks in 2027?</h2><p>Use the free <a href=\"../tools/three-paycheck-months-calculator/\">3 paycheck months calculator</a> to see your extra-paycheck months before you build your 2027 plan.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Which months have 3 paychecks in 2027?</h2><p>Use the free <a href=\"../tools/three-paycheck-months-calculator/\">3 paycheck months calculator</a> to see your extra-paycheck months before you build your 2027 plan.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Personal finance spreadsheet: a worked 2027 example</h2><p>Take-home pay of $3,900 a month split with the 50/30/20 rule gives $1,950 for needs, $1,170 for wants and $780 for savings and debt. In the sinking funds planner, $1,200 of car insurance due in October becomes $100 a month set aside from January to December. With $300 a month going to a $3,000 card balance, the debt payoff calculator shows the payoff date, and the net worth tracker records the balance falling each month.</p><p>Try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a> and read the <a href=\"../guides/new-year-budget-2027/\">new year budget 2027 guide</a> first if you are starting from zero.</p></div>",
+   "meta": "Personal finance spreadsheet template set for 2027: budget planner, sinking funds, paycheck budget, expense, bill, debt payoff, savings and net worth trackers in Excel or Google Sheets, plus a 7-day budgeting course.",
+   "faq": [
+    [
+     "What is a personal finance spreadsheet template?",
+     "It is a ready-made workbook where you enter your income, bills, spending, debts and savings, and the formulas show what is left, what is due and how you are progressing. This set splits that job into separate tools so each one stays simple."
+    ],
+    [
+     "Does this personal finance spreadsheet work in Google Sheets?",
+     "Yes. The files are standard .xlsx workbooks with no macros, so they open in Microsoft Excel and can be uploaded to Google Drive and opened in Google Sheets."
+    ],
+    [
+     "Which tool should I start with?",
+     "Start with the 2027 Budget Planner or the Paycheck Budget Planner to give every paycheck a plan, then add the Bill Payment Tracker and Sinking Funds planner for due dates and big yearly costs. The 7-day course walks through the setup one step a day."
+    ],
+    [
+     "How much does it cost compared with buying the tools separately?",
+     "At regular prices on this site, the 2027 Budget Planner, Sinking Funds planner, Paycheck Budget Planner, Monthly Expense Tracker, Bill Payment Tracker, Debt Payoff Calculator, Savings Challenge Tracker and Net Worth tracker add up to $39.92 when bought one by one. The system is $19 as one download."
+    ],
+    [
+     "Is this financial advice?",
+     "No. These are spreadsheet tools and a budgeting course that help you organise your own numbers. They do not give personal financial advice."
+    ]
+   ]
   },
   {
    "slug": "fexvgd",
