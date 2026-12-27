@@ -341,6 +341,7 @@ G = [
 <p>Categories differ by country, but most small businesses use a list like this: advertising and marketing, bank and payment fees, car and mileage, contract labor, education and training, equipment, home office, insurance, internet and phone, legal and professional fees, business meals, office supplies, rent and utilities, software and subscriptions, and travel. Keep the list short - 10 to 16 categories is enough - and use the same names your accountant or tax form uses.</p>
 <h2>Mixed-use expenses: use a business %</h2>
 <p>A phone, internet plan or car that you also use privately is usually only partly a business cost. Decide a reasonable business share (for example 40% for a phone), write it next to the expense and track only that part as deductible. The free tracker does this for you: type the amount and the business use %, and it calculates the deductible amount.</p>
+<p>Driving is the biggest cost for rideshare and delivery drivers. If that is you, keep a mileage log with the date and business miles of every shift - the <a href="../../gig-driver-mileage-earnings-tracker/">gig driver mileage tracker</a> totals your miles, estimated mileage deduction, earnings and $ per mile.</p>
 <h2>Receipts: photograph them the same day</h2>
 <p>Take a photo of every paper receipt when you get it and save it in one folder per month (e.g. "2027-01"). In the tracker, mark Receipt = N for anything you don't have yet - those rows turn orange, and the summary shows how much of your deductible total has no receipt.</p>
 <h2>A 10-minute weekly routine</h2>
