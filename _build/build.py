@@ -237,14 +237,14 @@ def build():
     tl = "".join(f'<li><a href="tools/{t[0]}/">{E(t[1])}</a></li>' for t in T)
     # Holiday / newest picks (edit this list to change the homepage "picks" row)
     PICKS = [
-        ("zrmjhn", "Printable Christmas Gift Certificates & Coupon Book - print tonight", 399, "hf9jhqhquko6rywzg9i224jrlhay", ""),
-        ("gozukj", "Letter from Santa Kit - printable + editable", 399, "6np6w8krwg0i3p9wgk2wlxfqpm2u", ""),
-        ("etrkidb", "Winter Break Activity Book for Kids - 19 pages", 399, "u62qrqq0lkxsfiz2scz5cd26025m", ""),
-        ("vffeef", "Christmas Printables Bundle - 5 packs, 85 pages", 799, "r2g6i725uso6r9zzuf91ijiwm8zp", ""),
-        ("qollik", "New Year's Eve Party Games 2027 - family, kids & adults", 299, "z3du3n7wfdfm6mon0m1eiwoe1w1h", ""),
-        ("xowuxd", "Happy New Year 2027 Party Printables - banner & photo signs", 249, "zze50jbr98u7jnp6wixybg7ovgf1", ""),
-        ("kwvuhk", "2027 Calendar with Holidays - US & UK", 299, "4armemmhi9sf0trck2m5xa24el1k", ""),
         ("free-2027-printable-calendar", "FREE: 2027 Printable Calendar - US Letter & A4", 0, "qw00m76l30sfh8iub169hi2k7qre", ""),
+        ("free-no-spend-january-tracker", "FREE: No Spend January 2027 Tracker - printable", 0, "iohvpvfb1pkmbezxqdbzocm38v9s", ""),
+        ("kwvuhk", "2027 Calendar with Holidays - US & UK", 299, "4armemmhi9sf0trck2m5xa24el1k", ""),
+        ("caiuhy", "2027 Habit Tracker Printable - build habits that stick", 299, "vo9asqpj6re2i8w0y08px1bu7lk0", ""),
+        ("rbqvlc", "2027 Vision Board Kit Printable - goals you can see", 299, "z3avnmpuyyru2fh7ec7tcnmyo7hc", ""),
+        ("2027-annual-budget-sinking-funds-planner", "Sinking Funds Tracker & 2027 Annual Budget Planner (Excel)", 799, "uxtxgnvpeucvw5ojkmdj35b255rk", ""),
+        ("paycheck-budget-planner", "Biweekly Paycheck Budget Planner (Excel)", 399, "kep2p1es4dvttzaovd6l3o5wpaxj", ""),
+        ("rqfnv", "New Year 2027 Activity Pack for Kids", 299, "17w7ov9n8gv1m03n4wcy3gddt0vk", ""),
     ]
     def pick_card(k):
         perm, title, cents, img, code = k
@@ -269,10 +269,10 @@ def build():
         f'<div style="padding:12px 14px"><span style="display:inline-block;background:#fde68a;color:#7c2d12;font-size:12px;font-weight:700;padding:2px 8px;border-radius:8px;margin-bottom:6px">Bundle deal</span><br><b>{E(t)}</b>'
         f'<div class="big" style="font-size:18px;margin:6px 0"><s style="color:#94a3b8;font-size:14px;font-weight:400">{w}</s> {p}</div><a class="btn" style="padding:8px 16px;font-size:14px" href="{u}" rel="noopener">Get the bundle</a></div></div>'
         for u, t, p, w, im in BUNDLES) + '</div></section>'
-    picks_html = f'<section id="picks"><h2>Holiday &amp; New Year picks</h2><p class="sub">Last-minute gifts and New Year printables: download now, print tonight, nothing to ship. Christmas Sale 30% off applied at checkout until Dec 26.</p><div class="grid">{"".join(pick_card(k) for k in PICKS)}</div></section>'
+    picks_html = f'<section id="picks"><h2>New Year 2027 picks: plan, budget, fresh start</h2><p class="sub">Start January organized: free 2027 calendar, habit and goal printables and budget planners. Instant download, nothing to ship.</p><div class="grid">{"".join(pick_card(k) for k in PICKS)}</div></section>'
     body = f"""<section class="hero"><div class="w"><h1>Excel Templates, Printables &amp; Planners for 2027</h1>
 <p>Budget spreadsheets, small business dashboards, kids printables and English &amp; Arabic books that do the work for you. Instant download, no subscription and a 30-day money-back guarantee on every paid product.</p>
-<a class="btn" href="#picks">Holiday picks</a><a class="btn ghost" href="free/">Free templates</a>
+<a class="btn" href="#picks">New Year picks</a><a class="btn ghost" href="free/">Free templates</a>
 <div style="margin-top:18px;max-width:560px"><input id="lksearch" type="search" placeholder="Search templates, ebooks and bundles (e.g. budget, kids, arabic, invoice)" aria-label="Search products" style="width:100%;padding:12px 14px;border-radius:10px;border:0;font-size:16px"></div>
 <div class="trust"><span>✓ Instant download</span><span>✓ No subscription</span><span>✓ Works in Excel &amp; Google Sheets</span><span>✓ Sample data included</span></div></div></section>
 <main class="w">{chips}{picks_html}{bundles_html}<div class="cta" style="margin:8px 0 28px"><h3>Need a spreadsheet built for you?</h3><p>I build custom Excel dashboards, fix broken spreadsheets and translate Arabic and English - fixed prices from $20, fast delivery.</p><a class="btn" href="services/">See custom services</a></div><section><h2 id="tools">Free online calculators</h2><p class="sub">Quick answers in your browser, no download needed.</p><ul>{tl}</ul></section>{secs}<section><h2>Free money-saving guides</h2><ul>{guides}</ul></section><section><h2 id="deals-guides">Deals &amp; buying guides</h2><ul>{dl}</ul></section><p id="lknone" style="display:none">No match - try another word, or see <a href="free/">free templates</a>.</p></main><script>(function(){{var i=document.getElementById("lksearch");if(!i)return;i.addEventListener("input",function(){{var q=i.value.toLowerCase().trim(),n=0;document.querySelectorAll("main .card").forEach(function(c){{var m=!q||c.innerText.toLowerCase().indexOf(q)>=0;c.style.display=m?"":"none";if(m&&q)n++;}});document.querySelectorAll("main section").forEach(function(sec){{var cs=sec.querySelectorAll(".card");if(!cs.length){{sec.style.display=q?"none":"";return;}}var v=[].some.call(cs,function(c){{return c.style.display!=="none";}});sec.style.display=v?"":"none";}});document.getElementById("lknone").style.display=(q&&!n)?"":"none";}});}})();</script>"""
@@ -451,13 +451,10 @@ def build():
 
     # ---------- tools ----------
     tlist = ""
-    XTRA = {"christmas-budget-calculator": '<div class="cta" style="background:#fef2f2;border-color:#fecaca"><h3>Over budget? Gifts under $5 you can print tonight</h3><p>No shipping, nothing to wait for: download, print at home and wrap.</p><ul>'
-             '<li><a href="../../zrmjhn/">Printable Christmas Gift Certificates &amp; Coupon Book</a> - $3.99</li>'
-             '<li><a href="../../gozukj/">Letter from Santa Kit</a> - $3.99</li>'
-             '<li><a href="../../etrkidb/">Winter Break Activity Book for Kids</a> - $3.99</li>'
-             '<li><a href="../../fouvnp/">Large Print Word Search for Seniors</a> - $3.99</li>'
-             '<li><a href="../../qbgmon/">Free Christmas Activities for Kids</a> - free</li></ul>'
-             '<p><a href="../../guides/last-minute-christmas-gifts-you-can-print/">More last-minute gifts you can print</a></p></div>'}
+    XTRA = {"christmas-budget-calculator": '<div class="cta" style="background:#ecfdf5;border-color:#a7f3d0"><h3>Start saving for Christmas 2027 now</h3><p>Split next Christmas into small monthly amounts and it stops being a January shock. 12 months to go: divide your total by 12 (or by 26 if you are paid every two weeks).</p><ul>'
+             '<li><a href="../../2027-annual-budget-sinking-funds-planner/">Sinking Funds Tracker &amp; 2027 Annual Budget Planner</a> - a Christmas fund, a car fund and more in one Excel file</li>'
+             '<li><a href="../../guides/3-paycheck-months-2027/">Which months have 3 paychecks in 2027?</a> - put the extra paycheck into your Christmas fund</li>'
+             '<li><a href="../../free-no-spend-january-tracker/">Free No Spend January 2027 Tracker</a> - recover from December spending</li></ul></div>'}
     for slug, title, h1, desc, intro, tool, paid_slug, free_slug in T:
         pd, f = BYSLUG[paid_slug], BYSLUG[free_slug]
         kofi = f'<p class="mut">Found this useful? <a href="{KOFI}" rel="noopener">Buy me a coffee on Ko-fi</a>.</p>' if KOFI else ""
