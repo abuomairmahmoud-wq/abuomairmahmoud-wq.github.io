@@ -936,7 +936,7 @@
     "Estimated tax reserve",
     "After-tax profit"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Set the right rate first</h2><p>The tax you set aside should be part of your price. The <a href=\"../dazzx/\">freelance pricing calculator (Excel hourly rate and quote builder)</a> grosses your income goal up for tax and costs, so every quote covers what you will owe. To see all your clients, unpaid invoices, profit and tax set-aside on one page, use the <a href=\"../asnthb/\">freelance dashboard Excel template</a>.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Set the right rate first</h2><p>The tax you set aside should be part of your price. The <a href=\"../dazzx/\">freelance pricing calculator (Excel hourly rate and quote builder)</a> grosses your income goal up for tax and costs, so every quote covers what you will owe. To see all your clients, unpaid invoices, profit and tax set-aside on one page, use the <a href=\"../asnthb/\">freelance dashboard Excel template</a>. If you drive for delivery or rideshare apps, the <a href=\"../gig-driver-mileage-earnings-tracker/\">gig driver mileage tracker</a> keeps your mileage log, earnings and estimated mileage deduction in one file.</p></div>"
   },
   {
    "slug": "content-creator-planner-2026",
@@ -1201,8 +1201,8 @@
    "cat": "business",
    "price_cents": 449,
    "cover": "wmuen2gsz6k48dviifc632t76ssa",
-   "h1": "Gig Driver Mileage Tracker: Mileage Log & Earnings Spreadsheet (Excel)",
-   "meta": "Gig driver mileage tracker for Excel or Google Sheets: log business miles, earnings and expenses, get your mileage deduction, profit, $ per hour and $ per mile.",
+   "h1": "Gig Driver Mileage Tracker 2027: Mileage Log & Earnings Spreadsheet (Excel)",
+   "meta": "Gig driver mileage tracker for 2027: log the date and business miles of each shift in Excel or Google Sheets and it totals your mileage deduction, earnings, expenses, profit, $ per hour and $ per mile.",
    "faq": [
     [
      "How do I track mileage as a gig driver?",
@@ -1223,6 +1223,18 @@
     [
      "Is this tax advice?",
      "No. The tracker gives estimates from the numbers you enter and helps you keep organised records. For your own tax return, check the IRS rules or ask a tax professional."
+    ],
+    [
+     "What should a gig driver mileage log include?",
+     "For each shift or trip: the date, the business miles you drove and what the driving was for (for example the platform and the deliveries or rides). Write it down the same day, because a log made at the end of the year from memory is hard to rely on. The tracker's mileage log has columns for all of these."
+    ],
+    [
+     "When should I start a new mileage log?",
+     "Start a fresh log on January 1 so each tax year has its own record, and keep last year's file with your tax papers. If you start driving partway through the year, start the log on your first shift and add any earlier trips you can still back up."
+    ],
+    [
+     "Can I use the gig driver mileage tracker on my phone?",
+     "Yes. Save the file to Google Drive and open it with Google Sheets, which also works in the Google Sheets phone app, so you can add your miles at the end of each shift. You can also use it in Excel on your computer."
     ]
    ],
    "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Gig driver mileage tracker: a worked example</h2><p>One week of delivery driving, logged in the tracker:</p><table class=\"tbl\"><tr><th>Item</th><th>Amount</th></tr><tr><td>Earnings (base pay + tips + bonuses)</td><td>$520.00</td></tr><tr><td>Hours online</td><td>18</td></tr><tr><td>Business miles</td><td>310</td></tr><tr><td>Out-of-pocket expenses (car wash, phone mount)</td><td>$35.00</td></tr></table><p>Earnings per hour: $520 / 18 = <strong>$28.89</strong>. Earnings per mile: $520 / 310 = <strong>$1.68</strong>. At a mileage rate of $0.70 per mile the estimated mileage deduction is 310 x $0.70 = <strong>$217.00</strong>, so the estimated profit for tax is $520 - $217 - $35 = <strong>$268.00</strong>. If you set aside 25% of that, put $67 away for tax this week. The dashboard shows your estimated profit, tax set-aside, $ per hour and $ per mile from everything you log. For a quick one-week estimate, try the free <a href=\"../tools/gig-driver-earnings-calculator/\">gig driver earnings calculator</a>.</p></div>",
@@ -1903,7 +1915,7 @@
     "Rows without a receipt turn orange + missing-receipts total",
     "Summary: total deductible by category and by month"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">What to track for taxes</h2><p>Not sure what to record for each expense? Read <a href=\"../guides/business-expense-tracker-for-taxes/\">Business Expense Tracker for Taxes: What to Track</a>. Need income and profit too? See the <a href=\"../small-business-income-expense-tracker/\">Business Expense Tracker for Taxes</a> (full version).</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">What to track for taxes</h2><p>Not sure what to record for each expense? Read <a href=\"../guides/business-expense-tracker-for-taxes/\">Business Expense Tracker for Taxes: What to Track</a>. Need income and profit too? See the <a href=\"../small-business-income-expense-tracker/\">Business Expense Tracker for Taxes</a> (full version). Drive for Uber, Lyft, DoorDash or Instacart? Log your business miles in the <a href=\"../gig-driver-mileage-earnings-tracker/\">gig driver mileage tracker</a>.</p></div>"
   },
   {
    "slug": "free-no-spend-january-tracker",
