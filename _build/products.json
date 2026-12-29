@@ -425,7 +425,7 @@
     "Red alert when a category is over budget",
     "Income left after budget and after spending"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">How to use this free budget template for the new year</h2><p>Follow the 7-step <a href=\"../guides/new-year-budget-2027/\">new year budget 2027</a> plan: type your monthly take-home pay (paid every two weeks? use paycheck x 26 / 12), list fixed bills, split the rest with the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a> and check what is left once a week.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">How to use this free budget template for the new year</h2><p>Follow the 7-step <a href=\"../guides/new-year-budget-2027/\">new year budget 2027</a> plan: type your monthly take-home pay (paid every two weeks? use paycheck x 26 / 12), list fixed bills, split the rest with the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a> and check what is left once a week.</p><p>Not sure what to put for utilities? Log a few months of bills in the <a href=\"../utility-bill-energy-usage-tracker/\">utility bill analysis spreadsheet</a> and use the average month as your budget line.</p></div>"
   },
   {
    "slug": "free-small-business-excel-starter-pack",
@@ -1382,8 +1382,8 @@
    "cat": "money",
    "price_cents": 399,
    "cover": "vfzzpli7v7ixhrn845juptvoi071",
-   "h1": "Utility Bill Analysis Spreadsheet: Track Electricity, Gas & Water Costs (Excel)",
-   "meta": "Utility bill analysis spreadsheet and utility bill tracker for Excel or Google Sheets: log electricity, gas and water bills, see cost per kWh and due dates.",
+   "h1": "Utility Bill Analysis Spreadsheet Template 2027: Track Electricity, Gas & Water Costs (Excel)",
+   "meta": "Utility bill analysis spreadsheet template for Excel or Google Sheets: log electricity, gas and water bills, see cost per kWh, monthly totals vs budget and unpaid bills for 2027.",
    "faq": [
     [
      "How do I analyse my utility bills in a spreadsheet?",
@@ -1424,9 +1424,21 @@
     [
      "How do I split utility bills with roommates?",
      "Add up the month's utility bills and divide by the number of people, or by an agreed share. Example: electricity $96, gas $54 and internet $60 is $210, or $70 each for three roommates. The tracker gives you the monthly total per utility to split; it does not calculate shares per person."
+    ],
+    [
+     "How do I set up a utility bill spreadsheet for 2027?",
+     "Start a fresh copy for the year, rename the utilities you pay in Settings (for example Electricity, Gas, Water, Internet), set a monthly budget for each one from last year's average, and then enter each bill as it arrives with its usage, amount and due date. The monthly summary fills in month by month as you go."
+    ],
+    [
+     "Where do I find the usage on my utility bill?",
+     "Most bills show usage in a section called usage, meter readings or consumption: electricity in kWh, gas in therms, ccf or m3, and water in gallons, ccf or m3. Copy that number and its unit into the bill row; the tracker divides the amount by it to get your cost per unit."
+    ],
+    [
+     "Can I use this utility bill tracker in Google Sheets?",
+     "Yes. It is a standard Excel file that also opens in Excel Online and Google Sheets (File > Import), so you can log bills from your phone. It does not connect to your utility accounts; you type in each bill yourself."
     ]
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Utility bill analysis: a worked example</h2><p>A lower bill does not always mean a better month. Compare two electricity bills by cost per kWh:</p><table class=\"tbl\"><tr><th>Month</th><th>Bill</th><th>Usage</th><th>Cost per kWh</th></tr><tr><td>January</td><td>$150.00</td><td>1,000 kWh</td><td>$0.150</td></tr><tr><td>February</td><td>$147.00</td><td>840 kWh</td><td>$0.175</td></tr></table><p>February's bill was only $3 lower even though you used 16% less electricity, because the price per kWh rose by about 17%. That points to a price or tariff change, not just your usage. The tracker shows this cost per unit for every bill, so changes like this stand out. </p><h3>Set a yearly utility budget</h3><p>Add up the last 12 months in the monthly summary and divide by 12. Example: electricity bills of $1,560, gas of $720 and water of $480 in a year total $2,760, or <strong>$230 a month</strong>. Budgeting $230 every month covers the expensive winter or summer months without a surprise. To fit that number into a monthly plan, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p><h3>Year-over-year check</h3><p>Same month, two years: 600 kWh for $84 last January ($0.14 per kWh) and 600 kWh for $96 this January ($0.16 per kWh). Usage did not change, so the whole $12 rise came from the price, which is a reason to compare plans or providers rather than to cut usage.</p></div>",
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Utility bill analysis: a worked example</h2><p>A lower bill does not always mean a better month. Compare two electricity bills by cost per kWh:</p><table class=\"tbl\"><tr><th>Month</th><th>Bill</th><th>Usage</th><th>Cost per kWh</th></tr><tr><td>January</td><td>$150.00</td><td>1,000 kWh</td><td>$0.150</td></tr><tr><td>February</td><td>$147.00</td><td>840 kWh</td><td>$0.175</td></tr></table><p>February's bill was only $3 lower even though you used 16% less electricity, because the price per kWh rose by about 17%. That points to a price or tariff change, not just your usage. The tracker shows this cost per unit for every bill, so changes like this stand out. </p><h3>Set a yearly utility budget</h3><p>Add up the last 12 months in the monthly summary and divide by 12. Example: electricity bills of $1,560, gas of $720 and water of $480 in a year total $2,760, or <strong>$230 a month</strong>. Budgeting $230 every month covers the expensive winter or summer months without a surprise. To fit that number into a monthly plan, try the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a>.</p><h3>Year-over-year check</h3><p>Same month, two years: 600 kWh for $84 last January ($0.14 per kWh) and 600 kWh for $96 this January ($0.16 per kWh). Usage did not change, so the whole $12 rise came from the price, which is a reason to compare plans or providers rather than to cut usage.</p><h3>Winter gas bill check</h3><p>Gas bills change with the weather, so compare cost per therm, not just the total. Example: November 60 therms for $90 ($1.50 per therm) and January 120 therms for $174 ($1.45 per therm). January cost $84 more, but the price per therm actually fell, so the whole rise came from using twice as much gas for heating. That is a usage question (thermostat, insulation, drafts), not a reason to switch provider.</p></div>",
    "desc": "Analyse your utility bills in one Excel file: log every electricity, gas, water, internet and phone bill with its usage, and the tracker works out the cost per unit (per kWh, therm, m3 or gallon) so you can spot price rises and high-usage months. The monthly summary compares spend with your budget, and the dashboard shows unpaid bills and your most expensive month. Works in any currency.",
    "bullets": [
     "Bill log (200 rows): bill month, utility, provider, usage, unit, amount, due date, paid and paid-on date",
@@ -1603,7 +1615,7 @@
     "Tax-deductible expense total",
     "Dashboard with KPIs, monthly bar chart and expense pie chart"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Free: tax deduction tracker (Excel)</h2><p>Want to start with expenses only? Get the <a href=\"../free-tax-deduction-tracker/\">free Tax Deduction Tracker (Lite)</a> - expense log, business use %, receipt check and totals by category and month. Read <a href=\"../guides/business-expense-tracker-for-taxes/\">what to track for taxes</a>.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Free: tax deduction tracker (Excel)</h2><p>Want to start with expenses only? Get the <a href=\"../free-tax-deduction-tracker/\">free Tax Deduction Tracker (Lite)</a> - expense log, business use %, receipt check and totals by category and month. Read <a href=\"../guides/business-expense-tracker-for-taxes/\">what to track for taxes</a>.</p><p>Freelancer with several clients? The <a href=\"../asnthb/\">freelance dashboard</a> adds invoice status (PAID, DUE, OVERDUE) and effective hourly rate per client.</p></div>"
   },
   {
    "slug": "simple-crm-sales-pipeline-tracker",
@@ -1654,7 +1666,7 @@
     "Dashboard with savings rate, spending-by-month and by-category charts"
    ],
    "pwyw": true,
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>Paying most expenses by card? Track sign-up bonus spend, points earned and whether each card beats its annual fee with the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a>.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Set your budget targets</h2><p>Use the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a> to get a target for needs, wants and savings, then compare it with what this tracker shows you actually spent.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Related: credit card rewards</h2><p>Paying most expenses by card? Track sign-up bonus spend, points earned and whether each card beats its annual fee with the <a href=\"../credit-card-rewards-bonus-tracker/\">credit card rewards tracker spreadsheet</a>.</p></div><div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Set your budget targets</h2><p>Use the free <a href=\"../tools/budget-calculator-50-30-20/\">50/30/20 calculator</a> to get a target for needs, wants and savings, then compare it with what this tracker shows you actually spent.</p><p>If electricity, gas or water bills are the expense that keeps changing, the <a href=\"../utility-bill-energy-usage-tracker/\">utility bill tracker</a> shows cost per kWh or therm so you can see whether usage or price went up.</p></div>"
   },
   {
    "slug": "employee-shift-schedule-pto-tracker",
@@ -1923,7 +1935,7 @@
     "Automatic Paid / Due / Overdue status and days overdue",
     "Summary with total invoiced, paid, outstanding and overdue plus a paid vs owed by client chart"
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Set the right rate first</h2><p>Before you send the next invoice, check that your price is high enough: the free <a href=\"../tools/freelance-rate-calculator/\">freelance rate calculator</a> gives your minimum hourly rate, and the <a href=\"../dazzx/\">freelance pricing calculator download</a> adds a quote builder and package pricing.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Set the right rate first</h2><p>Before you send the next invoice, check that your price is high enough: the free <a href=\"../tools/freelance-rate-calculator/\">freelance rate calculator</a> gives your minimum hourly rate, and the <a href=\"../dazzx/\">freelance pricing calculator download</a> adds a quote builder and package pricing.</p><p>Want profit, tax set-aside and your real hourly rate per client on one page too? See the <a href=\"../asnthb/\">freelance dashboard Excel template</a>.</p></div>"
   },
   {
    "slug": "free-tax-deduction-tracker",
@@ -2999,9 +3011,21 @@
     [
      "How much should a freelancer set aside for taxes?",
      "It depends on your country and income, so check with an accountant or your tax office. Many US freelancers set aside roughly 25-30% of profit for income and self-employment tax. The dashboard shows a tax set-aside figure next to your profit so that money is not spent by accident."
+    ],
+    [
+     "How often should I update my freelance dashboard?",
+     "Add each invoice when you send it, mark it paid when the money arrives, and log expenses weekly. Then look at the dashboard once a week to chase anything DUE or OVERDUE, and once a month to check profit, tax set-aside and your effective hourly rate."
+    ],
+    [
+     "Can I start a new freelance dashboard for 2027?",
+     "Yes. Save a fresh copy of the template for 2027 and enter your clients again, then log only 2027 invoices and expenses in it. Keep last year's file for your tax records and to compare your effective hourly rate year over year."
+    ],
+    [
+     "Does the freelance dashboard connect to PayPal, Stripe or my bank?",
+     "No. It is an Excel file without connections or macros; you type in your own invoices, payments and expenses. That keeps your client data in your own file, and it works offline."
     ]
    ],
-   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Freelance dashboard: a worked example</h2><p>Say you log one month with two clients and $300 of expenses:</p><table class=\"tbl\"><tr><th>Client / invoice</th><th>Amount</th><th>Hours</th><th>Effective rate</th><th>Status</th></tr><tr><td>Client A, monthly retainer</td><td>$1,000</td><td>20</td><td>$50/h</td><td>PAID</td></tr><tr><td>Client B, fixed-price project</td><td>$1,200</td><td>40</td><td>$30/h</td><td>DUE</td></tr><tr><td>Client B, extra revisions (due date passed)</td><td>$300</td><td>6</td><td>$50/h</td><td>OVERDUE</td></tr></table><p>The dashboard then reads: invoiced $2,500, paid $1,000, unpaid $1,500 (of which $300 overdue) and expenses $300, next to your profit and tax set-aside. Client B looks like the bigger client, but the fixed-price project paid only $30 an hour, which tells you to quote the next one higher. To work out what your rate should be, try the free <a href=\"../tools/freelance-rate-calculator/\">freelance rate calculator</a> or the <a href=\"../dazzx/\">freelance pricing calculator download</a>.</p><p>Tax example: a profit of $2,200 ($2,500 invoiced minus $300 expenses) with 25% set aside means keeping $550 for tax. Seeing that next to your unpaid invoices shows how much of the month is really yours to spend. Only need to chase payments? Start with the free <a href=\"../free-invoice-tracker/\">invoice tracker</a>.</p></div>"
+   "example": "<div class=\"box\" style=\"margin-bottom:24px\"><h2 style=\"margin-top:0\">Freelance dashboard: a worked example</h2><p>Say you log one month with two clients and $300 of expenses:</p><table class=\"tbl\"><tr><th>Client / invoice</th><th>Amount</th><th>Hours</th><th>Effective rate</th><th>Status</th></tr><tr><td>Client A, monthly retainer</td><td>$1,000</td><td>20</td><td>$50/h</td><td>PAID</td></tr><tr><td>Client B, fixed-price project</td><td>$1,200</td><td>40</td><td>$30/h</td><td>DUE</td></tr><tr><td>Client B, extra revisions (due date passed)</td><td>$300</td><td>6</td><td>$50/h</td><td>OVERDUE</td></tr></table><p>The dashboard then reads: invoiced $2,500, paid $1,000, unpaid $1,500 (of which $300 overdue) and expenses $300, next to your profit and tax set-aside. Client B looks like the bigger client, but the fixed-price project paid only $30 an hour, which tells you to quote the next one higher. To work out what your rate should be, try the free <a href=\"../tools/freelance-rate-calculator/\">freelance rate calculator</a> or the <a href=\"../dazzx/\">freelance pricing calculator download</a>.</p><p>Tax example: a profit of $2,200 ($2,500 invoiced minus $300 expenses) with 25% set aside means keeping $550 for tax. Seeing that next to your unpaid invoices shows how much of the month is really yours to spend. Only need to chase payments? Start with the free <a href=\"../free-invoice-tracker/\">invoice tracker</a>.</p><h3>Year-end check with the dashboard</h3><p>At the end of the year compare your clients by effective hourly rate rather than by total paid. Example: Client A paid $12,000 for 240 hours ($50/h) and Client B paid $14,400 for 480 hours ($30/h). Client B paid more in total but took twice the time; raising B's next quote to $40/h, or replacing some of that work, would free up hours. The Clients tab shows this rate and the average days to pay for each client.</p></div>"
   },
   {
    "slug": "yvwceo",
