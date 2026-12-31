@@ -332,10 +332,10 @@ G = [
 <h3>What counts as essential?</h3><p>Whatever you agree before you start: usually housing, bills, debt payments, planned groceries, transport to work and health costs.</p>
 <h3>What if I break the rules?</h3><p>Note it, don't quit. A month with 25 no spend days still saves a lot more than a normal month.</p>"""),
 ("business-expense-tracker-for-taxes",
- "Business Expense Tracker for Taxes: What to Track + Free Template (2027)",
- "How to track business expenses for taxes: what to record for each expense, common deductible categories, receipts, mixed-use costs and a free Excel tax deduction tracker.",
+ "Tax Expense Tracker: What Business Expenses to Track for Taxes + Free Template (2027)",
+ "A tax expense tracker logs each business expense with date, payee, category, purpose, amount, business use % and receipt. What to track + a free Excel template.",
  "free-tax-deduction-tracker", "small-business-income-expense-tracker",
- """<p>Most small business owners and freelancers don't lose money at tax time because they forgot a rule - they lose it because they can't find the receipts or remember what a payment was for. A simple expense log that you update once a week fixes that. Here is what to track and a free template to do it.</p>
+ """<p>A <strong>tax expense tracker</strong> is a simple log of every business expense - date, payee, category, what it was for, amount, business use % and whether you kept the receipt - with totals by category so your tax return or accountant has the numbers ready. Most small business owners and freelancers don't lose money at tax time because they forgot a rule - they lose it because they can't find the receipts or remember what a payment was for. A simple expense log that you update once a week fixes that. Here is what to track and a free template to do it.</p>
 <p class="win"><strong>Free download:</strong> <a href="../../free-tax-deduction-tracker/">Free Tax Deduction Tracker 2027 (Excel, .xlsx)</a> - expense log with category drop-downs, business use %, receipt check and automatic totals by category and month. Works in Excel and Google Sheets.</p>
 <h2>What to record for every business expense</h2>
 <ul><li><strong>Date</strong> you paid.</li>
@@ -351,13 +351,19 @@ G = [
 <p>Driving is the biggest cost for rideshare and delivery drivers. If that is you, keep a mileage log with the date and business miles of every shift - the <a href="../../gig-driver-mileage-earnings-tracker/">gig driver mileage tracker</a> totals your miles, estimated mileage deduction, earnings and $ per mile.</p>
 <h2>Receipts: photograph them the same day</h2>
 <p>Take a photo of every paper receipt when you get it and save it in one folder per month (e.g. "2027-01"). In the tracker, mark Receipt = N for anything you don't have yet - those rows turn orange, and the summary shows how much of your deductible total has no receipt.</p>
+<h2>Worked example: one month in a tax expense tracker</h2>
+<table class="tbl"><tr><th>Date</th><th>Expense</th><th>Amount</th><th>Business use</th><th>Deductible</th><th>Receipt</th></tr><tr><td>Jan 3</td><td>Design software subscription</td><td>$59.99</td><td>100%</td><td>$59.99</td><td>Y</td></tr><tr><td>Jan 10</td><td>Phone bill</td><td>$80.00</td><td>40%</td><td>$32.00</td><td>Y</td></tr><tr><td>Jan 15</td><td>Printer ink for client orders</td><td>$45.00</td><td>100%</td><td>$45.00</td><td>N</td></tr><tr><td>Jan 22</td><td>Home internet</td><td>$70.00</td><td>30%</td><td>$21.00</td><td>Y</td></tr><tr><td colspan="2"><strong>Total</strong></td><td><strong>$254.99</strong></td><td></td><td><strong>$157.99</strong></td><td>$45.00 missing</td></tr></table>
+<p>You paid $254.99, but only $157.99 is a business cost, and $45.00 of that still needs a receipt - that is the row to sort out now rather than at tax time. The free tracker does this math for you.</p>
 <h2>A 10-minute weekly routine</h2>
 <ol><li>Open your bank and card statements for the week.</li>
 <li>Add every business payment to the log (one row each).</li>
 <li>Match receipts, mark Y or N.</li>
 <li>Glance at the summary: total by category and by month.</li></ol>
 <p>If you are self-employed, also set money aside for tax every month - see the <a href="../../freelancer-income-tax-planner/">Self-Employed Tax Planner</a> - and make sure your prices cover it with the free <a href="../../tools/freelance-rate-calculator/">freelance rate calculator</a> or the <a href="../../dazzx/">freelance pricing calculator download</a> for Excel, and keep income, unpaid invoices and tax set-aside on one page with the <a href="../../asnthb/">freelance dashboard</a>. Drivers can log miles in the <a href="../../gig-driver-mileage-earnings-tracker/">gig driver mileage tracker</a>, and household medical bills belong in the <a href="../../medical-expense-hsa-fsa-tracker/">Medical Expense Tracker for Taxes</a>.</p>
-<h2>Business expense tracker FAQ</h2>
+<h2>Tax expense tracker FAQ</h2>
+<h3>What is a tax expense tracker?</h3><p>It is a log of your business expenses kept for your tax return: one row per payment with date, payee, category, purpose, amount, business use % and a receipt check, plus totals by category and month. A spreadsheet works well; the free tracker on this page is one.</p>
+<h3>How often should I update my tax expense tracker?</h3><p>Once a week is enough for most freelancers and small businesses: about 10 minutes to add the week's business payments from your bank and card statements and match the receipts. Waiting until the end of the year makes it much harder to remember what each payment was for.</p>
+<h3>How long should I keep receipts and expense records?</h3><p>It depends on your country. In the US the IRS generally asks you to keep records for 3 years after you file, and longer in some situations; other countries have their own rules, so check with your tax authority. Saving photos of receipts in one folder per month makes this easy.</p>
 <h3>Is there a free business expense tracker for taxes?</h3><p>Yes. <a href="../../free-tax-deduction-tracker/">Get the free Tax Deduction Tracker (Lite)</a>: up to 200 expenses, category drop-downs, business use %, receipt check and totals by category and month.</p>
 <h3>Can I use it in Google Sheets?</h3><p>Yes. Open Google Sheets, choose File &gt; Import and upload the .xlsx file. The formulas and drop-downs keep working.</p>
 <h3>What is the difference between the free and the full version?</h3><p>The free tracker logs expenses only. The <a href="../../small-business-income-expense-tracker/">Business Expense Tracker for Taxes</a> also logs income and shows monthly profit, margin and a running bank balance on a dashboard; the <a href="../../small-business-bookkeeping-tax-organizer-2026/">Tax Deduction Tracker &amp; Bookkeeping Organizer</a> adds a monthly profit summary.</p>
